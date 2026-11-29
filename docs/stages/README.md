@@ -12,7 +12,7 @@ A new stage copies the shape of a finished one and gets the next free name. Upda
 | [S4](S4.md) | Dual embeddings (Gemini Embedding 2 + e5-small) + hybrid article search | done | DIP-37 |
 | [S5](S5.md) | RAG answer with citations (core) | done | DIP-37 |
 | [S6](S6.md) | Evaluation harness for the paper | done | DIP-37 |
-| [S7](S7.md) | Final RMT paper + presentation (due 15 Nov) | done | DIP-37 |
+| [S7](S7.md) | Final RMT paper + presentation (due 15 Nov) | paper work, outputs not in git | n/a |
 | [F0](F0.md) | Frontend foundation (API helper, hash routing, tabs, vitest) | done | DIP-37 |
 | [F1](F1.md) | Article search UI (simple + advanced) and article page | done | DIP-37 |
 | [F2](F2.md) | Ask AI (RAG answers with clickable citations) | done | DIP-37 |
@@ -31,7 +31,7 @@ A new stage copies the shape of a finished one and gets the next free name. Upda
 | [P2a](P2a.md) | Final paper. Define terms and acronyms (text only) | paper work, outputs not in git | n/a |
 | [P3](P3.md) | Final paper. Apply reference fixes + humanize the prose | paper work, outputs not in git | n/a |
 | [P4](P4.md) | Checklist and criteria audit + page fit | paper work, outputs not in git | n/a |
-| [P5a](P5a.md) | LLM judges fill the rater files, then the scoring pipeline runs | paper work, outputs not in git | n/a |
+| [P5a](P5a.md) | LLM judges fill the rater files, then the scoring pipeline runs | done | DIP-37 |
 | [P5b](P5b.md) | Paper text for the LLM judges + read the new results | paper work, outputs not in git | n/a |
-| [P5c](P5c.md) | Rule-based content analysis of RAG failures (qualitative part) | paper work, outputs not in git | n/a |
+| [P5c](P5c.md) | Rule-based content analysis of RAG failures (qualitative part) | done (paper text not in git) | DIP-37 |
 | [D1](D1.md) | Deploy (backend on a VPS, frontend on Vercel) | code merged, live VPS state user-run, unverified | DIP-38, DIP-39 |

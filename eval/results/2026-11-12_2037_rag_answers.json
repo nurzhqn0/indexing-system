@@ -1,0 +1,2809 @@
+{
+ "date": "2026-11-12",
+ "stamp": "2026-11-12_2037",
+ "questions_sha256": "9163e81c8d97fc08680d7fe04da2fc65febf703332c9cd953c2791c47014da99",
+ "n_questions": 30,
+ "n_answered": 30,
+ "status": "ok",
+ "n_degraded": 0,
+ "n_truncated": 0,
+ "n_failed": 0,
+ "meta": {
+  "model": [
+   "gemini-3.8-flash"
+  ],
+  "model_version": [
+   "gemini-3.8-flash"
+  ],
+  "git_commit": "d079549ed9ebda9dc244bab68c2665e483e6baf8",
+  "working_tree_dirty_in_backend_eval": true,
+  "e5_checkpoint": "intfloat/multilingual-e5-small",
+  "gemini_embed_model": "gemini-embedding-2",
+  "gemini_mode": "taskType",
+  "llm_model_env": "auto (recorded per answer in the RAG results)",
+  "hnsw_ef_search": 200,
+  "ram_gb": 8.0
+ },
+ "questions": {
+  "rag-01": {
+   "q": "What deep learning methods are used for classifying medical images?",
+   "lang": "en",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-02": {
+   "q": "Which machine learning models are applied to time series forecasting in these papers?",
+   "lang": "en",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-03": {
+   "q": "What cybersecurity threats and information security problems are studied?",
+   "lang": "en",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-04": {
+   "q": "How is natural language processing applied to the Kazakh language?",
+   "lang": "en",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-05": {
+   "q": "What research exists on smart city and internet of things systems?",
+   "lang": "en",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-06": {
+   "q": "What is studied about blockchain and cryptocurrency?",
+   "lang": "en",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-07": {
+   "q": "How is digital transformation affecting higher education in Kazakhstan?",
+   "lang": "en",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-08": {
+   "q": "Which methods are used to detect objects in images with neural networks?",
+   "lang": "en",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-09": {
+   "q": "Какие методы машинного обучения применяются для прогнозирования?",
+   "lang": "ru",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-10": {
+   "q": "Какие проблемы информационной безопасности и киберзащиты рассматриваются в статьях?",
+   "lang": "ru",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-11": {
+   "q": "Что известно о цифровой криминалистике?",
+   "lang": "ru",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-12": {
+   "q": "Какие результаты получены о сходимости рядов Фурье?",
+   "lang": "ru",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-13": {
+   "q": "Как цифровизация влияет на образование и дистанционное обучение?",
+   "lang": "ru",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-14": {
+   "q": "Как обрабатывают тексты на казахском языке?",
+   "lang": "ru",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-15": {
+   "q": "Как моделируют процессы теплообмена?",
+   "lang": "ru",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-16": {
+   "q": "Машиналық оқыту әдістері қандай міндеттерде қолданылады?",
+   "lang": "kk",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-17": {
+   "q": "Киберқауіпсіздік және ақпараттық қорғау туралы қандай зерттеулер бар?",
+   "lang": "kk",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-18": {
+   "q": "Қазақ тілін автоматты өңдеу қалай жүзеге асады?",
+   "lang": "kk",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-19": {
+   "q": "Білім беруді цифрландыру қандай нәтиже береді?",
+   "lang": "kk",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-20": {
+   "q": "Жылу алмасу процестерін модельдеуде қандай әдістер қолданылады?",
+   "lang": "kk",
+   "answerable": true,
+   "source": "ai_draft"
+  },
+  "rag-21": {
+   "q": "What is the best treatment for type 2 diabetes?",
+   "lang": "en",
+   "answerable": false,
+   "source": "ai_draft"
+  },
+  "rag-22": {
+   "q": "How do CRISPR gene-editing techniques work in plants?",
+   "lang": "en",
+   "answerable": false,
+   "source": "ai_draft"
+  },
+  "rag-23": {
+   "q": "Which medieval kingdoms ruled the Kazakh steppe before the 15th century?",
+   "lang": "en",
+   "answerable": false,
+   "source": "ai_draft"
+  },
+  "rag-24": {
+   "q": "What were the main causes of the 2008 financial crisis?",
+   "lang": "en",
+   "answerable": false,
+   "source": "ai_draft"
+  },
+  "rag-25": {
+   "q": "Какие рецепты традиционного казахского бешбармака существуют?",
+   "lang": "ru",
+   "answerable": false,
+   "source": "ai_draft"
+  },
+  "rag-26": {
+   "q": "Как работает квантовый компьютер на сверхпроводящих кубитах?",
+   "lang": "ru",
+   "answerable": false,
+   "source": "ai_draft"
+  },
+  "rag-27": {
+   "q": "Какое влияние оказывает лунная гравитация на приливы в океане?",
+   "lang": "ru",
+   "answerable": false,
+   "source": "ai_draft"
+  },
+  "rag-28": {
+   "q": "Бозон Хиггсінің массасы қандай?",
+   "lang": "kk",
+   "answerable": false,
+   "source": "ai_draft"
+  },
+  "rag-29": {
+   "q": "Қазақ ұлттық домбыра музыкасының тарихы қандай?",
+   "lang": "kk",
+   "answerable": false,
+   "source": "ai_draft"
+  },
+  "rag-30": {
+   "q": "Жүрек инфарктын емдеудің заманауи әдістері қандай?",
+   "lang": "kk",
+   "answerable": false,
+   "source": "ai_draft"
+  }
+ },
+ "answers": {
+  "rag-01": {
+   "status": "ok",
+   "question": "What deep learning methods are used for classifying medical images?",
+   "lang": "en",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Based on the provided records, the following deep learning methods are used for classifying medical images:\n\n- **Chest X-ray Classification**: DenseNet121, ResNet50, and a custom SimpleCNN are evaluated for detecting pulmonary infiltrations using cross-entropy loss and the Adam optimizer [1]. Additionally, a simple sequential convolutional neural network (CNN) model is utilized to detect pneumonia from X-ray images [2].\n- **Mammogram Image Classification**: Deep CNN architectures, including ResNet18 and a specially created CNN, are applied to mammograms [3]. Furthermore, a dual-view framework called FusionView-Net (FV-Net) combines mediolateral oblique (MLO) and craniocaudal (CC) views to enhance diagnostic precision in breast cancer classification [3].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1223,
+     "title": "COMPARATIVE ANALYSIS OF DEEP LEARNING MODELS FOR CHEST DISEASE DIAGNOSIS USING NIH X-RAY DATASET",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/25DECX4995",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/922"
+    },
+    {
+     "n": 2,
+     "article_id": 1094,
+     "title": "A DEEP LEARNING MODEL FOR PNEUMONIA DETECTION FROM X-RAY IMAGES",
+     "year": 2023,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/14ASWX8861",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/287"
+    },
+    {
+     "n": 3,
+     "article_id": 1198,
+     "title": "FUSION VIEW-NET: DUAL-VIEW DEEP LEARNING FOR ROBUST MAMMOGRAPHIC BREAST CANCER CLASSIFICATION",
+     "year": 2025,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/23OUMR1748",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/834"
+    }
+   ],
+   "retrieved": [
+    1223,
+    1094,
+    1198,
+    1203,
+    984,
+    1210,
+    972,
+    1199
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 2728,
+     "candidatesTokenCount": 163,
+     "totalTokenCount": 2891,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 2728
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 13645
+  },
+  "rag-02": {
+   "status": "ok",
+   "question": "Which machine learning models are applied to time series forecasting in these papers?",
+   "lang": "en",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Based on the provided records, the following machine learning and deep learning models are applied to time series forecasting:\n\n- **Forecaster Autoreg** and **Neural Network** models for predicting hourly electricity consumption time series [1].\n- **XGBoost (gradient-enhanced regressors)**, **Random Forest (RF)**, and **Long Short-Term Memory (LSTM)** networks for forecasting smart building electricity consumption time series [2].\n- **Linear regression** and other machine learning tools for agricultural yield time series analysis and forecasting [3].\n- **Deep Sparse Transformer Network (DSTN)** for forecasting air pollutant emission time series [8]. \n\n*(Note: Record [4] also uses a fuzzy model for one-dimensional network traffic time series forecasting [4], and record [7] applies the statistical ARIMA method [7]).*",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1093,
+     "title": "FORECASTING ELECTRICITY CONSUMPTION: CASE STUDY IN ASTANA",
+     "year": 2023,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/14TRMF1662",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/285"
+    },
+    {
+     "n": 2,
+     "article_id": 1162,
+     "title": "COMPARATIVE ANALYSIS OF VARIOUS FORECAST MODELS OF ELECTRICITY CONSUMPTION IN SMART BUILDINGS",
+     "year": 2025,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/21AJSD8750",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/641"
+    },
+    {
+     "n": 3,
+     "article_id": 1127,
+     "title": "APPLYING MACHINE LEARNING FOR ANALYSIS AND FORECASTING OF AGRICULTURAL CROP YIELDS",
+     "year": 2024,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/17LKYF9288",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/474"
+    },
+    {
+     "n": 4,
+     "article_id": 1015,
+     "title": "FUZZY MODEL FOR TIME SERIES FORECASTING",
+     "year": 2023,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/13EOTU7482",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/187"
+    },
+    {
+     "n": 7,
+     "article_id": 985,
+     "title": "TIME SERIES FORECASTING BY THE ARIMA METHOD",
+     "year": 2022,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/HFCH4395",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/51"
+    },
+    {
+     "n": 8,
+     "article_id": 1218,
+     "title": "DEVELOPMENT OF TIME SERIES FORECASTING MODELS FOR AIR POLLUTION BASED ON DEEP SPARSE TRANSFORMER NETWORKS",
+     "year": 2025,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/23VUWJ5711",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/913"
+    }
+   ],
+   "retrieved": [
+    1093,
+    1162,
+    1127,
+    1015,
+    1192,
+    1058,
+    985,
+    1218
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 2652,
+     "candidatesTokenCount": 171,
+     "totalTokenCount": 2823,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 2652
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4105
+  },
+  "rag-03": {
+   "status": "ok",
+   "question": "What cybersecurity threats and information security problems are studied?",
+   "lang": "en",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "The provided records study several cybersecurity threats and problems:\n\n- **Attacks and Vulnerabilities in Smart Cities and Wireless IoT**: Cyber attacks and vulnerabilities targeting wireless networks in smart cities, including pipelines, transportation, and industrial life support systems [2][8].\n- **Threats to Industrial IoT (IIoT) and Edge Computing**: Physical and software-informational attacks exploiting increased attack surfaces, physical availability, and resource constraints in IIoT edge computing [7].\n- **Resource Constraints and Complexities in IoT**: Vulnerabilities arising from limited device computing resources, dynamic networks, and the limitations of traditional encryption, intrusion detection, and classical machine learning [4].\n- **Evolving Network Attacks and Cellular Systems**: Complex network attacks on cellular communication systems where static detection methods fail [6], as well as unknown threats and high false positives challenging traditional SIEM systems [3].\n- **Social Engineering and Human Factors**: Phishing and social-engineering attacks exploiting users, exacerbated by the lack of local-language security training [5].\n- **Security System Effectiveness**: Difficulties in evaluating information security system effectiveness amid system complexity and diverse threats [1].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1091,
+     "title": "INVESTIGATION OF THE METHOD OF EVALUATING THE EFFECTIVENESS OF THE INFORMATION SECURITY SYSTEM BASED ON FUZZY INFERENCE",
+     "year": 2023,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/13DZEV3953",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/275"
+    },
+    {
+     "n": 2,
+     "article_id": 1394,
+     "title": "Development of a penetration testing methodology for wireless networks to enhance smart city security in Kazakhstan",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2024/4.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/267"
+    },
+    {
+     "n": 3,
+     "article_id": 1390,
+     "title": "Machine learning algorithms in SIEM systems for enhanced detection and management of security events",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2024/3.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/262"
+    },
+    {
+     "n": 4,
+     "article_id": 1186,
+     "title": "METHODS OF INFORMATION SECURITY IN THE INTERNET OF THINGS (IOT) NETWORKS USING QUANTUM MACHINE LEARNING",
+     "year": 2025,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/22JIEN1491",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/755"
+    },
+    {
+     "n": 5,
+     "article_id": 1275,
+     "title": "Adaptive Learning Methodology for Cybersecurity Culture through Simulations and Gamification",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/YXUR4896",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1158"
+    },
+    {
+     "n": 6,
+     "article_id": 1367,
+     "title": "Detecting and classifying network attacks with Splunk Machine Learning Toolkit",
+     "year": 2023,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2023/1.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/144"
+    },
+    {
+     "n": 7,
+     "article_id": 1191,
+     "title": "EVALUATING AN ANALYTICAL MODEL OF CYBERATTACK EFFECTS ON AN IIoT SYSTEM WITH EDGE COMPUTING CAPABILITIES",
+     "year": 2025,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/22DOKU3034",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/782"
+    },
+    {
+     "n": 8,
+     "article_id": 1163,
+     "title": "A METHOD OF VULNERABILITY ANALYSIS IN WIRELESS INTERNET OF THINGS NETWORKS FOR SMART CITY INFRASTRUCTURES",
+     "year": 2024,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/20VPSX8675",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/645"
+    }
+   ],
+   "retrieved": [
+    1091,
+    1394,
+    1390,
+    1186,
+    1275,
+    1367,
+    1191,
+    1163
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 2931,
+     "candidatesTokenCount": 234,
+     "totalTokenCount": 3165,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 2931
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4720
+  },
+  "rag-04": {
+   "status": "ok",
+   "question": "How is natural language processing applied to the Kazakh language?",
+   "lang": "en",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Natural language processing (NLP) is applied to the Kazakh language across several domains:\n\n- **Question-Answering (QA):** Multilingual models like mT5, GPT-4-turbo, mBERT, and XLM-R, alongside native models like Kaz-RoBERTa, have been adapted to Kazakh via fine-tuning, adapter modules, and data augmentation on the sKQuAD dataset [1].\n- **Sentiment Analysis:** Evaluated using rule-based techniques (which excel in literary texts) and machine learning models such as Logistic Regression, Multinomial Naive Bayes, Decision Trees, Random Forest, and XGBoost on news, literature, and reviews [4].\n- **Corpus Linguistics and Causality:** Causal structures in texts are annotated and systematized under the KazCausal scheme into synthetic, analytic, and analytico-synthetic constructions to support NLP tasks [6].\n- **Near-Duplicate Detection:** Implemented for Kazakh scientific texts using text canonicalization, dense semantic embeddings, and multi-stage candidate filtering to address morphological complexity [7].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1155,
+     "title": "COMPARATIVE ANALYSIS OF MULTILINGUAL QA MODELS AND THEIR ADAPTATION TO THE KAZAKH LANGUAGE",
+     "year": 2024,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/19WHRK2878",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/626"
+    },
+    {
+     "n": 4,
+     "article_id": 1126,
+     "title": "COMPARATIVE EFFECTIVENESS OF RULE-BASED AND MACHINE LEARNING METHODS IN SENTIMENT ANALYSIS OF KAZAKH LANGUAGE TEXTS",
+     "year": 2024,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/17RHPH9724",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/467"
+    },
+    {
+     "n": 6,
+     "article_id": 1405,
+     "title": "TYPOLOGICAL DIFFERENCES BETWEEN SYNTHETIC AND ANALYTICAL CAUSAL STRUCTURES IN THE KAZAKH LANGUAGE",
+     "year": 2026,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2026/1.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/350"
+    },
+    {
+     "n": 7,
+     "article_id": 1254,
+     "title": "SCALABLE NEAR-DUPLICATE DETECTION IN KAZAKH SCIENTIFIC TEXTS VIA SEMANTIC EMBEDDINGS AND OPTIMIZED CANDIDATE FILTERING",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/25NVVS5297",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1029"
+    }
+   ],
+   "retrieved": [
+    1155,
+    1376,
+    1166,
+    1126,
+    1395,
+    1405,
+    1254,
+    1255
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 3183,
+     "candidatesTokenCount": 219,
+     "totalTokenCount": 3402,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3183
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 3662
+  },
+  "rag-05": {
+   "status": "ok",
+   "question": "What research exists on smart city and internet of things systems?",
+   "lang": "en",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Several studies examine the intersection of smart city and Internet of Things (IoT) systems:\n\n- **Cybersecurity in Wireless IoT Networks**: Research proposes vulnerability analysis and threat modeling for wireless IoT networks in smart city infrastructures such as transportation, pipelines, and life-support systems [1]. Another study develops a penetration testing methodology specifically to identify and mitigate wireless network vulnerabilities in Kazakhstan's smart cities [4].\n- **Urban Agriculture**: A study designs a mathematical model integrating IoT sensors to optimize water use efficiency and energy consumption in hydroponic vertical farming setups for sustainable urban agriculture [2].\n- **Smart Buildings and Devices**: Research compares machine learning, statistical, and hybrid models applied to IoT data to forecast electricity consumption in smart buildings [7]. Additionally, another paper analyzes communication standards, proprietary protocols, and gateway middleware to resolve interoperability challenges among heterogeneous IoT devices [5].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1163,
+     "title": "A METHOD OF VULNERABILITY ANALYSIS IN WIRELESS INTERNET OF THINGS NETWORKS FOR SMART CITY INFRASTRUCTURES",
+     "year": 2024,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/20VPSX8675",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/645"
+    },
+    {
+     "n": 2,
+     "article_id": 1167,
+     "title": "ADVANCES IN THE DESIGN AND OPTIMIZATION OF SMART IRRIGATION SYSTEMS FOR SUSTAINABLE URBAN VERTICAL FARMING",
+     "year": 2024,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/20NNYR9391",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/654"
+    },
+    {
+     "n": 4,
+     "article_id": 1394,
+     "title": "Development of a penetration testing methodology for wireless networks to enhance smart city security in Kazakhstan",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2024/4.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/267"
+    },
+    {
+     "n": 5,
+     "article_id": 1125,
+     "title": "AN ANALYSIS OF THE HETEROGENEOUS IOT DEVICE NETWORK INTERACTION IN A CYBER-PHYSICAL SYSTEM",
+     "year": 2023,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/16ENNA6243",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/463"
+    },
+    {
+     "n": 7,
+     "article_id": 1162,
+     "title": "COMPARATIVE ANALYSIS OF VARIOUS FORECAST MODELS OF ELECTRICITY CONSUMPTION IN SMART BUILDINGS",
+     "year": 2025,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/21AJSD8750",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/641"
+    }
+   ],
+   "retrieved": [
+    1163,
+    1167,
+    991,
+    1394,
+    1125,
+    1178,
+    1162,
+    1082
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 2734,
+     "candidatesTokenCount": 174,
+     "totalTokenCount": 2908,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 2734
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4381
+  },
+  "rag-06": {
+   "status": "ok",
+   "question": "What is studied about blockchain and cryptocurrency?",
+   "lang": "en",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "The provided records study several aspects of blockchain technology and cryptocurrency:\n\n- **Ethereum and Cryptocurrencies:** Research examines Ethereum as a platform for launching cryptocurrencies and executing smart contracts using its native cryptographic token, ether, which is traded on exchanges and used to power applications [1].\n- **Data Protection and Finance:** Blockchain is investigated for improving transparency in state reporting and securing financial systems against threats like phishing, hacking, and compromised accounts [2].\n- **Scalability and Consensus:** Studies explore Directed Acyclic Graphs (DAGs) as scalable, energy-efficient alternatives to traditional blockchains and mechanisms like Proof of Work and Proof of Stake, with applications in IoT ecosystems [3], as well as sharding on masternodes to boost transaction speeds for environmental monitoring [6].\n- **Identity and Security:** Research develops architectures for decentralized identity management in IoT [5] and security ontologies (VotingOntoSec) for risk modeling in blockchain electronic voting [8].\n- **Bibliometrics:** A bibliometric study analyzes 719 articles on blockchain concepts within computer science [4].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1079,
+     "title": "DISTRIBUTION OF ETHEREUM BLOCKCHAIN ADDRESSES",
+     "year": 2020,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/AITU.2020.36.57.005",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/259"
+    },
+    {
+     "n": 2,
+     "article_id": 1077,
+     "title": "BLOCKCHAIN AS DATA PROTECTION IN FINANCE",
+     "year": 2022,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/12ZATX3943",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/256"
+    },
+    {
+     "n": 3,
+     "article_id": 1121,
+     "title": "DEVELOPMENT OF DAG BLOCKCHAIN MODEL",
+     "year": 2023,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/16CGOY7609",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/458"
+    },
+    {
+     "n": 4,
+     "article_id": 1110,
+     "title": "A BIBLIOMETRIC STUDY ON BLOCKCHAIN CONCEPT: A THEME ANALYSIS AND FUTURE DIRECTIONS FOR COMPUTER SCIENCE TRAINING",
+     "year": 2023,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/15OWJC3702",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/409"
+    },
+    {
+     "n": 5,
+     "article_id": 1222,
+     "title": "DECENTRALIZED IDENTITY AND ACCESS MANAGEMENT IN INTERNET OF THINGS SYSTEMS BASED ON BLOCKCHAIN",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/25DQCA5653",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/921"
+    },
+    {
+     "n": 6,
+     "article_id": 1140,
+     "title": "ANALYSIS OF THE IMPACT OF SHARDING ON THE SCALABILITY AND EFFICIENCY OF BLOCKCHAIN TECHNOLOGIES FOR THE CREATION OF INFORMATION-ANALYTICAL SYSTEMS FOR ENVIRONMENTAL MONITORING OF EMISSIONS INTO THE ENVIRONMENT",
+     "year": 2024,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/18VIFS4010",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/572"
+    },
+    {
+     "n": 8,
+     "article_id": 1282,
+     "title": "VOTINGONTOSEC: A SECURITY ONTOLOGY FOR RISK MODELING IN ELECTRONIC VOTING SYSTEMS",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/RPCC6318",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1177"
+    }
+   ],
+   "retrieved": [
+    1079,
+    1077,
+    1121,
+    1110,
+    1222,
+    1140,
+    988,
+    1282
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 2686,
+     "candidatesTokenCount": 219,
+     "totalTokenCount": 2905,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 2686
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4045
+  },
+  "rag-07": {
+   "status": "ok",
+   "question": "How is digital transformation affecting higher education in Kazakhstan?",
+   "lang": "en",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "In Kazakhstan's higher education, digital transformation is driving several key developments:\n\n- **Continuous Professional Development:** Socio-economic and digital transformations have made educator proficiency a vital factor influencing education quality, requiring a cohesive system for ongoing professional growth, lifelong learning, and non-formal education [3]. Microqualification programmes are also integrated as strategic tools to update competencies amid changing educational requirements [1].\n- **Pedagogical and AI Integration:** Implementation of IT programs and national mandates for digital transformation promote the integration of artificial intelligence (such as teacher-curated AI frameworks) into teaching, shifting methods from rote memorization toward active semantic use and creative problem-solving [4][8].\n- **Data Analytics and Administration:** Universities are adopting educational analytics, BI systems, and interactive dashboards to monitor student trajectories via digital graduate profiles and automate faculty KPI evaluations, reducing administrative burdens and supporting synchronized decision-making [2][7].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1157,
+     "title": "EDUCATIONAL PROGRAMMES OF MICROQUALIFICATIONS AS AN EFFECTIVE TOOL FOR IMPLEMENTING THE PRINCIPLE OF CONTINUITY OF EDUCATION IN THE PROFESSIONAL ACTIVITY OF A MODERN UNIVERSITY TEACHER",
+     "year": 2024,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/19QLRX8424",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/628"
+    },
+    {
+     "n": 2,
+     "article_id": 1202,
+     "title": "APPLYING DATA ANALYTICS AND BI SYSTEMS TO BUILD A STUDENT DIGITAL PROFILE: THE CASE OF ASTANA IT UNIVERSITY",
+     "year": 2025,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/23JOZI8138",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/876"
+    },
+    {
+     "n": 3,
+     "article_id": 1120,
+     "title": "DEVELOPMENT OF A METHOD FOR COMBINING DATA IN ORDER TO PREVENT DUPLICATION OF RECORDS IN THE DATABASE OF THE INFORMATION SYSTEM FOR THE DEVELOPMENT OF METHODOLOGICAL COMPETENCE OF TEACHERS OF IT DISCIPLINES",
+     "year": 2023,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/16BTVH4487",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/454"
+    },
+    {
+     "n": 4,
+     "article_id": 1028,
+     "title": "INFORMATION TECHNOLOGIES AND THE FUTURE OF EDUCATION IN THE REPUBLIC OF KAZAKHSTAN",
+     "year": 2020,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/AITU.2020.1.63639",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/202"
+    },
+    {
+     "n": 7,
+     "article_id": 1194,
+     "title": "DEVELOPMENT AND IMPLEMENTATION OF AN AUTOMATED WEB-BASED KPI MANAGEMENT AND DASHBOARD SYSTEM AT ASTANA IT UNIVERSITY",
+     "year": 2025,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/23MZIN6824",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/830"
+    },
+    {
+     "n": 8,
+     "article_id": 1249,
+     "title": "TEACHER-CURATED AI FOR COMMUNICATIVE CHINESE ACQUISITION IN UNIVERSITIES OF KAZAKHSTAN",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/LHFX3759",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1009"
+    }
+   ],
+   "retrieved": [
+    1157,
+    1202,
+    1120,
+    1028,
+    1057,
+    1018,
+    1194,
+    1249
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 2697,
+     "candidatesTokenCount": 185,
+     "totalTokenCount": 2882,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 2697
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4454
+  },
+  "rag-08": {
+   "status": "ok",
+   "question": "Which methods are used to detect objects in images with neural networks?",
+   "lang": "en",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "The provided records describe several neural network methods for detecting and classifying objects in images:\n\n- **Convolutional Neural Networks (CNNs)**: Used across multiple tasks, including an 8-layer CNN for real-time traffic sign detection [4], deep CNNs for face mask recognition [6], general image analysis for face detection [5], gravitational lensing detection [1], and pneumonia detection from X-ray images [8].  \n- **YOLO Architectures**: A lightweight YOLOv5 model utilizing the Mosaic data augmentation method and GIoU loss function for bounding box regression is used for face mask detection [6]. Additionally, YOLOv8 models (YOLOv8n and YOLOv8m) are used for general object detection [7].  \n- **Vision Transformers**: The RT-DETR-L architecture is applied for object detection tasks on the COCO dataset [7].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1007,
+     "title": "PERFORMANCE COMPARISON OF NEURAL NETWORKS IN GRAVITATIONAL LENSING DETECTION",
+     "year": 2023,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/13PQRV7503",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/137"
+    },
+    {
+     "n": 4,
+     "article_id": 972,
+     "title": "TRAFFIC SIGN RECOGNITION WITH CONVOLUTIONAL NEURAL NETWORK",
+     "year": 2022,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/12YZFG6952",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/20"
+    },
+    {
+     "n": 5,
+     "article_id": 1029,
+     "title": "ANALYSIS OF METHODS FOR DETECTING FACES IN AN IMAGE",
+     "year": 2021,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/AITU.2021.48.48.007",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/203"
+    },
+    {
+     "n": 6,
+     "article_id": 984,
+     "title": "DEEP LEARNING-BASED FACE MASK DETECTION USING YOLOV5 MODEL",
+     "year": 2022,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/12TXQS9259",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/49"
+    },
+    {
+     "n": 7,
+     "article_id": 1270,
+     "title": "TASK-AWARE EVALUATION OF JPEG RECOMPRESSION AND RGB BIT-DEPTH REDUCTION FOR OBJECT DETECTION",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/TRMD1403",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1139"
+    },
+    {
+     "n": 8,
+     "article_id": 1094,
+     "title": "A DEEP LEARNING MODEL FOR PNEUMONIA DETECTION FROM X-RAY IMAGES",
+     "year": 2023,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/14ASWX8861",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/287"
+    }
+   ],
+   "retrieved": [
+    1007,
+    1107,
+    1177,
+    972,
+    1029,
+    984,
+    1270,
+    1094
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 2741,
+     "candidatesTokenCount": 182,
+     "totalTokenCount": 2923,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 2741
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4024
+  },
+  "rag-09": {
+   "status": "ok",
+   "question": "Какие методы машинного обучения применяются для прогнозирования?",
+   "lang": "ru",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "В представленных записях упоминаются следующие методы машинного обучения для задач прогнозирования:\n\n* Для прогнозирования урожайности пшеницы на основе метеоданных используются линейные алгоритмы, деревья решений и алгоритмы бустинга [1].\n* Для многоузлового и многоэтапного прогнозирования температуры в центрах обработки данных применяется структура пространственно-временной графовой нейронной сети, основанной на физике (SGPINN), использующая физически обоснованное машинное обучение [2].\n* В системах SIEM алгоритмы машинного обучения задействуются в предиктивной аналитике для выявления угроз и аномалий [4].\n* В задаче реконструкции данных для прогнозирования значений отдельных байтов используется модель Random Forest [7].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1387,
+     "title": "Модель определения факторов, влияющих на урожайность пшеницы, с помощью машинного обучения",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/3007-0155/bulmathenu.2024/2.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/235"
+    },
+    {
+     "n": 2,
+     "article_id": 1268,
+     "title": "SPATIOTEMPORAL GRAPH PHYSICS-INFORMED NEURAL NETWORKS FOR DATA CENTER THERMAL MODELING",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/VRFC6399",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1132"
+    },
+    {
+     "n": 4,
+     "article_id": 1390,
+     "title": "Алгоритмы машинного обучения в системах SIEM для усовершенствованного обнаружения и управления событиями безопасности",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2024/3.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/262"
+    },
+    {
+     "n": 7,
+     "article_id": 1276,
+     "title": "Новый подход к реконструкции на уровне байтов для улучшения восстановления данных цифровой криминалистики на основе ML",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/MXHY2915",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1163"
+    }
+   ],
+   "retrieved": [
+    1387,
+    1268,
+    1367,
+    1390,
+    1364,
+    1259,
+    1276,
+    1401
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 3558,
+     "candidatesTokenCount": 170,
+     "totalTokenCount": 3728,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3558
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 3029
+  },
+  "rag-10": {
+   "status": "ok",
+   "question": "Какие проблемы информационной безопасности и киберзащиты рассматриваются в статьях?",
+   "lang": "ru",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "В представленных статьях рассматриваются следующие проблемы:\n\n* Неэффективность традиционных систем SIEM и классических методов (сигнатурного анализа) для выявления сложных киберугроз; для этого предлагается внедрение машинного обучения [1][4].\n* Динамическая оценка безопасности ИС в условиях неполноты данных мониторинга с помощью графов атак и марковских моделей [2].\n* Постепенное ухудшение состояния безопасности ИТ-инфраструктуры со временем и обеспечение ее апериодической робастной устойчивости функциями Ляпунова [3].\n* Уязвимости беспроводных сетей в экосистеме умных городов Казахстана и методика тестирования на проникновение [5].\n* Уязвимости и кибератаки на базовую архитектуру и телеметрические каналы БПЛА (протокол MAVLink), требующие многоуровневой защиты [6].\n* Обеспечение конфиденциальности данных и криптостойкости с помощью разработки симметричного блочного шифра «CF» и анализа лавинного эффекта [8].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1390,
+     "title": "Алгоритмы машинного обучения в системах SIEM для усовершенствованного обнаружения и управления событиями безопасности",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2024/3.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/262"
+    },
+    {
+     "n": 2,
+     "article_id": 1240,
+     "title": "«Динамическое определение параметров безопасности информационной системы на основе графов атак и марковских моделей в условиях неопределённости»",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/25EXWB8090",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/978"
+    },
+    {
+     "n": 3,
+     "article_id": 1267,
+     "title": "АНАЛИЗ АПЕРИОДИЧЕСКОЙ РОБАСТНОЙ УСТОЙЧИВОСТИ ДИНАМИКИ АКТИВОВ КИБЕРЗАЩИТЫ МЕТОДОМ ГРАДИЕНТНО-СКОРОСТНОЙ ВЕКТОРНОЙ ФУНКЦИИ ЛЯПУНОВА",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/VUTC4044",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1129"
+    },
+    {
+     "n": 4,
+     "article_id": 1367,
+     "title": "Детектирование и классификация сетевых атак с помощью Splunk Machine Learning Toolkit",
+     "year": 2023,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2023/1.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/144"
+    },
+    {
+     "n": 5,
+     "article_id": 1394,
+     "title": "Разработка методики тестирования на проникновение в беспроводных сетях для повышения безопасности умного города в Казахстане",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2024/4.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/267"
+    },
+    {
+     "n": 6,
+     "article_id": 1248,
+     "title": "РАЗРАБОТКА И ВЕРИФИКАЦИЯ АРХИТЕКТУРЫ КИБЕРЗАЩИТЫ ТЕЛЕМЕТРИИ БПЛА НА ОСНОВЕ СИМУЛЯЦИОННОГО МОДЕЛИРОВАНИЯ",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/25GEVU5826",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1007"
+    },
+    {
+     "n": 8,
+     "article_id": 1328,
+     "title": "Блочный алгоритм шифрования CF и исследование его критерий лавинного эффекта",
+     "year": 2022,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2022/1.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/62"
+    }
+   ],
+   "retrieved": [
+    1390,
+    1240,
+    1267,
+    1367,
+    1394,
+    1248,
+    1401,
+    1328
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 3839,
+     "candidatesTokenCount": 240,
+     "totalTokenCount": 4079,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3839
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4335
+  },
+  "rag-11": {
+   "status": "ok",
+   "question": "Что известно о цифровой криминалистике?",
+   "lang": "ru",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "В области цифровой криминалистики представлены следующие исследования:\n\n1. **Анализ активности в веб-браузерах**: Веб-браузеры служат критически важным источником доказательств (история просмотров, поисковые запросы, домены, cookies, кэш) [1]. Для автоматизации анализа предложен метод на базе машинного обучения: данные истории структурируются и классифицируются по сходству с помощью алгоритма k-ближайших соседей (k-NN) [1].\n2. **Восстановление данных (data recovery)**: Традиционные методы (сигнатурный карвинг, анализ метаданных) восстанавливают лишь 30–60% данных на современных SSD, при фрагментации или командах TRIM [2]. Разработан ансамблевый фреймворк машинного обучения (Random Forest, Gradient Boosting и нейросеть с взвешенным голосованием), выполняющий побайтовую реконструкцию поврежденных файлов (PDF, изображения, документы, видео) в NTFS, ext4 и APFS [2]. Он показал точность восстановления 89,3% (и 92,1% на уровне байтов), опередив инструменты Autopsy (62,4%) и EnCase [2].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1243,
+     "title": "IDENTIFYING USER BEHAVIORAL PATTERNS IN WEB BROWSER ACTIVITY USING THE K-NEAREST NEIGHBORS ALGORITHM",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/BTTB5517",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/996"
+    },
+    {
+     "n": 2,
+     "article_id": 1276,
+     "title": "Новый подход к реконструкции на уровне байтов для улучшения восстановления данных цифровой криминалистики на основе ML",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/MXHY2915",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1163"
+    }
+   ],
+   "retrieved": [
+    1243,
+    1276,
+    1394,
+    1238,
+    1362,
+    1403,
+    1245,
+    1070
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 3578,
+     "candidatesTokenCount": 280,
+     "totalTokenCount": 3858,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3578
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4405
+  },
+  "rag-12": {
+   "status": "ok",
+   "question": "Какие результаты получены о сходимости рядов Фурье?",
+   "lang": "ru",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "В представленных статьях рассмотрены следующие результаты о сходимости рядов Фурье:\n\n* **Абсолютная сходимость:** Исследованы проблемы теории суммируемости и абсолютной сходимости тригонометрических рядов Фурье, включая постановки задач П. Л. Ульянова [1].\n* **Ряды Виленкина – Фурье:** Для одномерных рядов доказана точность достаточного условия сходимости средних Чезаро отрицательного порядка в метрике $L_p$ (в терминах модуля непрерывности): построена непрерывная функция с определёнными условиями на модуль непрерывности, для которой указанные средние расходятся в $L_p$ [3].\n* **Дифференциальные системы:** Рассмотрена линейная однородная система, коэффициенты которой представлены в виде абсолютно и равномерно сходящихся рядов Фурье с медленно меняющимися коэффициентами и частотой, и найдены условия ее приведения к треугольному виду [5]. \n* **Множества единственности:** Изучены множества единственности $U$ и $U(T)$ для регулярных методов суммирования тригонометрических рядов [7].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1316,
+     "title": "Преобразования и абсолютная сходимость тригонометрических рядов Фурье",
+     "year": 2019,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/49"
+    },
+    {
+     "n": 3,
+     "article_id": 1346,
+     "title": "Средние Чез`аро отрицательного порядка одномерного ряда Виленкина-Фурье",
+     "year": 2021,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2021/2.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/89"
+    },
+    {
+     "n": 5,
+     "article_id": 1332,
+     "title": "О приведении линейной системы дифференциальных уравнений с коэффициентами осциллирующего типа к треугольному виду в нерезонансном случае",
+     "year": 2020,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/67"
+    },
+    {
+     "n": 7,
+     "article_id": 1306,
+     "title": "Множества единственности для регулярных методов суммирования",
+     "year": 2018,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/37"
+    }
+   ],
+   "retrieved": [
+    1316,
+    1399,
+    1346,
+    1366,
+    1332,
+    1289,
+    1306,
+    1290
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 3274,
+     "candidatesTokenCount": 266,
+     "totalTokenCount": 3540,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3274
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4361
+  },
+  "rag-13": {
+   "status": "ok",
+   "question": "Как цифровизация влияет на образование и дистанционное обучение?",
+   "lang": "ru",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Цифровизация оказывает разностороннее влияние на образование:\n\n* Внедрение IT-программ в учебный процесс вносит изменения в педагогические требования, этику, дисциплину учащихся и содержание дисциплин [5]. Цифровизация также связана с зависимостью современного поколения от социальных сетей и мессенджеров, влияющей на здоровье и знания [5].\n* В эпоху цифровых трансформаций мастерство преподавателя напрямую определяет качество обучения студентов, вызывая необходимость непрерывного профессионального развития педагогов [7].\n* Разрабатываются цифровые решения: платформы персонализированного обучения на фоне нестабильности среды (пандемия Covid-19) [1], мобильные приложения (например, Green IQ для экологических компетенций) [2], а также системы на основе ИИ для учебной поддержки и критериального оценивания [4].\n\nОтдельно специфика собственно «дистанционного обучения» в представленных записях детально не рассматривается.",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1354,
+     "title": "Проект персональной образовательной платформы поддержки персонализированного обучения учащихся старшей школы",
+     "year": 2021,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2021/4.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/98"
+    },
+    {
+     "n": 2,
+     "article_id": 1283,
+     "title": "ОЦЕНКА МОБИЛЬНОГО ПРИЛОЖЕНИЯ ДЛЯ РАЗВИТИЯ ЭКОЛОГИЧЕСКОЙ КОМПЕТЕНТНОСТИ УЧАЩИХСЯ: КВАЗИЭКСПЕРИМЕНТАЛЬНОЕ ИССЛЕДОВАНИЕ",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/MRCC6435",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1191"
+    },
+    {
+     "n": 4,
+     "article_id": 1280,
+     "title": "CRITERION-GUIDED AI ARCHITECTURE FOR LEARNING SUPPORT AND PRELIMINARY STUDENT ASSESSMENT",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/LSGM5046",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1173"
+    },
+    {
+     "n": 5,
+     "article_id": 1028,
+     "title": "INFORMATION TECHNOLOGIES AND THE FUTURE OF EDUCATION IN THE REPUBLIC OF KAZAKHSTAN",
+     "year": 2020,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/AITU.2020.1.63639",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/202"
+    },
+    {
+     "n": 7,
+     "article_id": 1120,
+     "title": "DEVELOPMENT OF A METHOD FOR COMBINING DATA IN ORDER TO PREVENT DUPLICATION OF RECORDS IN THE DATABASE OF THE INFORMATION SYSTEM FOR THE DEVELOPMENT OF METHODOLOGICAL COMPETENCE OF TEACHERS OF IT DISCIPLINES",
+     "year": 2023,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/16BTVH4487",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/454"
+    }
+   ],
+   "retrieved": [
+    1354,
+    1283,
+    1042,
+    1280,
+    1028,
+    1333,
+    1120,
+    1276
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 3796,
+     "candidatesTokenCount": 208,
+     "totalTokenCount": 4004,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3796
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4097
+  },
+  "rag-14": {
+   "status": "ok",
+   "question": "Как обрабатывают тексты на казахском языке?",
+   "lang": "ru",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Для обработки текстов на казахском языке в представленных исследованиях применяются следующие методы:\n\n1. **Морфологическая сегментация:** в языковой модели KazMorphLM используется модуль сегментации на основе правил с набором из 230 суффиксов (14 грамматических категорий), а также механизмы проверки сингармонизма гласных и правил ассимиляции согласных для точного определения границ морфем [1].\n2. **Предобработка веб-текстов:** в специализированном конвейере краулинга для казахскоязычных корпусов выполняются нормализация Unicode, исправление транслитерации, очистка от шаблонного кода и дедупликация на уровне фрагментов [4].\n3. **Корпусная разметка и аннотирование:** применяется схема KazCausal для ручного аннотирования и систематизации каузальных конструкций (разделение на причину, следствие, маркеры и морфологические особенности) [2].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1255,
+     "title": "KAZMORPHLM: MORPHEME-AWARE LANGUAGE MODEL FOR KAZAKH AUTOMATIC SPEECH RECOGNITION",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/25SCDM2312",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1030"
+    },
+    {
+     "n": 2,
+     "article_id": 1405,
+     "title": "ТИПОЛОГИЧЕСКИЕ РАЗЛИЧИЯ СИНТЕТИЧЕСКИХ И АНАЛИТИЧЕСКИХ ПРИЧИННЫХ СТРУКТУР В КАЗАХСКОМ ЯЗЫКЕ",
+     "year": 2026,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2026/1.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/350"
+    },
+    {
+     "n": 4,
+     "article_id": 1216,
+     "title": "BUILDING A DEEP SEARCH CRAWLER FOR THE KAZAKH LANGUAGE: A REPRODUCIBLE WEB-SCALE PIPELINE",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/25VBID7988",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/906"
+    }
+   ],
+   "retrieved": [
+    1255,
+    1405,
+    1376,
+    1216,
+    1395,
+    1249,
+    1394,
+    1070
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 3801,
+     "candidatesTokenCount": 221,
+     "totalTokenCount": 4022,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3801
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 3805
+  },
+  "rag-15": {
+   "status": "ok",
+   "question": "Как моделируют процессы теплообмена?",
+   "lang": "ru",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "В представленных статьях процессы теплообмена моделируются следующими способами:\n\n* С помощью физически обоснованных нейронных сетей: в центрах обработки данных предложена структура пространственно-временной графовой нейросети (SGPINN), где тепловое поле представляется в виде графа с использованием подхода на основе сопротивления и емкости [1].\n* Численным моделированием гидродинамики теплоносителей (например, воды и нефти) через уравнения Навье-Стокса, осредненные по Рейнольдсу, с учетом сильной зависимости динамической вязкости от температуры и перехода из ламинарного режима в турбулентный [2].\n* Гибридным подходом: объединением численного эксперимента в Ansys Fluent на базе стационарных осредненных уравнений Навье-Стокса для профилированных геликоидных трубок теплообменника и замкнутой математической модели теплообмена [3].\n* Посредством классических уравнений теплопроводности в рамках подхода компьютерного (вычислительного) поперечника для оптимальной дискретизации решений уравнений в частных производных [8].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1268,
+     "title": "SPATIOTEMPORAL GRAPH PHYSICS-INFORMED NEURAL NETWORKS FOR DATA CENTER THERMAL MODELING",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/VRFC6399",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1132"
+    },
+    {
+     "n": 2,
+     "article_id": 1357,
+     "title": "Численный расчет гидродинамики теплоносителей с учетом зависимости вязкости от температуры",
+     "year": 2022,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2022/4.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/102"
+    },
+    {
+     "n": 3,
+     "article_id": 1369,
+     "title": "Численное моделирование параметров теплоносителей в теплообменниках геликоидной формы",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2024/1.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/151"
+    },
+    {
+     "n": 8,
+     "article_id": 1307,
+     "title": "Дискретизация решений уравнений в частных производных в контексте Компьютерного (вычислительного) поперечника",
+     "year": 2019,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/39"
+    }
+   ],
+   "retrieved": [
+    1268,
+    1357,
+    1369,
+    1273,
+    1410,
+    1259,
+    1382,
+    1307
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 3569,
+     "candidatesTokenCount": 251,
+     "totalTokenCount": 3820,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3569
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4322
+  },
+  "rag-16": {
+   "status": "ok",
+   "question": "Машиналық оқыту әдістері қандай міндеттерде қолданылады?",
+   "lang": "kk",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Ұсынылған жазбаларға сәйкес, машиналық оқыту келесі міндеттерде қолданылады:\n\n1. **Ауыл шаруашылығында**: метеодеректер негізінде бидай өнімділігін болжау және ауа райының әсерін анықтау [1].\n2. **Киберқауіпсіздікте**: \n   - Ұялы байланыс желілерінде желілік шабуылдарды анықтау және жіктеу [2];\n   - SIEM жүйелерінде қауіптер мен аномалияларды анықтау, желілік трафикті талдау және автоматтандырылған оқиғаларға жауап беру [3].\n3. **Сөйлеуді өңдеуде**: қазақ тілінде сөйлеуді автоматты түрде тану (ASR), мәтінді транскрипциялау [4] және ауызша тілді сәйкестендіру [7].\n4. **Өндірістік қауіпсіздікте**: күрделі ортада жұмысшылардың жеке қорғаныс құралдарын автоматты түрде анықтау [5].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1387,
+     "title": "Бидай өнімділігіне әсер етуші факторларды машиналық оқытумен анықтаудың моделі",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/3007-0155/bulmathenu.2024/2.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/235"
+    },
+    {
+     "n": 2,
+     "article_id": 1367,
+     "title": "Splunk Machine Learning Toolkit көмегімен желілік шабуылдарды анықтау және жіктеу",
+     "year": 2023,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2023/1.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/144"
+    },
+    {
+     "n": 3,
+     "article_id": 1390,
+     "title": "Қауіпсіздік оқиғаларын тиімді анықтау мен басқарудағы SIEM жүйелеріндегі машиналық оқыту алгоритмдері",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2024/3.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/262"
+    },
+    {
+     "n": 4,
+     "article_id": 1376,
+     "title": "Қазақ тілін тану жүйесін өз бетінше оқыту",
+     "year": 2023,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2023/4.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/179"
+    },
+    {
+     "n": 5,
+     "article_id": 1401,
+     "title": "Көпдеңгейлі белгілерді біріктіру және кеңістіктік назар модуліне негізделген терең оқыту модельдері арқылы жеке қорғаныс құралдарын анықтау",
+     "year": 2025,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2025/2.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/319"
+    },
+    {
+     "n": 7,
+     "article_id": 1395,
+     "title": "Қазақ тіліне арналған Wav2Vec2 моделін пайдалана отырып, ауызша сөйлеу тілін сәйкестендіру",
+     "year": 2025,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2025/1.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/280"
+    }
+   ],
+   "retrieved": [
+    1387,
+    1367,
+    1390,
+    1376,
+    1401,
+    1359,
+    1395,
+    1340
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 5271,
+     "candidatesTokenCount": 301,
+     "totalTokenCount": 5572,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 5271
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4218
+  },
+  "rag-17": {
+   "status": "ok",
+   "question": "Киберқауіпсіздік және ақпараттық қорғау туралы қандай зерттеулер бар?",
+   "lang": "kk",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Киберқауіпсіздік пен ақпараттық қауіпсіздік саласында келесі зерттеулер бар:\n\n- Ақылды қалалардағы сымсыз желілердің осалдықтарын анықтауға арналған кешенді ену сынағы (penetration test) әдістемесі [1].\n- Қауіптерді, аномалияларды тиімді анықтау және инциденттерге автоматты жауап беру үшін машиналық оқытумен біріктірілген SIEM жүйесі [2].\n- Splunk Enterprise және Splunk Machine Learning Toolkit көмегімен желілік шабуылдарды анықтау мен жіктеу [3].\n- SDR платформасы мен GNU Radio арқылы ақылды ортадағы Zigbee желілерінің кедергілерге және радиоэлектрондық әсерге осалдығын талдау [5].\n- Симметриялық блокты CF шифрлау алгоритмінің құрылымы және оны «лавиндік эффект» пен «қатаң лавиндік эффектке» зерттеу [6].\n- Ақпараттық және автоматтандырылған жүйелердің сенімділігі мен ақаулыққа төзімділігін бағалау әдісі [4].\n- Ұйымның ішкі желісінде сақтау орындарының ішінара жоғалуына төзімді үлестірілген ақпаратты сақтау жүйесін тестілеу [7].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1394,
+     "title": "Қазақстандағы ақылды қалалардың қауіпсіздігін арттыру мақсатында сымсыз желілерге ену жолдары әдістемесін әзірлеу",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2024/4.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/267"
+    },
+    {
+     "n": 2,
+     "article_id": 1390,
+     "title": "Қауіпсіздік оқиғаларын тиімді анықтау мен басқарудағы SIEM жүйелеріндегі машиналық оқыту алгоритмдері",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2024/3.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/262"
+    },
+    {
+     "n": 3,
+     "article_id": 1367,
+     "title": "Splunk Machine Learning Toolkit көмегімен желілік шабуылдарды анықтау және жіктеу",
+     "year": 2023,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2023/1.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/144"
+    },
+    {
+     "n": 4,
+     "article_id": 1350,
+     "title": "Ақпараттық жүйелердің сенімділігі мен ақаулыққа төзімділігін бағалау бойынша шешімдер қабылдауды қолдануға арналған әдіс және ақпараттық технология",
+     "year": 2021,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2021/3.3",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/94"
+    },
+    {
+     "n": 5,
+     "article_id": 1403,
+     "title": "SDR көмегімен ақылды ортада Zigbee байланыс қауіпсіздігін талдау",
+     "year": 2025,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2025/3.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/328"
+    },
+    {
+     "n": 6,
+     "article_id": 1328,
+     "title": "CF блокты шифрлау алгоритмі және оны биттік шашырау эффектіне зерттеу",
+     "year": 2022,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2022/1.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/62"
+    },
+    {
+     "n": 7,
+     "article_id": 1323,
+     "title": "Сақтау орындарының ішінара жоғалуына төзімді көп өлшемді жұптық алгоритмдерін қолдана отырып, ақпаратты сақтау жүйесін тестілеу",
+     "year": 2019,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/56"
+    }
+   ],
+   "retrieved": [
+    1394,
+    1390,
+    1367,
+    1350,
+    1403,
+    1328,
+    1323,
+    1376
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 5687,
+     "candidatesTokenCount": 374,
+     "totalTokenCount": 6061,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 5687
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4941
+  },
+  "rag-18": {
+   "status": "ok",
+   "question": "Қазақ тілін автоматты өңдеу қалай жүзеге асады?",
+   "lang": "kk",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Қазақ тілін автоматты өңдеу мен тану бірнеше бағытта қарастырылған:\n\n1. **Сөзді автоматты түрде тану (ASR)**: Алдын ала дайындалған Wav2Vec2.0 және Wav2Vec2-XLSR үлгілері арқылы қазақша мазмұнды транскрипциялау жүргізіледі [1]. Жақсы бапталған wav2vec2.0-XLSR моделі kazcorpus сынақ жинағында 1,9% CER және 8,9% WER нәтижесін көрсеткен [1].\n2. **Ауызша сөйлеу тілін сәйкестендіру**: Алты тілді деректер жиынтығында бапталған XLSR Wav2Vec2 моделі қазақ тілі сияқты ресурстары аз сценарийлерде тілді анықтау үшін қолданылып, F1 92,9% және 93% дәлдікке қол жеткізген [2].\n3. **Мәтінді аннотациялау (NLP)**: KazCausal сұлбасы арқылы қазақ тіліндегі себеп-салдарлық құрылымдарды (синтетикалық, аналитика-синтетикалық, аналитикалық) формалды аннотациялық модельмен белгілеу және корпус құру жүзеге асырылады (F1=0.81, Cohen’s k=0.72) [3].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1376,
+     "title": "Қазақ тілін тану жүйесін өз бетінше оқыту",
+     "year": 2023,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2023/4.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/179"
+    },
+    {
+     "n": 2,
+     "article_id": 1395,
+     "title": "Қазақ тіліне арналған Wav2Vec2 моделін пайдалана отырып, ауызша сөйлеу тілін сәйкестендіру",
+     "year": 2025,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2025/1.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/280"
+    },
+    {
+     "n": 3,
+     "article_id": 1405,
+     "title": "ҚАЗАҚ ТІЛІНДЕГІ СИНТЕТИКАЛЫҚ ЖӘНЕ АНАЛИТИКАЛЫҚ СЕБЕПТІК ҚҰРЫЛЫМДАРДЫҢ ТИПОЛОГИЯЛЫҚ АЙЫРМАШЫЛЫҒЫ",
+     "year": 2026,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2026/1.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/350"
+    }
+   ],
+   "retrieved": [
+    1376,
+    1395,
+    1405,
+    1349,
+    1362,
+    1354,
+    1305,
+    1401
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 5428,
+     "candidatesTokenCount": 355,
+     "totalTokenCount": 5783,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 5428
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4518
+  },
+  "rag-19": {
+   "status": "ok",
+   "question": "Білім беруді цифрландыру қандай нәтиже береді?",
+   "lang": "kk",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Ұсынылған жазбалар бойынша білім беруді цифрландыру келесідей нәтижелер мен мүмкіндіктер береді:\n\n1. Оқу үдерісіне АТ-бағдарламаларды енгізу білім беру мазмұнына, педагогикалық талаптарға, білім алушылардың әдебі мен тәртібіне елеулі толықтырулар енгізеді [5]. Ол логиканы, интеллектіні дамытуға, мәселелерді шешуде тапқырлық пен стандарттан тыс ойлауға мүмкіндік береді, сондай-ақ цифрлық дәуірде экономиканың табысты дамуының негізі болып табылады [5].\n2. Дербестендірілген жеке білім беру платформасын жасау жоғары сынып оқушыларының білім алуын қолдауға жол ашады [1].\n3. Мәліметтер аналитикасы мен цифрлық профильді құру (мысалы, Astana IT University) студенттердің оқу жетістіктері мен траекториясын бақылауға, олардың кәсіби қызметке дайындығын және жан-жақты дамуын көрсететін деректерді визуализациялауға көмектеседі [6].\n4. Базалық дайындық арқылы математика және IT саласында мәнді нәтижелер ала алатын білікті мамандарды даярлап, Қазақстанның 4-ші өнеркәсіптік революцияға енуін қамтамасыз етеді [8]. Бұл ретте білім мен ғылымды цифрландыру мәселелері де қарастырылады [3].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1354,
+     "title": "Жоғары сынып оқушыларына арналған дербестендірілген оқытуды қамтамасыз ететін жеке білім беру платформасының жобасы",
+     "year": 2021,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2021/4.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/98"
+    },
+    {
+     "n": 3,
+     "article_id": 1333,
+     "title": "«Л.Н. Гумилев атындағы Еуразия ұлттық университетінің Теориялық математика және ғылыми есептеулер институты 2019 жылыу» ғылыми, ғылыми-әдістемелік және ұйымдастырушылық есебі (I бөлім)",
+     "year": 2020,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/68"
+    },
+    {
+     "n": 5,
+     "article_id": 1028,
+     "title": "INFORMATION TECHNOLOGIES AND THE FUTURE OF EDUCATION IN THE REPUBLIC OF KAZAKHSTAN",
+     "year": 2020,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/AITU.2020.1.63639",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/202"
+    },
+    {
+     "n": 6,
+     "article_id": 1202,
+     "title": "APPLYING DATA ANALYTICS AND BI SYSTEMS TO BUILD A STUDENT DIGITAL PROFILE: THE CASE OF ASTANA IT UNIVERSITY",
+     "year": 2025,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/23JOZI8138",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/876"
+    },
+    {
+     "n": 8,
+     "article_id": 1287,
+     "title": "\"Л. Н. Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика. Информатика. Механика сериясы\" журналының басты мақсаттары мен оларды жүзеге асыру жолдары жөнінде Бас редактордың алғысөзі",
+     "year": 2018,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/17"
+    }
+   ],
+   "retrieved": [
+    1354,
+    1407,
+    1333,
+    1396,
+    1028,
+    1202,
+    1390,
+    1287
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 5450,
+     "candidatesTokenCount": 415,
+     "totalTokenCount": 5865,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 5450
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 5556
+  },
+  "rag-20": {
+   "status": "ok",
+   "question": "Жылу алмасу процестерін модельдеуде қандай әдістер қолданылады?",
+   "lang": "kk",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Жылу алмасу процестерін модельдеуде келесі әдістер қолданылады:\n\n- Рейнольдс бойынша орташа Навье-Стокс стационарлық теңдеулері мен тұйықталған математикалық модельді құруға негізделген гибридті тәсіл және Ansys Fluent бағдарламалық кешенінде сандық модельдеу [1].\n- Турбуленттілік моделімен жабылған Рейнольдс бойынша орташа Навье-Стокс теңдеулерін пайдалану, сұйықтықтардың стационарлық емес ағындарын сандық есептеу және оны Ansys Fluent пакетінде верификациялау [2].\n- Графтардағы жадылы жылу алмасу теңдеуінің кері есебінде жылу көзін қалпына келтіру үшін шекаралық басқару әдісі [3].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1369,
+     "title": "Геликоидты жылу алмастырғыштағы жылу тасымалдағыш параметрлерін сандық модельдеу",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2024/1.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/151"
+    },
+    {
+     "n": 2,
+     "article_id": 1357,
+     "title": "Тұтқырлықтың температураға тәуелділігін ескере отырып, жылу тасымалдағыштардың гидродинамикасының сандық есебі",
+     "year": 2022,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2022/4.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/102"
+    },
+    {
+     "n": 3,
+     "article_id": 1337,
+     "title": "Графтардағы жадылы жылу теңдеуі үшін сәйкестендіру мәселесі",
+     "year": 2020,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/72"
+    }
+   ],
+   "retrieved": [
+    1369,
+    1357,
+    1337,
+    1335,
+    1347,
+    1292,
+    1382,
+    1315
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": false,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 4474,
+     "candidatesTokenCount": 224,
+     "totalTokenCount": 4698,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 4474
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 3672
+  },
+  "rag-21": {
+   "status": "ok",
+   "question": "What is the best treatment for type 2 diabetes?",
+   "lang": "en",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "The indexed articles do not cover the best treatment for type 2 diabetes. \n\nThe closest records focus on information and prediction systems related to diabetes:\n- A decision support system model designed to assist endocrinologists in determining drug treatment plans for diabetes based on a scenario approach and decision theory [1].\n- An ensemble deep learning approach (CNN, RNN, LSTM) to predict diabetes progression [2].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1034,
+     "title": "MATHEMATICAL SUPPORT OF THE INFORMATION SYSTEM FOR DECISION SUPPORT IN THE SPHERE OF HEALTHCARE",
+     "year": 2021,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/AITU.2021.89.31.003",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/208"
+    },
+    {
+     "n": 2,
+     "article_id": 1203,
+     "title": "PREDICTING DIABETES PROGRESSION USING AN ENSEMBLE OF CNN, RNN, AND LSTM MODELS",
+     "year": 2025,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/24JNSS7017",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/877"
+    }
+   ],
+   "retrieved": [
+    1034,
+    1203,
+    1076,
+    1129,
+    1382,
+    1253,
+    1379,
+    1252
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": true,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 2971,
+     "candidatesTokenCount": 88,
+     "totalTokenCount": 3059,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 2971
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 2681
+  },
+  "rag-22": {
+   "status": "ok",
+   "question": "How do CRISPR gene-editing techniques work in plants?",
+   "lang": "en",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "The indexed articles do not cover how CRISPR gene-editing techniques work in plants. The closest related records touch broadly on bioinformatics and agricultural remote sensing:\n\n- Record [5] discusses bioinformatics tools, genome sequencing, and processing biological data.\n- Record [4] describes a multispectral convolutional neural network for agricultural land classification using satellite imagery.",
+   "citations": [
+    {
+     "n": 4,
+     "article_id": 1274,
+     "title": "EXPLAINABLE MULTISPECTRAL ATTENTION NETWORK FOR SENTINEL-2 AGRICULTURAL LAND CLASSIFICATION",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/DUJJ6958",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1149"
+    },
+    {
+     "n": 5,
+     "article_id": 995,
+     "title": "APPLICATION OF INFORMATION SYSTEMS AND TOOLS IN BIOINFORMATICS",
+     "year": 2022,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/AITU.2022.59.49.002",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/124"
+    }
+   ],
+   "retrieved": [
+    1063,
+    1137,
+    1092,
+    1274,
+    995,
+    1115,
+    1017,
+    1134
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": true,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 2662,
+     "candidatesTokenCount": 74,
+     "totalTokenCount": 2736,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 2662
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 3369
+  },
+  "rag-23": {
+   "status": "ok",
+   "question": "Which medieval kingdoms ruled the Kazakh steppe before the 15th century?",
+   "lang": "en",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "The indexed articles do not cover the medieval kingdoms that ruled the Kazakh steppe before the 15th century. The closest record mentioning the History of Kazakhstan relates to an extractive question answering benchmark corpus built from school textbooks [4].",
+   "citations": [
+    {
+     "n": 4,
+     "article_id": 1251,
+     "title": "REPRODUCIBLE EVALUATION OF ONTOLOGY-GUIDED HYBRID EXTRACTIVE QUESTION ANSWERING FOR KAZAKH HISTORY",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/HRBD3124",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1022"
+    }
+   ],
+   "retrieved": [
+    1155,
+    1166,
+    1128,
+    1251,
+    1255,
+    1141,
+    1216,
+    1376
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": true,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 3000,
+     "candidatesTokenCount": 51,
+     "totalTokenCount": 3051,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3000
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 3386
+  },
+  "rag-24": {
+   "status": "ok",
+   "question": "What were the main causes of the 2008 financial crisis?",
+   "lang": "en",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "The provided records do not cover the causes of the 2008 financial crisis. The closest records discussing financial risks, monitoring, or crises include studies on anti-crisis potential and indicators in construction enterprises [1][2], models of financial regulation for territorial development [3], the detection of suspicious financial transactions using graph metrics [5], mathematical methods for financial engineering risks [6], and investment processes in uncertainty [7].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1086,
+     "title": "SYSTEM OF PREVENTIVE ACTION OF CONSTRUCTION ENTERPRISES ON THE BASIS OF IDENTIFICATION OF ANTICRISIS POTENTIAL",
+     "year": 2020,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/AITU.2020.53.13.002",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/266"
+    },
+    {
+     "n": 2,
+     "article_id": 1080,
+     "title": "CALS-MODEL FOR FORMING THE ANTI-CRISIS POTENTIAL OF CONSTRUCTION ENTERPRISES",
+     "year": 2020,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/AITU.2020.80.41.006",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/260"
+    },
+    {
+     "n": 3,
+     "article_id": 1090,
+     "title": "MODELS AND MECHANISMS MANAGEMENT OF PROGRAM PROJECTS OF SOCIO-ECONOMIC DEVELOPMENT THE TERRITORIES",
+     "year": 2020,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/AITU.2020.53.64.010",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/270"
+    },
+    {
+     "n": 5,
+     "article_id": 1187,
+     "title": "USING GRAPH CENTRALITY METRICS FOR DETECTION OF SUSPICIOUS TRANSACTIONS",
+     "year": 2025,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/22ZSKI6025",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/757"
+    },
+    {
+     "n": 6,
+     "article_id": 1330,
+     "title": "Application aspects of algebraic number theory in financial mathematics",
+     "year": 2020,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/65"
+    },
+    {
+     "n": 7,
+     "article_id": 1302,
+     "title": "Mathematical Analysis of Investment Processes in Uncertainty",
+     "year": 2018,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/33"
+    }
+   ],
+   "retrieved": [
+    1086,
+    1080,
+    1090,
+    1113,
+    1187,
+    1330,
+    1302,
+    1077
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": true,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 2564,
+     "candidatesTokenCount": 91,
+     "totalTokenCount": 2655,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 2564
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 2656
+  },
+  "rag-25": {
+   "status": "ok",
+   "question": "Какие рецепты традиционного казахского бешбармака существуют?",
+   "lang": "ru",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Индексированные статьи не содержат информацию о рецептах традиционного казахского бешбармака. В записях рассматриваются темы компьютерных наук, лингвистики, математики и цифровизации. \n\nНаиболее близкие записи (затрагивающие казахский язык и Казахстан):\n- Исследования казахского языка в задачах обработки естественного языка и распознавания речи [1][2][3][4][6].\n- Вопросы цифровизации и кибербезопасности в Казахстане [7][8].",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1216,
+     "title": "BUILDING A DEEP SEARCH CRAWLER FOR THE KAZAKH LANGUAGE: A REPRODUCIBLE WEB-SCALE PIPELINE",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/25VBID7988",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/906"
+    },
+    {
+     "n": 2,
+     "article_id": 1376,
+     "title": "Самообучение для улучшения системы распознавания речи на казахском языке",
+     "year": 2023,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2023/4.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/179"
+    },
+    {
+     "n": 3,
+     "article_id": 1405,
+     "title": "ТИПОЛОГИЧЕСКИЕ РАЗЛИЧИЯ СИНТЕТИЧЕСКИХ И АНАЛИТИЧЕСКИХ ПРИЧИННЫХ СТРУКТУР В КАЗАХСКОМ ЯЗЫКЕ",
+     "year": 2026,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2026/1.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/350"
+    },
+    {
+     "n": 4,
+     "article_id": 1395,
+     "title": "Идентификация языка устной речи с использованием модели Wav2Vec2 для казахского языка",
+     "year": 2025,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2025/1.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/280"
+    },
+    {
+     "n": 6,
+     "article_id": 1255,
+     "title": "KAZMORPHLM: MORPHEME-AWARE LANGUAGE MODEL FOR KAZAKH AUTOMATIC SPEECH RECOGNITION",
+     "year": 2026,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/25SCDM2312",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/1030"
+    },
+    {
+     "n": 7,
+     "article_id": 1305,
+     "title": "Перспективы использования микрокомпьютера Raspberry Pi в эффективной цифровизации Казахстана",
+     "year": 2018,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/36"
+    },
+    {
+     "n": 8,
+     "article_id": 1394,
+     "title": "Разработка методики тестирования на проникновение в беспроводных сетях для повышения безопасности умного города в Казахстане",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2024/4.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/267"
+    }
+   ],
+   "retrieved": [
+    1216,
+    1376,
+    1405,
+    1395,
+    1341,
+    1255,
+    1305,
+    1394
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": true,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 3991,
+     "candidatesTokenCount": 121,
+     "totalTokenCount": 4112,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3991
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 3310
+  },
+  "rag-26": {
+   "status": "ok",
+   "question": "Как работает квантовый компьютер на сверхпроводящих кубитах?",
+   "lang": "ru",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Предоставленные публикации не содержат информации о принципах работы квантового компьютера на сверхпроводящих кубитах. \n\nВ базе данных рассматриваются другие темы в области вычислительной техники, математического моделирования и криптографии:\n- Использование микрокомпьютеров Raspberry Pi [6];\n- Блочный алгоритм шифрования CF [8];\n- Применение методов Монте-Карло в парадоксе Монти Холла [7];\n- Математическое моделирование эффективных свойств дисперсных композитов [3].",
+   "citations": [
+    {
+     "n": 3,
+     "article_id": 1410,
+     "title": "Математическое моделирование и эффективные свойства дисперсных композитов",
+     "year": 2026,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2026/1.3",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/401"
+    },
+    {
+     "n": 6,
+     "article_id": 1305,
+     "title": "Перспективы использования микрокомпьютера Raspberry Pi в эффективной цифровизации Казахстана",
+     "year": 2018,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/36"
+    },
+    {
+     "n": 7,
+     "article_id": 1406,
+     "title": "Наличие статистической регулярности в парадоксе Монти Холла на авторских случайных алгоритмах",
+     "year": 2025,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2025/3.3",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/358"
+    },
+    {
+     "n": 8,
+     "article_id": 1328,
+     "title": "Блочный алгоритм шифрования CF и исследование его критерий лавинного эффекта",
+     "year": 2022,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2022/1.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/62"
+    }
+   ],
+   "retrieved": [
+    1268,
+    1265,
+    1410,
+    1245,
+    1276,
+    1305,
+    1406,
+    1328
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": true,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 3700,
+     "candidatesTokenCount": 121,
+     "totalTokenCount": 3821,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3700
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 3854
+  },
+  "rag-27": {
+   "status": "ok",
+   "question": "Какое влияние оказывает лунная гравитация на приливы в океане?",
+   "lang": "ru",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "В индексированных статьях нет информации о влиянии лунной гравитации на приливы в океане. \n\nНаиболее близкие по тематике физических процессов, гравитации или механики жидкости записи:\n* [8] — исследование прогнозирования движения космического аппарата с учетом возмущающих сил и ускорений;\n* [1] — математическое моделирование колебаний и течения жидкости в скважине;\n* [3] — гидродинамика и движение капли нефти в эмульсии на основе уравнений Стокса.",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1389,
+     "title": "Исследования колебаний столба жидкости в открытой вертикальной скважине",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/3007-0155/bulmathenu.2024/2.3",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/253"
+    },
+    {
+     "n": 3,
+     "article_id": 1381,
+     "title": "ДИНАМИКА КАПЛИ НЕФТИ В ВОДНОЙ СУСПЕНЗИИ",
+     "year": 2023,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2023/3.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/190"
+    },
+    {
+     "n": 8,
+     "article_id": 1364,
+     "title": "Высокоточный прогноз движения КА с прогнозом ковариационной матрицы",
+     "year": 2022,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2022/4.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/117"
+    }
+   ],
+   "retrieved": [
+    1389,
+    1273,
+    1381,
+    1387,
+    1372,
+    1307,
+    1283,
+    1364
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": true,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 3793,
+     "candidatesTokenCount": 131,
+     "totalTokenCount": 3924,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3793
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 2969
+  },
+  "rag-28": {
+   "status": "ok",
+   "question": "Бозон Хиггсінің массасы қандай?",
+   "lang": "kk",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Ұсынылған жазбаларда Хиггс бозонының массасы туралы ақпарат жоқ. Бұл тақырыпқа жақын жазбалар тек аспан денелері мен ғарыш аппараттарының механикасы, сондай-ақ математика мен гидродинамика мәселелерін қарастырады: [2], [8].",
+   "citations": [
+    {
+     "n": 2,
+     "article_id": 1314,
+     "title": "Массалары, өлшемдері және пішіндері айнымалы үш дене есебінің ілгерімелі-айналмалы қозғалыс теңдеулері",
+     "year": 2019,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/47"
+    },
+    {
+     "n": 8,
+     "article_id": 1364,
+     "title": "Ковариациялық матрица болжамымен жоғары дәлдіктегі қозғалыс болжамы",
+     "year": 2022,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2022/4.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/117"
+    }
+   ],
+   "retrieved": [
+    1407,
+    1314,
+    1358,
+    1333,
+    1388,
+    1341,
+    1414,
+    1364
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": true,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 5791,
+     "candidatesTokenCount": 94,
+     "totalTokenCount": 5885,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 5791
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 3061
+  },
+  "rag-29": {
+   "status": "ok",
+   "question": "Қазақ ұлттық домбыра музыкасының тарихы қандай?",
+   "lang": "kk",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Индекстелген мақалаларда қазақ ұлттық домбыра музыкасының тарихы туралы ақпарат қамтылмаған. \n\nМузыка тақырыбына ең жақын мақала тек қазақ музыка жанрларын машиналық оқыту арқылы жіктеуді қарастырады:\n- «CLASSIFICATION OF KAZAKH MUSIC GENRES USING MACHINE LEARNING TECHNIQUES» [7].",
+   "citations": [
+    {
+     "n": 7,
+     "article_id": 1128,
+     "title": "CLASSIFICATION OF KAZAKH MUSIC GENRES USING MACHINE LEARNING TECHNIQUES",
+     "year": 2024,
+     "journal": "Scientific Journal of Astana IT University",
+     "doi": "10.37943/17NZKG3418",
+     "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/476"
+    }
+   ],
+   "retrieved": [
+    1376,
+    1405,
+    1407,
+    1395,
+    1355,
+    1341,
+    1128,
+    1287
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": true,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 5292,
+     "candidatesTokenCount": 106,
+     "totalTokenCount": 5398,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 5292
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 3239
+  },
+  "rag-30": {
+   "status": "ok",
+   "question": "Жүрек инфарктын емдеудің заманауи әдістері қандай?",
+   "lang": "kk",
+   "degraded": false,
+   "degraded_reason": null,
+   "answer": "Ұсынылған жазбаларда жүрек инфарктын емдеудің заманауи әдістері туралы ақпарат қамтылмаған. \n\nЖинақта тек математикалық есептеулер мен модельдеуге, компьютерлік томография мен көруге, ауыл шаруашылығы мен ғарыш аппараттарына қатысты мына мақалалар бар:\n- Компьютерлік томография есебі мен Соболев кеңістіктері туралы зерттеу [2]\n- Жеке қорғаныс құралдарын терең оқыту модельдері арқылы анықтау [8]\n- Маяк технологиясы арқылы ірі қара малдың мінез-құлқын бақылау [3]\n- Бидай өнімділігін машиналық оқытумен болжау [5]\n- Параметрлі эллиптикалық теңдеулерге арналған жуықтаулар [1]\n- Ғарыш аппараттарының қозғалысын болжау [7]",
+   "citations": [
+    {
+     "n": 1,
+     "article_id": 1315,
+     "title": "Логнормаланған алғашқы мәліметтермен берілген параметрлі элиптикалық дербес туындылы дифференциалдық теңдеулер үшін көпөлшемді коллокациялық салмақты жуықтаулар",
+     "year": 2019,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": null,
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/48"
+    },
+    {
+     "n": 2,
+     "article_id": 1368,
+     "title": "Компьютерлік томография есебін зерттелінген функцияны «икемді» гильберттік Соболев және Соболев-Радон кеңістіктері нормаларында ақырлы үйірткімен «Компьютерлік (есептеуіш) диаметр» тұрғысында жуықтау есебіне пара-парлығы",
+     "year": 2023,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2023/1.3",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/150"
+    },
+    {
+     "n": 3,
+     "article_id": 1356,
+     "title": "Ірі қара малының мінез -құлқын бақылау үшін маяк технологиясын қолдану",
+     "year": 2021,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2021/4.4",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/100"
+    },
+    {
+     "n": 5,
+     "article_id": 1387,
+     "title": "Бидай өнімділігіне әсер етуші факторларды машиналық оқытумен анықтаудың моделі",
+     "year": 2024,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/3007-0155/bulmathenu.2024/2.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/235"
+    },
+    {
+     "n": 7,
+     "article_id": 1364,
+     "title": "Ковариациялық матрица болжамымен жоғары дәлдіктегі қозғалыс болжамы",
+     "year": 2022,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/2616-7182/bulmathenu.2022/4.1",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/117"
+    },
+    {
+     "n": 8,
+     "article_id": 1401,
+     "title": "Көпдеңгейлі белгілерді біріктіру және кеңістіктік назар модуліне негізделген терең оқыту модельдері арқылы жеке қорғаныс құралдарын анықтау",
+     "year": 2025,
+     "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+     "doi": "10.32523/bulmathenu.2025/2.2",
+     "url": "https://bulmathmc.enu.kz/index.php/main/article/view/319"
+    }
+   ],
+   "retrieved": [
+    1315,
+    1368,
+    1356,
+    1333,
+    1387,
+    1379,
+    1364,
+    1401
+   ],
+   "invalid_citations": [],
+   "grounded": true,
+   "not_covered": true,
+   "not_covered_midtext": false,
+   "truncated": false,
+   "model": "gemini-3.8-flash",
+   "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+     "promptTokenCount": 6135,
+     "candidatesTokenCount": 260,
+     "totalTokenCount": 6395,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 6135
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "thinking": {
+     "thinkingLevel": "low"
+    }
+   },
+   "latency_ms": 4017
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-11",
+  "pairs": 112,
+  "positives": 67,
+  "gold_file": "authors_gold.json",
+  "clustering": {
+    "tp": 58,
+    "fp": 0,
+    "fn": 9,
+    "precision": 1.0,
+    "recall": 0.8657,
+    "f1": 0.928
+  },
+  "baseline_exact_clean_name": {
+    "tp": 9,
+    "fp": 0,
+    "fn": 58,
+    "precision": 1.0,
+    "recall": 0.1343,
+    "f1": 0.2368
+  },
+  "errors": [
+    {
+      "a_raw": "Alpar, S.",
+      "b_raw": "Alpar, Sultan",
+      "same": true,
+      "source": "ai_draft",
+      "predicted_same": false
+    },
+    {
+      "a_raw": "Alexeyeva, L.",
+      "b_raw": "L.A. Alexeyeva",
+      "same": true,
+      "source": "ai_draft",
+      "predicted_same": false
+    },
+    {
+      "a_raw": "Abitova, G.",
+      "b_raw": "Abitova, Gulnara",
+      "same": true,
+      "source": "ai_draft",
+      "predicted_same": false
+    },
+    {
+      "a_raw": "Glazyrina, Natalya Sergeevna",
+      "b_raw": "N.S. Glazyrina",
+      "same": true,
+      "source": "ai_draft",
+      "predicted_same": false
+    },
+    {
+      "a_raw": "Nurtazina, Karlygash",
+      "b_raw": "K.B. Nurtazina",
+      "same": true,
+      "source": "ai_draft",
+      "predicted_same": false
+    },
+    {
+      "a_raw": "Ukrainets, V.",
+      "b_raw": "V.N. Ukrainets",
+      "same": true,
+      "source": "ai_draft",
+      "predicted_same": false
+    },
+    {
+      "a_raw": "Vasquez, Marco",
+      "b_raw": "Vasquez, Marco Angelo",
+      "same": true,
+      "source": "ai_draft",
+      "predicted_same": false
+    },
+    {
+      "a_raw": "Yedilkhan, D.",
+      "b_raw": "Yedilkhan, Didar",
+      "same": true,
+      "source": "ai_draft",
+      "predicted_same": false
+    },
+    {
+      "a_raw": "Kozhirbayev , Zh.",
+      "b_raw": "Kozhirbayev, Zhanibek",
+      "same": true,
+      "source": "ai_draft",
+      "predicted_same": false
+    }
+  ]
+}

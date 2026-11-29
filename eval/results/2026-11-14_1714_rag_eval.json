@@ -1,0 +1,68 @@
+{
+ "date": "2026-11-14",
+ "label_source": "ai_draft_llm",
+ "answers_file": "2026-11-12_2037_rag_answers.json",
+ "answers_sha256": "3a7e7103c584aae4572c42a2235986fcfcea84b102bcc71dbaecc31f39da01ea",
+ "n_questions": 30,
+ "n_answered": 30,
+ "n_failed": 0,
+ "n_degraded": 0,
+ "n_truncated": 0,
+ "rag_meta": {
+  "model": [
+   "gemini-3.8-flash"
+  ],
+  "model_version": [
+   "gemini-3.8-flash"
+  ],
+  "git_commit": "d079549ed9ebda9dc244bab68c2665e483e6baf8",
+  "working_tree_dirty_in_backend_eval": true,
+  "e5_checkpoint": "intfloat/multilingual-e5-small",
+  "gemini_embed_model": "gemini-embedding-2",
+  "gemini_mode": "taskType",
+  "llm_model_env": "auto (recorded per answer in the RAG results)",
+  "hnsw_ef_search": 200,
+  "ram_gb": 8.0
+ },
+ "invalid_citations": {
+  "invalid_markers": 0,
+  "distinct_valid_citations": 132,
+  "rate": 0.0
+ },
+ "not_covered_rate_descriptive": {
+  "answerable": 0.0,
+  "out_of_corpus": 1.0
+ },
+ "citation_precision_answerable_only_secondary": {
+  "per_rater": [
+   0.9693877551020408,
+   0.9795918367346939
+  ]
+ },
+ "citation_precision": {
+  "per_rater": [
+   0.7196969696969697,
+   0.7272727272727273
+  ],
+  "cited_papers": [
+   132,
+   132
+  ],
+  "mean": 0.7235
+ },
+ "median_faithfulness": 5.0,
+ "median_usefulness": 5.0,
+ "weighted_kappa_faithfulness": 0.7697,
+ "weighted_kappa_usefulness": 0.2623,
+ "ha4": {
+  "hypothesis": "RAG answers are grounded",
+  "metric": "citation precision (share of cited papers judged relevant), invalid-citation rate, faithfulness rating (1–5, two raters)",
+  "supported_if": "citation precision ≥ 0.80 **and** invalid-citation rate ≤ 0.05 **and** median faithfulness ≥ 4",
+  "citation_precision": 0.7235,
+  "invalid_citation_rate": 0.0,
+  "median_faithfulness": 5.0,
+  "supported": false,
+  "provisional": true,
+  "provisional_reason": "questions are ai_draft until the team reviews them"
+ }
+}

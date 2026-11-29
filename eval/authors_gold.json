@@ -1,0 +1,674 @@
+[
+ {
+  "a_raw": "Algazy, K.",
+  "b_raw": "Algazy, Kunbolat",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Algazy , Kunbolat",
+  "b_raw": "Algazy, Kunbolat",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Alpar, S.",
+  "b_raw": "Alpar, Sultan",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Abikenova, Sh.",
+  "b_raw": "Sh.K. Abikenova",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Alexeyeva, L.",
+  "b_raw": "L.A. Alexeyeva",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Andrashko, Y.",
+  "b_raw": "Andrashko, Yurii",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Andrashko, Yu.",
+  "b_raw": "Andrashko, Yurii",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Abitova, G.",
+  "b_raw": "Abitova, Gulnara",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Adamova, Aigul",
+  "b_raw": "Adamova, Aigul Duysenbinovna",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Adamova, Aigul Duysenbinovna",
+  "b_raw": "Adamova, Aigul Dyusenbinovna",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "B.A. Duisengaliyeva",
+  "b_raw": "Duisengaliyeva, B.A.",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Farkov, Yu.A.",
+  "b_raw": "Yu. A. Farkov",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Glazyrina, Natalya Sergeevna",
+  "b_raw": "N.S. Glazyrina",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Ilolov, M.",
+  "b_raw": "M. Ilolov",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Khachatryan, R.A.",
+  "b_raw": "R.A. Khachatryan",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Taugynbaeva, G.",
+  "b_raw": "Taugynbayeva, Galiya",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "G.E. Taugynbaeva",
+  "b_raw": "G.E. Taugynbayeva",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Utesov, Adilzhan",
+  "b_raw": "Утесов, Адилжан",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Utessov, А.В.",
+  "b_raw": "A.B. Utessov",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Uvaliyeva, Indira",
+  "b_raw": "Uvaliуeva, Indira",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Bondar, A.",
+  "b_raw": "Bondar, А.",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Karapetyan, A.",
+  "b_raw": "Karapetyan, А.",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kuchanskyi , Oleksandr",
+  "b_raw": "Kuchanskyi, Oleksandr",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kuchansky, Olexandr",
+  "b_raw": "Kuchanskyi, Oleksandr",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Mukasheva, A.",
+  "b_raw": "Mukasheva, А.",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Bushuyev, S.",
+  "b_raw": "Bushuyev, Sergey",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Bushuyev, Sergiy",
+  "b_raw": "Bushuyev, Sergey",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Bushuiev, D.",
+  "b_raw": "Bushuev, D.",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Bushuiev, Denis",
+  "b_raw": "Bushuiev, D.",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Bushuyeva, V.",
+  "b_raw": "Bushuieva , Victoria",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Bushuyeva, Natalia",
+  "b_raw": "Bushuyeva, N.",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kolesnikova, Katerina",
+  "b_raw": "Kolesnikova, Kateryna",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Likhacheuski, Dmitry",
+  "b_raw": "Likhacheuski, Dzmitry",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Khlevna, Iulia",
+  "b_raw": "Khlevna, Iuliia",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Rzayeva , Leila",
+  "b_raw": "Rzayeva , Leyla",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Zholdasova , Manzura",
+  "b_raw": "Zholdassova, Manzura",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Satybaldina, Dina",
+  "b_raw": "D.Zh. Satybaldina",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Denissova, N.",
+  "b_raw": "Denissova, Natalya",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Neftisov, A.",
+  "b_raw": "Neftissov, Alexandr",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kassenov, Kh.",
+  "b_raw": "Kassenov, Khanat",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Seitkulov, Ye.",
+  "b_raw": "Seitkulov, Yerzhan",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Zhubanysheva, A.Zh.",
+  "b_raw": "A.Zh. Zhubanysheva",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Naurazbekova, A.S.",
+  "b_raw": "A.S. Naurazbekova",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Nurtazina, K.B.",
+  "b_raw": "K.B. Nurtazina",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Nurtazina, Karlygash",
+  "b_raw": "K.B. Nurtazina",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Rajabova, Lutfya Nusratovna",
+  "b_raw": "L.N. Rajabova",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Ukrainets, V.",
+  "b_raw": "V.N. Ukrainets",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Vasquez, Marco",
+  "b_raw": "Vasquez, Marco Angelo",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Young , Im Cho",
+  "b_raw": "Young, Im Cho",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Zhukabaeva, Tamara Kokenovna",
+  "b_raw": "Zhukabayeva, Tamara Kokenovna",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Zhukabayeva , Tamara",
+  "b_raw": "Zhukabayeva, Tamara Kokenovna",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Karabayev, Nurdaulet",
+  "b_raw": "Karabayev, Nurdaulet Erlanovich",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Atanov, Sabyrzhan",
+  "b_raw": "Atanov, Sabyrzhan Atanov",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Biloshchytska, S.",
+  "b_raw": "Biloshchytska, Svitlana",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Biloshchytskyi, A.",
+  "b_raw": "Biloshchytskyi, Andrii",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Aubakirov, S.",
+  "b_raw": "Aubakirov, Sanzhar",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kazambayev, I.",
+  "b_raw": "Kazambayev, Ilyas",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kalikova, A.",
+  "b_raw": "Kalikova, Aigerim",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Yedilkhan, D.",
+  "b_raw": "Yedilkhan, Didar",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Toxanov, S.",
+  "b_raw": "Toxanov, Sapar",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Tanaka, H.",
+  "b_raw": "Tanaka, Hiroshi",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Tussupov , Jamalbek",
+  "b_raw": "Tussupov, Jamalbek",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Murzabekova, S.",
+  "b_raw": "Murzabekova, Svetlana",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Mussina , A.",
+  "b_raw": "Mussina, Aigerim",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kozhirbayev , Zh.",
+  "b_raw": "Kozhirbayev, Zhanibek",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Nazyrova, D.",
+  "b_raw": "Nazyrova, Dilyara",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Zhantassova , Zheniskul",
+  "b_raw": "Zhantassova, Zheniskul",
+  "same": true,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Omarov, Batyrkhan",
+  "b_raw": "Omarova, Perizat",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Omarova, Gulmira",
+  "b_raw": "Omarova, Perizat",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Orazayeva, Ainur",
+  "b_raw": "Orazayev, Yerzhan",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Bakirova, Gulnaz",
+  "b_raw": "Bakirov, Kuanysh",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Issayev, Alen",
+  "b_raw": "Issayeva, Nazym",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Suleimenova, Ainur",
+  "b_raw": "Suleimenov, Kanat",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Aubakirova, Aliya",
+  "b_raw": "Aubakirov, Sanzhar",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Mukasheva, Roza",
+  "b_raw": "Mukashova, Ainur",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Zaprivoda, V.",
+  "b_raw": "Zaprivoda, А.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Bushuyev, S.",
+  "b_raw": "Bushuyev, D.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Bushuyeva, N.",
+  "b_raw": "Bushuyeva, V.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kolesnikova, E.",
+  "b_raw": "Kolesnikova, K.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kolesnikova, K.",
+  "b_raw": "Kolesnikov, O.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Danchenko, E.",
+  "b_raw": "Danchenko, O.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Chupryna, K.",
+  "b_raw": "Chupryna, Y.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kravchenko, O.",
+  "b_raw": "Kravchenko, Y.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Zachko, I.",
+  "b_raw": "Zachko, O.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Smagulova, A.",
+  "b_raw": "Smagulova, G.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Tomilova, I.",
+  "b_raw": "Tomilova, N.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Mazakova, A.",
+  "b_raw": "Mazakov, T.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Khaimuldin, A.",
+  "b_raw": "Khaimuldin, N.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Khaimuldin, Askar",
+  "b_raw": "Khaimuldin, Nursultan",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kussainov, Alnur",
+  "b_raw": "Kussainov, Anuar",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Zhakenov, Bauyrzhan",
+  "b_raw": "Zhakenov, Murat",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Mansurova, Aigerim",
+  "b_raw": "Mansurova, Madina",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Sharipova, Ademi",
+  "b_raw": "Sharipova, Saltanat",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Shayakhmetov, Madi",
+  "b_raw": "Shayakhmetov, Nurlan",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kantayeva, Arina",
+  "b_raw": "Kantayeva, Dina",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Biloshchytskyi, Andrii",
+  "b_raw": "Biloshchytska, Svitlana",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Biloshchytskyi, Andrii",
+  "b_raw": "Biloshchytskyi, Artem",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Assanova, Baktygul",
+  "b_raw": "Assanova, Bayan",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Nurtazina, Karlygash",
+  "b_raw": "Nurgazina, Dana",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Karabayev, Nurdaulet",
+  "b_raw": "Karabayev, Zhalal",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Yessenov , Alimzhan",
+  "b_raw": "Yessenova, Moldir",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Ospanova, A.",
+  "b_raw": "Ospanova , Tleugaisha",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Zhumakan, Tomiris",
+  "b_raw": "Zhumabekov, Aibek",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Mukhanov, Samat",
+  "b_raw": "Mukhanova, Aksulu",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kerimbekov, Mukhtar",
+  "b_raw": "A. K. Kerimbekov",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Sadvakassova, Assemgul",
+  "b_raw": "Sadvakassova, Kuralay",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Akhmetova, Aidana",
+  "b_raw": "Akhmetova, Sabira",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Nurgaliyev, Kenzhegali",
+  "b_raw": "Nurgaliyev, Madiyar",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Kuchanskyi, Oleksandr",
+  "b_raw": "Kuchansky, А.",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Taugynbayeva, Galiya",
+  "b_raw": "Toktarova, Aigerim",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Утесов, Адилжан",
+  "b_raw": "Таберхан, Роман",
+  "same": false,
+  "source": "ai_draft"
+ },
+ {
+  "a_raw": "Насибуллаева, Эльвира",
+  "b_raw": "Шангитова, Жанна",
+  "same": false,
+  "source": "ai_draft"
+ }
+]

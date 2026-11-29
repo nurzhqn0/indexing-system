@@ -1,0 +1,12 @@
+{
+ "machine": "arm64 Darwin 3.12.14",
+ "chip": "Apple M1",
+ "note": "single query, batch 1, CPU, warm; each model measured in its own process",
+ "result": {
+  "model": "e5-small",
+  "load_s": 8.58,
+  "p50_ms": 15.5,
+  "p95_ms": 21.4,
+  "peak_rss_mb": 607
+ }
+}

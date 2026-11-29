@@ -1,0 +1,32 @@
+{
+  "_note": "Cross-language and topic queries drafted with AI assistance (Claude), before any evaluation run. Relevant sets judged from titles only, not pooled, and must be re-judged by two annotators (REPORT 9.2). Pilot use only.",
+  "cross_language": [
+    {"q": "History of the Fatherland", "targets": [102]},
+    {"q": "Law and State", "targets": [179]},
+    {"q": "Microbiology and Virology", "targets": [3]},
+    {"q": "Complex Use of Mineral Resources", "targets": [146]},
+    {"q": "Oil and Gas", "targets": [135]},
+    {"q": "Toraighyrov University Bulletin Economic Series", "targets": [124]},
+    {"q": "Bulletin of KazNU Biology Series", "targets": [58]},
+    {"q": "International Journal of Information and Communication Technologies", "targets": [185]},
+    {"q": "Вестник Международного университета туризма и гостеприимства", "targets": [190]},
+    {"q": "Журнал клинической медицины Казахстана", "targets": [25]}
+  ],
+  "topic": [
+    {"q": "journals on computer science", "targets": [10, 36, 70, 89, 132, 181, 185, 201]},
+    {"q": "информатика и информационные технологии", "targets": [89, 132, 181, 182, 185, 201]},
+    {"q": "ақпараттық технологиялар", "targets": [132, 181, 185, 201]},
+    {"q": "mathematics and computer applications", "targets": [10, 70]},
+    {"q": "журнал по математике", "targets": [10, 14, 70, 95]},
+    {"q": "biology journal", "targets": [3, 58, 69, 80, 223]},
+    {"q": "medical journal", "targets": [25]},
+    {"q": "юридические науки право", "targets": [179]},
+    {"q": "tourism and hospitality", "targets": [190]},
+    {"q": "экономика и бизнес", "targets": [124, 168, 212]},
+    {"q": "тарих ғылымдары", "targets": [102]},
+    {"q": "химия", "targets": [91, 157]},
+    {"q": "oil and gas geology", "targets": [135, 146]},
+    {"q": "transport and communications", "targets": [131, 158]},
+    {"q": "education quality assurance", "targets": [168]}
+  ]
+}

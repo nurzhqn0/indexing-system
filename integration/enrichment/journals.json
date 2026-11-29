@@ -1,0 +1,20 @@
+{
+  "note": "IT/CS subset from docs/REPORT.md section 2.6. oai_base is filled only where the OJS OAI-PMH endpoint was verified; null means not yet checked.",
+  "journals": [
+    { "file_no": 13,  "title_en": "Eurasian Journal of Mathematical and Computer Applications", "publisher": "L.N. Gumilyov ENU", "oai_base": null },
+    { "file_no": 45,  "title_en": "Herald of the Kazakh-British Technical University", "publisher": "KBTU", "oai_base": null },
+    { "file_no": 23,  "title_en": "Bulletin of the L.N. Gumilyov ENU, Mathematics, Computer Science", "publisher": "L.N. Gumilyov ENU", "oai_base": null },
+    { "file_no": 38,  "title_en": "Bulletin of the National Engineering Academy of the RK", "publisher": "National Engineering Academy", "oai_base": null },
+    { "file_no": 42,  "title_en": "Academic Scientific Journal of Computer Science Kazakhstan", "publisher": "Central Asia Academic Scientific Center LLP", "oai_base": null },
+    { "file_no": 54,  "title_en": "Proceedings of the University (Karaganda Technical University)", "publisher": "KTU", "oai_base": null },
+    { "file_no": 135, "title_en": "Journal of Problems in Computer Science and Information Technologies", "publisher": "Al-Farabi KazNU", "oai_base": null },
+    { "file_no": 136, "title_en": "Bulletin of the Civil Aviation Academy", "publisher": "Civil Aviation Academy", "oai_base": null },
+    { "file_no": 48,  "title_en": "Bulletin of Abai KazNPU, Physics-Mathematics", "publisher": "Abai KazNPU", "oai_base": null },
+    { "file_no": 85,  "title_en": "Scientific Journal of Astana IT University", "publisher": "Astana IT University", "oai_base": "https://journal.astanait.edu.kz/index.php/ojs/oai" },
+    { "file_no": null, "title_en": "Bulletin of Kazakh University of Technology and Business", "publisher": "KazUTB", "oai_base": null },
+    { "file_no": 110, "title_en": "Bulletin of Shakarim University, Technical Sciences", "publisher": "Shakarim University", "oai_base": null },
+    { "file_no": 111, "title_en": "Bulletin of the M. Tynyshpayev Kazakh Academy of Transport and Communications", "publisher": "KazATC", "oai_base": null },
+    { "file_no": 139, "title_en": "International Journal of Information and Communication Technologies", "publisher": "International IT University", "oai_base": null },
+    { "file_no": 155, "title_en": "EKTU Journal of Information and Communication Sciences", "publisher": "D. Serikbayev EKTU", "oai_base": null }
+  ]
+}

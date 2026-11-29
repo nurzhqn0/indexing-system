@@ -1,0 +1,10 @@
+tests/test_api.py::test_known_journal_in_top5[Scientific Journal of Astana IT University-Astana IT] PASSED [ 11%]
+tests/test_api.py::test_known_journal_in_top5[Eurasian Journal of Mathematical and Computer Applications-Eurasian Journal of Mathematical] PASSED [ 22%]
+tests/test_api.py::test_known_journal_in_top5[Journal of Problems in Computer Science and Information Technologies-Problems in Computer] PASSED [ 33%]
+tests/test_api.py::test_empty_query_rejected PASSED                      [ 44%]
+tests/test_normalize.py::test_normalize_folds_kazakh_and_punctuation PASSED [ 55%]
+tests/test_normalize.py::test_issn_checksum PASSED                       [ 66%]
+tests/test_normalize.py::test_detect_lang PASSED                         [ 77%]
+tests/test_normalize.py::test_rrf_prefers_item_ranked_well_in_both_lists PASSED [ 88%]
+tests/test_normalize.py::test_convex_weights_one_list_only PASSED        [100%]
+========================= 9 passed, 1 warning in 9.95s =========================

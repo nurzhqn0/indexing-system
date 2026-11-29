@@ -1,0 +1,166 @@
+{
+ "date": "2026-11-14",
+ "label_source": "ai_draft_llm",
+ "pairs_file_sha256": "6ae6a3e792bb5431ad478352e7ddf0abec3cc03eb1a22eb4a1ad1548e7a752e7",
+ "strata": {
+  "i": {
+   "population": 73,
+   "sampled": 40
+  },
+  "ii": {
+   "population": 149,
+   "sampled": 30
+  },
+  "iii": {
+   "population": 1609,
+   "sampled": 30
+  },
+  "iv": {
+   "population": 14,
+   "sampled": 14
+  },
+  "v": {
+   "population": 99,
+   "sampled": 30
+  }
+ },
+ "labelled_A": 144,
+ "labelled_B": 144,
+ "cohen_kappa_3class": 0.9586,
+ "cohen_kappa_yes_no": 1.0,
+ "n_both_labelled": 144,
+ "n_disagreements": 4,
+ "n_unresolved": 4,
+ "pending": "pending_adjudication_or_labels",
+ "note": "0 pairs lack a label from both raters; 4 disagreements unresolved (fill `final` in authors_adjudicated.csv). Scores below use resolved pairs only.",
+ "n_scored": 140,
+ "clusterer_current": {
+  "weighted": {
+   "tp": 188.115,
+   "fp": 0.0,
+   "fn": 26.087,
+   "precision": 1.0,
+   "recall": 0.8782,
+   "f1": 0.9352
+  },
+  "per_stratum": {
+   "i": {
+    "n": 39,
+    "positives": 9,
+    "tp": 9,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ii": {
+    "n": 29,
+    "positives": 22,
+    "tp": 18,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1.0,
+    "recall": 0.8182,
+    "f1": 0.9
+   },
+   "iii": {
+    "n": 30,
+    "positives": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "iv": {
+    "n": 14,
+    "positives": 3,
+    "tp": 1,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.3333,
+    "f1": 0.5
+   },
+   "v": {
+    "n": 28,
+    "positives": 23,
+    "tp": 22,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9565,
+    "f1": 0.9778
+   }
+  }
+ },
+ "baseline_exact_clean_name": {
+  "weighted": {
+   "tp": 38.893,
+   "fp": 0.0,
+   "fn": 175.309,
+   "precision": 1.0,
+   "recall": 0.1816,
+   "f1": 0.3073
+  },
+  "per_stratum": {
+   "i": {
+    "n": 39,
+    "positives": 9,
+    "tp": 0,
+    "fp": 0,
+    "fn": 9,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "ii": {
+    "n": 29,
+    "positives": 22,
+    "tp": 0,
+    "fp": 0,
+    "fn": 22,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "iii": {
+    "n": 30,
+    "positives": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "iv": {
+    "n": 14,
+    "positives": 3,
+    "tp": 0,
+    "fp": 0,
+    "fn": 3,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "v": {
+    "n": 28,
+    "positives": 23,
+    "tp": 11,
+    "fp": 0,
+    "fn": 12,
+    "precision": 1.0,
+    "recall": 0.4783,
+    "f1": 0.6471
+   }
+  }
+ },
+ "ha3_pairwise": {
+  "f1_weighted_clusterer": 0.9352,
+  "f1_weighted_baseline": 0.3073,
+  "labels_source": "incomplete"
+ }
+}

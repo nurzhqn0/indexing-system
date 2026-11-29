@@ -1,0 +1,201 @@
+{
+ "_note": "Drafted by Claude Sonnet 5.5 acting as the implementer agent, from queries_articles_targets.json, without looking at any system ranking. No external prompt file was used. All wording is source: ai_draft until the team reviews it. Keys are article_ids.",
+ "paraphrase": {
+  "1232": "satellite-based crop field monitoring service for the north of Kazakhstan hosted in the cloud",
+  "1164": "predicting air pollution levels in Astana with a hybrid time series model",
+  "986": "predictive control for following unusual paths on mechatronic systems while respecting constraints",
+  "1259": "which segmentation neural network best finds cracks in concrete and asphalt, a comparison of five architectures",
+  "1209": "validating a free-surface seepage simulation in a porous structure against Lin's experimental data",
+  "972": "real-time classification of road signs for drivers using deep neural networks",
+  "975": "teaching digital journalism students with a collection of multicultural online materials",
+  "1063": "digital controller design by converting from continuous to discrete time so a plant follows a step input with little overshoot",
+  "1077": "using blockchain technology to secure financial data in the digitalized economy of Kazakhstan",
+  "1136": "Nash equilibrium strategies of processors for balancing load in distributed computing",
+  "1070": "статистика использования соцсетей в Казахстане и анализ характеристик пользовательских профилей",
+  "1267": "оценка апериодической устойчивости динамики средств защиты информации методом векторных функций Ляпунова с градиентом скорости",
+  "1245": "цифровая платформа вовлечения жителей в решения городских властей на основе микросервисов для умного города",
+  "1300": "вложения и приближения функций в связи с компьютерным поперечником",
+  "1403": "исследование защищённости сетей ZigBee в умном городе с помощью программно-определяемых радиосистем",
+  "1375": "метрика Канторовича и равномерная выпуклость в пространствах борелевских мер на компакте",
+  "1361": "проблема определения вероятности через частоты событий в школьных и вузовских учебниках",
+  "1310": "модель Лотки-Вольтерры с групповой защитой жертв и динамические режимы",
+  "1382": "оптимальное управление химическим трубчатым реактором с охлаждающей рубашкой с помощью штрафных функций",
+  "1336": "когда эндоморфизм свободной алгебры с двумя образующими и инволютивным сплетением является нечётным автоморфизмом",
+  "1316": "абсолютная сходимость рядов Фурье по тригонометрической системе и задачи Ульянова",
+  "1412": "вычисление когомологий Бредона с коэффициентами в функторе Макки для теории Моравы, пример октаэдра",
+  "1359": "primary school mathematics teaching: numbers, addition and multiplication tables, and the underlying methodological principles",
+  "1369": "computer simulation of heat transfer in a spiral heat exchanger with profiled tubes",
+  "1385": "statistical classification of workplace injury risk in Kazakhstan",
+  "1402": "extending the Rudin-Keisler ordering on ultrafilters over the natural numbers with applications in model theory",
+  "1333": "ЕҰУ-дың теориялық математика институтының 2019 жылғы есебі: ғылым, математика әдістемесі және білім беруді басқару",
+  "1405": "қазақ тіліндегі себеп-салдар байланысын білдіретін синтетикалық және аналитикалық құрылымдардың салыстырмалы типологиясы",
+  "1292": "жылулық серпімділік ескерілген стержень тербелісінің теңдеулері үшін іргелі және жалпыланған шешімдерді құру",
+  "1319": "баяу өзгеретін коэффициентті сызықтық біртекті жүйелерді екідиагональді формаға келтіру мүмкіндігі"
+ },
+ "xling": {
+  "1198": "глубокие сверточные сети для автоматической диагностики рака молочной железы по маммограммам с двумя проекциями",
+  "977": "интеллектуальная система мониторинга угрозы прорыва плотины",
+  "1137": "оценка потребления энергии устройствами интернета вещей в кибер-физических системах в разных режимах работы от батареи",
+  "1173": "мобильное приложение для обнаружения дорожных аварий по звуку с помощью машинного обучения и спектрограмм",
+  "1081": "централизованный сбор и анализ результатов лабораторных тестов на коронавирус в Казахстане через веб-сервис",
+  "1122": "кластеризация публикаций учёных по сходству аннотаций и n-граммам для формирования проектных групп",
+  "1208": "моделирование эффективности обучения операторов FPV-дронов на тренажёрах и онлайн-платформах",
+  "1059": "синергетический подход к исследованию систем управления",
+  "1176": "влияние обратной связи от ИИ и коллег на навыки научного письма у казахстанских исследователей на платформе CGScholar",
+  "1038": "ғимараттар мен имараттардың бұзылу себептерін анықтайтын сараптама жүйесіндегі сарапшы білімін қайта жаңғырту модельдері мен әдістері",
+  "1215": "Шығыс Қазақстандағы қар жамылғысының температура өзгерістеріне сезімталдығын физикалық модельмен бағалау",
+  "1120": "информатика пәні мұғалімдерінің әдістемелік құзыреттілігін дамыту жүйесінің дерекқорындағы қайталанатын жазбаларды болдырмау үшін деректерді біріктіру әдісі",
+  "1073": "педагог кадрлардың біліктілігін арттыруда қашықтан оқыту құралдарын пайдалану тәжірибесі",
+  "1079": "Ethereum блокчейніндегі мекенжайлардың таралуы",
+  "1171": "медициналық деректер жиынындағы кластар теңгерімсіздігін шешудің жаңа тәсілі",
+  "1020": "бизнес-процестерді тиімді басқару және оңтайландыру",
+  "1204": "зияткерлік интерактивті оқыту жүйесінің интерфейсін жобалау",
+  "1044": "estimation of interference parameters in LTE cellular technology from an experiment",
+  "1043": "planning the knowledge content of an educational programme using ontological engineering and a project-competence approach",
+  "1069": "hiding confidential text inside an image file by modifying the least significant bits",
+  "1042": "erosion of competences in digitalization innovation projects",
+  "1068": "convergence and hybridization of project management methodologies, waterfall and Agile",
+  "1392": "дыбыс өткізетін сфералар жүйесіндегі акустикалық толқындардың шашырауының позициялық қимасын зерттеу",
+  "1389": "ашық тік ұңғымадағы сұйық бағанасының тербелістерін зерттеу",
+  "1325": "on the theory of non-model two-dimensional Volterra-type equations in a strip with strong and weak singular lines"
+ },
+ "topic": [
+  {
+   "lang": "en",
+   "q": "deep learning for medical image classification"
+  },
+  {
+   "lang": "en",
+   "q": "machine learning for time series forecasting"
+  },
+  {
+   "lang": "en",
+   "q": "information security and cybersecurity threats"
+  },
+  {
+   "lang": "en",
+   "q": "natural language processing for the Kazakh language"
+  },
+  {
+   "lang": "en",
+   "q": "smart city and internet of things"
+  },
+  {
+   "lang": "en",
+   "q": "blockchain and cryptocurrency"
+  },
+  {
+   "lang": "en",
+   "q": "digital transformation in higher education"
+  },
+  {
+   "lang": "en",
+   "q": "numerical methods for partial differential equations"
+  },
+  {
+   "lang": "en",
+   "q": "computer vision and object detection with neural networks"
+  },
+  {
+   "lang": "en",
+   "q": "retrieval augmented generation with large language models"
+  },
+  {
+   "lang": "ru",
+   "q": "машинное обучение для прогнозирования"
+  },
+  {
+   "lang": "ru",
+   "q": "информационная безопасность и киберзащита"
+  },
+  {
+   "lang": "ru",
+   "q": "цифровая криминалистика"
+  },
+  {
+   "lang": "ru",
+   "q": "ряды Фурье и их сходимость"
+  },
+  {
+   "lang": "ru",
+   "q": "компьютерный поперечник и вычислительный агрегат"
+  },
+  {
+   "lang": "ru",
+   "q": "оптимальное управление динамическими системами"
+  },
+  {
+   "lang": "ru",
+   "q": "цифровизация образования и дистанционное обучение"
+  },
+  {
+   "lang": "ru",
+   "q": "обработка текстов на казахском языке"
+  },
+  {
+   "lang": "ru",
+   "q": "умный город и интернет вещей"
+  },
+  {
+   "lang": "ru",
+   "q": "математическое моделирование теплообмена"
+  },
+  {
+   "lang": "kk",
+   "q": "машиналық оқыту әдістері"
+  },
+  {
+   "lang": "kk",
+   "q": "киберқауіпсіздік және ақпараттық қорғау"
+  },
+  {
+   "lang": "kk",
+   "q": "қазақ тілін автоматты өңдеу"
+  },
+  {
+   "lang": "kk",
+   "q": "Фурье қатарлары"
+  },
+  {
+   "lang": "kk",
+   "q": "сандық модельдеу"
+  },
+  {
+   "lang": "kk",
+   "q": "жасанды интеллект"
+  },
+  {
+   "lang": "kk",
+   "q": "білім беруді цифрландыру"
+  },
+  {
+   "lang": "kk",
+   "q": "әлеуметтік желілер мәтіндерінің эмоционалдық талдауы"
+  },
+  {
+   "lang": "kk",
+   "q": "жылу алмасу процестерін модельдеу"
+  },
+  {
+   "lang": "kk",
+   "q": "дифференциалдық теңдеулердің шешімдері"
+  }
+ ],
+ "typo": {
+  "1040": "automatic detection of scratches and cracks on polished marble using image segmentation",
+  "1264": "modelling the point at which IoT data size and bandwidth reach their limits in 6G",
+  "1103": "school security with a digital copy of the building and person detection on camera feeds",
+  "1088": "how a manager's mood spreads to members of a remote innovation team",
+  "1126": "lexicon rules versus machine learning for opinion mining in Kazakh texts",
+  "1228": "finding and ranking traffic hotspots in a city from aggregated vehicle speeds",
+  "1363": "произведения расстояний в деревьях на компактных множествах большой хаусдорфовой размерности",
+  "1305": "применение одноплатного компьютера Raspberry Pi для цифровой трансформации в Казахстане",
+  "1293": "ограниченность коммутаторов дробных операторов Харди в пространствах с центральной осцилляцией",
+  "1311": "неравенства для последовательностей значений полигамма-функции в духе Турана",
+  "1331": "построение ступенчатых функций масштабирования на группах с системой Крестенсона-Леви",
+  "1288": "finite element style approximation of elliptic equations with random coefficients",
+  "1312": "how triangle area and special linear group actions behave over finite rings",
+  "1327": "локалді емес шарттары бар толқындық теңдеу үшін бастапқы-шекаралық есептердің жалпылама шешімдері",
+  "1345": "авиациялық қозғалтқыш камерасындағы жанармай мен ауа қоспасының жануын сутек қосып тұрақтандыру"
+ }
+}

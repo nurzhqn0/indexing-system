@@ -1,0 +1,16 @@
+{
+ "date": "2026-11-11",
+ "chunks": 728,
+ "gemini": {
+  "model": "gemini-embedding-2",
+  "dims": 768,
+  "mode": "taskType",
+  "new": 728,
+  "seconds": 50.7,
+  "tokens": null
+ },
+ "vectors": {
+  "e5": 728,
+  "gemini": 728
+ }
+}

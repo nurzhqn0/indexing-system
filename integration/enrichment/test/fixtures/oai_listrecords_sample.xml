@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://journal.astanait.edu.kz/lib/pkp/xml/oai2.xsl" ?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
+		http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+	<responseDate>2026-10-19T11:28:43Z</responseDate>
+	<request verb="ListRecords" metadataPrefix="oai_dc">https://journal.astanait.edu.kz/index.php/ojs/oai</request>
+	<ListRecords>
+		<record>
+			<header>
+				<identifier>oai:ojs.journal.astanait.edu.kz:article/246</identifier>
+				<datestamp>2023-02-14T05:58:43Z</datestamp>
+				<setSpec>ojs:IT</setSpec>
+			</header>
+			<metadata>
+<oai_dc:dc
+	xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/
+	http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+	<dc:title xml:lang="en-US">КОНВЕРГЕНЦИЯ И ГИБРИДИЗАЦИЯ МЕТОДОЛОГИЙ УПРАВЛЕНИЯ ПРОЕКТАМИ</dc:title>
+	<dc:creator>Bushuyev, S.</dc:creator>
+	<dc:creator>Bushuyev, D.</dc:creator>
+	<dc:creator>Neizvestny, S.</dc:creator>
+	<dc:subject xml:lang="en-US">конвергенция моделей, гибридные методологии управления, программа, модель взаимодействия базовых методологий управления проектами, менеджер программы.</dc:subject>
+	<dc:description xml:lang="en-US">Предметом статьи является разработка гибридных методологий управления проектами, программами и портфелями проектов. Существенные сокращения жизненных циклов инфраструктурных программ, которые содержат проекты различных направлений деятельности и различными методологиями управления, например «водопадные» с жестким жизненным циклом и Agile с гибким жизненным циклом методологии, требуют использования инструментов конвергенции для формирования «гибридных» методологий. Цель – разработать конвергентный подход к построению гибридных методологий управления проектами с точки зрения процессов принятия решений в управлении проектами на основе различных платформ. Результаты исследования получены на основе использования конвергентного подхода к построению методологии управления инфраструктурными проектами и программами. Представлена содержательная модель полученной гибридной методологии управления проектами и программами. Выводы: гибридные методологии управления проектами и программами становятся более востребованными в этой категории программ. Главной причиной является наличие в программе компонентов с различными жизненными циклами, а следовательно, и методологиями, которые требуют интеграции и гармонизации. Методологию проверено практикой использования механизмов систем гибридного многоуровневого управления инфраструктурными проектами и программами. Исследование гибридных методологий управления проектами и программами, определенных практикой внедрения различных, по сути, компонентов программ. Применение гибридной методологии управления проектами позволило авторам выполнить различные, по сути, проекты в оговоренные сроки с заданным бюджетом. На примере сложных строительных проектов и проектов создания информационно-коммуникационных систем управления инфраструктурой. Дальнейшие направления исследований связаны с детальной проработкой механизмов гармонизации, интеграции, конвергенции и актуализации.</dc:description>
+	<dc:publisher xml:lang="en-US">Astana IT University</dc:publisher>
+	<dc:date>2020-06-30</dc:date>
+	<dc:type>info:eu-repo/semantics/article</dc:type>
+	<dc:type>info:eu-repo/semantics/publishedVersion</dc:type>
+	<dc:format>application/pdf</dc:format>
+	<dc:identifier>https://journal.astanait.edu.kz/index.php/ojs/article/view/246</dc:identifier>
+	<dc:identifier>10.37943/AITU.2020.22.12.008</dc:identifier>
+	<dc:source xml:lang="en-US">Scientific Journal of Astana IT University; 2020: Volume 2; 86-101</dc:source>
+	<dc:source xml:lang="ru-RU">Scientific Journal of Astana IT University; 2020: Volume 2; 86-101</dc:source>
+	<dc:source>2707-904X</dc:source>
+	<dc:source>2707-9031</dc:source>
+	<dc:language>eng</dc:language>
+	<dc:relation>https://journal.astanait.edu.kz/index.php/ojs/article/view/246/88</dc:relation>
+	<dc:rights xml:lang="en-US">Copyright (c) 2023 Articles are open access under the Creative Commons License  </dc:rights>
+	<dc:rights xml:lang="en-US">https://creativecommons.org/licenses/by-nc-nd/4.0</dc:rights>
+</oai_dc:dc>
+			</metadata>
+		</record>
+<record>
+			<header>
+				<identifier>oai:ojs.journal.astanait.edu.kz:article/247</identifier>
+				<datestamp>2023-02-14T05:58:43Z</datestamp>
+				<setSpec>ojs:IT</setSpec>
+			</header>
+			<metadata>
+<oai_dc:dc
+	xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/
+	http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+	<dc:title xml:lang="en-US">МЕТОД СОКРЫТИЯ КОНФИДЕНЦИАЛЬНОЙ ИНФОРМАЦИИ</dc:title>
+	<dc:creator>Kan, O.</dc:creator>
+	<dc:creator>Murykh, E.</dc:creator>
+	<dc:subject xml:lang="en-US">стеганография, сокрытие информации, изображение-ключ, пиксели изображения, формула встраивания.</dc:subject>
+	<dc:description xml:lang="en-US">Рассмотрены вопросы сокрытия текстовой информации в графическом файле. Наиболее часто модифицируют один или два младших бита пикселов изображения. Для этого каждый байт секретного сообщения разбиваются на 8 или 4 части. Использование младших битов графического файла для передачи секретного сообщения значительно ограничивает размеры исходного сообщения, кроме того, позволяет программам стеганографического анализа обнаруживать и дешифровать передаваемые данные. Предложена формула и разработан алгоритм встраивания секретного текста в случайные пиксели изображения. Алгоритм сокрытия информации заключается в том, что байты секретного сообщения смешиваются с байтами пикселей изображения-ключа по секретной формуле. В результате получаются новые байты пикселей изображения. В каждую строку пикселей исходного изображения предварительно встраиваются случайные байты. В результате проведенных операций получается изображение-ключ. Коды текста встраиваются в случайные байты пикселей заданного канал RGB. Для формирования секретного сообщения использованы символы таблицы ASCII кодов. Программа обнаружения и дешифрования сравнивает пиксели принятого изображения с пикселами изображения-ключа в заданном канале RGB и выделяет коды зашифрованного текста. Применение абстрактных картинок в качестве изображения-ключа значительно повышает надежность защиты конфиденциальной информации, так как в таких картинках присутствует случайное изменение значений пикселей. Разработаны программы шифрования и дешифрования на языке программирования Python 3.5.2. В качестве ключа для дешифрования используется графический файл. Разработанная схема стеганографии позволяет не только передавать секретную информацию, но и добавлять к изображению цифровые отпечатки или скрытые метки.</dc:description>
+	<dc:publisher xml:lang="en-US">Astana IT University</dc:publisher>
+	<dc:date>2020-06-30</dc:date>
+	<dc:type>info:eu-repo/semantics/article</dc:type>
+	<dc:type>info:eu-repo/semantics/publishedVersion</dc:type>
+	<dc:format>application/pdf</dc:format>
+	<dc:identifier>https://journal.astanait.edu.kz/index.php/ojs/article/view/247</dc:identifier>
+	<dc:identifier>10.37943/AITU.2020.15.23.009</dc:identifier>
+	<dc:source xml:lang="en-US">Scientific Journal of Astana IT University; 2020: Volume 2; 102-109</dc:source>
+	<dc:source xml:lang="ru-RU">Scientific Journal of Astana IT University; 2020: Volume 2; 102-109</dc:source>
+	<dc:source>2707-904X</dc:source>
+	<dc:source>2707-9031</dc:source>
+	<dc:language>eng</dc:language>
+	<dc:relation>https://journal.astanait.edu.kz/index.php/ojs/article/view/247/90</dc:relation>
+	<dc:rights xml:lang="en-US">Copyright (c) 2023 Articles are open access under the Creative Commons License  </dc:rights>
+	<dc:rights xml:lang="en-US">https://creativecommons.org/licenses/by-nc-nd/4.0</dc:rights>
+</oai_dc:dc>
+			</metadata>
+		</record>
+</ListRecords>
+</OAI-PMH>

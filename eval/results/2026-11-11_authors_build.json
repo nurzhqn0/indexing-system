@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-11",
+  "variants": 1121,
+  "authors": 989,
+  "merged_variants": 132,
+  "merge_pair_evidence": {
+    "coauthor": 110,
+    "jaro_winkler": 65,
+    "source": 112
+  },
+  "candidates": 56,
+  "candidates_by_reason": {
+    "no_evidence": 48,
+    "given_conflict": 7,
+    "same_article": 1
+  },
+  "largest_clusters": [
+    {
+      "author": "Satybaldina, Dina",
+      "variants": [
+        "Satybaldina, Dina",
+        "Satybaldina, Dina",
+        "D.Zh. Satybaldina",
+        "Satybaldina, D.",
+        "Satybaldina, D.Zh."
+      ]
+    },
+    {
+      "author": "Taugynbayeva, G.",
+      "variants": [
+        "G.E. Taugynbaeva",
+        "Taugynbayeva, G.",
+        "G.E. Taugynbayeva",
+        "Taugynbaeva, G.",
+        "Taugynbayeva, Galiya"
+      ]
+    },
+    {
+      "author": "Denissova, Natalya",
+      "variants": [
+        "Denissova, N.F.",
+        "Denissova, N.",
+        "Denissova, Natalya",
+        "Denissova, Natalya"
+      ]
+    },
+    {
+      "author": "Neftissov, Alexandr",
+      "variants": [
+        "Neftissov, A.",
+        "Neftisov, A.",
+        "Neftissov, Alexandr",
+        "Neftissov, Alexandr"
+      ]
+    },
+    {
+      "author": "Biloshchytskyi, Andrii",
+      "variants": [
+        "Biloshchytskyi, A.",
+        "Biloshchytskyi, A.",
+        "Biloshchytskyi, Andrii",
+        "Biloshchytskyi, Andrii"
+      ]
+    },
+    {
+      "author": "Bushuiev, D.",
+      "variants": [
+        "Bushuev, D.",
+        "Bushuiev, D.",
+        "Bushuyev, D.",
+        "Bushuiev, Denis"
+      ]
+    },
+    {
+      "author": "Rzayeva, Leila",
+      "variants": [
+        "Rzayeva, Leyla",
+        "Rzayeva, Leyla",
+        "Rzayeva, Leila",
+        "Rzayeva, Leila"
+      ]
+    },
+    {
+      "author": "Zhukabayeva, Tamara",
+      "variants": [
+        "Zhukabayeva, Tamara",
+        "Zhukabayeva, Tamara",
+        "Zhukabayeva, Tamara Kokenovna",
+        "Zhukabaeva, Tamara Kokenovna"
+      ]
+    },
+    {
+      "author": "Zhubanysheva, A.",
+      "variants": [
+        "Zhubanysheva, A.Zh.",
+        "Zhubanysheva, A.",
+        "A.Zh. Zhubanysheva",
+        "Zhubanysheva, Aksaule"
+      ]
+    },
+    {
+      "author": "Mussina, Aigerim",
+      "variants": [
+        "Mussina, A.",
+        "Mussina, Aigerim",
+        "Mussina, A."
+      ]
+    }
+  ],
+  "variants_without_author": 0
+}

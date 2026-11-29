@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-11",
+  "offline": true,
+  "sources": [
+    {
+      "source": "aitu",
+      "pages": 4,
+      "complete_list_size": 322,
+      "records": 322,
+      "deleted_skipped": 6,
+      "active": 314,
+      "removed": 2,
+      "texts": {
+        "abstract_en": 308,
+        "abstract_ru": 35,
+        "title_en": 308,
+        "title_ru": 30
+      },
+      "fixes": {
+        "homoglyph": 21
+      },
+      "active_without_title": 0,
+      "journal_id": 132,
+      "marked_removed": 0,
+      "full_harvest": true,
+      "expected_in_db": 316,
+      "in_db": {
+        "removed": 2,
+        "active": 314
+      }
+    },
+    {
+      "source": "enu",
+      "pages": 2,
+      "complete_list_size": 131,
+      "records": 131,
+      "deleted_skipped": 3,
+      "active": 128,
+      "removed": 0,
+      "texts": {
+        "abstract_en": 127,
+        "abstract_kk": 126,
+        "abstract_ru": 128,
+        "title_en": 127,
+        "title_kk": 126,
+        "title_ru": 128
+      },
+      "fixes": {
+        "homoglyph": 41,
+        "ocr_F_gh": 1,
+        "ocr_colon_zh": 3,
+        "ocr_k_semicolon": 21,
+        "ocr_latin_i": 2960
+      },
+      "active_without_title": 0,
+      "journal_id": 70,
+      "marked_removed": 0,
+      "full_harvest": true,
+      "expected_in_db": 128,
+      "in_db": {
+        "active": 128
+      }
+    }
+  ]
+}

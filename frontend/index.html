@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" class="ds">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // Runs before any CSS or JS paint: applies the saved theme and language (no flash).
+      (function () {
+        try {
+          var theme = localStorage.getItem('kzss.theme');
+          if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
+          var lang = localStorage.getItem('kzss.lang');
+          if (lang === 'kk' || lang === 'ru' || lang === 'en') document.documentElement.setAttribute('lang', lang);
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1E3A5F" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#8FAED0" media="(prefers-color-scheme: dark)" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/Inter-latin.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/Inter-cyrillic.woff2" />
+    <title>KZ Scholar Search</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

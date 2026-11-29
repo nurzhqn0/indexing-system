@@ -1,0 +1,1010 @@
+{
+ "status": "complete",
+ "recall_definition": "Recall@k = |relevant ∩ top-k| / min(|relevant|, k)  (so the maximum is 1 when more than k papers are relevant)",
+ "ndcg_definition": "nDCG@10 with graded gain 2^rel - 1 (binary 0/1 for known-item/typo/author qrels), unjudged = 0",
+ "blockers": [],
+ "overall": {
+  "scope": "all judged queries (120 of 120); types: ['author', 'known_item_paraphrase', 'known_item_xling', 'topic', 'typo']",
+  "n_queries": 120,
+  "B0": {
+   "n": 120,
+   "nDCG@10": 0.0048,
+   "MRR@10": 0.0167,
+   "Recall@10": 0.0025,
+   "Recall@1": 0.0167
+  },
+  "M1": {
+   "n": 120,
+   "nDCG@10": 0.4665,
+   "MRR@10": 0.5275,
+   "Recall@10": 0.5132,
+   "Recall@1": 0.4833
+  },
+  "M2": {
+   "n": 120,
+   "nDCG@10": 0.44,
+   "MRR@10": 0.5361,
+   "Recall@10": 0.4764,
+   "Recall@1": 0.4833
+  },
+  "M3e": {
+   "n": 120,
+   "nDCG@10": 0.6607,
+   "MRR@10": 0.6896,
+   "Recall@10": 0.748,
+   "Recall@1": 0.625
+  },
+  "M3g": {
+   "n": 120,
+   "nDCG@10": 0.7841,
+   "MRR@10": 0.8076,
+   "Recall@10": 0.8124,
+   "Recall@1": 0.7833
+  },
+  "H": {
+   "n": 120,
+   "nDCG@10": 0.6105,
+   "MRR@10": 0.645,
+   "Recall@10": 0.7033,
+   "Recall@1": 0.6167
+  },
+  "He": {
+   "n": 120,
+   "nDCG@10": 0.5323,
+   "MRR@10": 0.5901,
+   "Recall@10": 0.5695,
+   "Recall@1": 0.5583
+  },
+  "Hg": {
+   "n": 120,
+   "nDCG@10": 0.5711,
+   "MRR@10": 0.615,
+   "Recall@10": 0.6116,
+   "Recall@1": 0.6
+  },
+  "H4": {
+   "n": 120,
+   "nDCG@10": 0.5584,
+   "MRR@10": 0.6232,
+   "Recall@10": 0.5883,
+   "Recall@1": 0.6083
+  }
+ },
+ "by_type": {
+  "author": {
+   "scope": "type author",
+   "B0": {
+    "n": 20,
+    "nDCG@10": 0.0,
+    "MRR@10": 0.0,
+    "Recall@10": 0.0,
+    "Recall@1": 0.0
+   },
+   "M1": {
+    "n": 20,
+    "nDCG@10": 0.0,
+    "MRR@10": 0.0,
+    "Recall@10": 0.0,
+    "Recall@1": 0.0
+   },
+   "M2": {
+    "n": 20,
+    "nDCG@10": 0.0,
+    "MRR@10": 0.0,
+    "Recall@10": 0.0,
+    "Recall@1": 0.0
+   },
+   "M3e": {
+    "n": 20,
+    "nDCG@10": 0.0037,
+    "MRR@10": 0.005,
+    "Recall@10": 0.0063,
+    "Recall@1": 0.0
+   },
+   "M3g": {
+    "n": 20,
+    "nDCG@10": 0.0045,
+    "MRR@10": 0.0083,
+    "Recall@10": 0.0063,
+    "Recall@1": 0.0
+   },
+   "H": {
+    "n": 20,
+    "nDCG@10": 0.0174,
+    "MRR@10": 0.025,
+    "Recall@10": 0.0187,
+    "Recall@1": 0.0
+   },
+   "He": {
+    "n": 20,
+    "nDCG@10": 0.0037,
+    "MRR@10": 0.005,
+    "Recall@10": 0.0063,
+    "Recall@1": 0.0
+   },
+   "Hg": {
+    "n": 20,
+    "nDCG@10": 0.0045,
+    "MRR@10": 0.0083,
+    "Recall@10": 0.0063,
+    "Recall@1": 0.0
+   },
+   "H4": {
+    "n": 20,
+    "nDCG@10": 0.0145,
+    "MRR@10": 0.0167,
+    "Recall@10": 0.0187,
+    "Recall@1": 0.0
+   }
+  },
+  "known_item_paraphrase": {
+   "scope": "type known_item_paraphrase",
+   "B0": {
+    "n": 30,
+    "nDCG@10": 0.0,
+    "MRR@10": 0.0,
+    "Recall@10": 0.0,
+    "Recall@1": 0.0
+   },
+   "M1": {
+    "n": 30,
+    "nDCG@10": 0.8212,
+    "MRR@10": 0.7844,
+    "Recall@10": 0.9333,
+    "Recall@1": 0.7
+   },
+   "M2": {
+    "n": 30,
+    "nDCG@10": 0.8008,
+    "MRR@10": 0.7778,
+    "Recall@10": 0.8667,
+    "Recall@1": 0.7
+   },
+   "M3e": {
+    "n": 30,
+    "nDCG@10": 0.9754,
+    "MRR@10": 0.9667,
+    "Recall@10": 1.0,
+    "Recall@1": 0.9333
+   },
+   "M3g": {
+    "n": 30,
+    "nDCG@10": 0.9687,
+    "MRR@10": 0.9583,
+    "Recall@10": 1.0,
+    "Recall@1": 0.9333
+   },
+   "H": {
+    "n": 30,
+    "nDCG@10": 0.9833,
+    "MRR@10": 0.9778,
+    "Recall@10": 1.0,
+    "Recall@1": 0.9667
+   },
+   "He": {
+    "n": 30,
+    "nDCG@10": 0.9398,
+    "MRR@10": 0.9194,
+    "Recall@10": 1.0,
+    "Recall@1": 0.8667
+   },
+   "Hg": {
+    "n": 30,
+    "nDCG@10": 0.9667,
+    "MRR@10": 0.9556,
+    "Recall@10": 1.0,
+    "Recall@1": 0.9333
+   },
+   "H4": {
+    "n": 30,
+    "nDCG@10": 0.971,
+    "MRR@10": 0.9611,
+    "Recall@10": 1.0,
+    "Recall@1": 0.9333
+   }
+  },
+  "known_item_xling": {
+   "scope": "type known_item_xling",
+   "B0": {
+    "n": 25,
+    "nDCG@10": 0.0,
+    "MRR@10": 0.0,
+    "Recall@10": 0.0,
+    "Recall@1": 0.0
+   },
+   "M1": {
+    "n": 25,
+    "nDCG@10": 0.04,
+    "MRR@10": 0.04,
+    "Recall@10": 0.04,
+    "Recall@1": 0.04
+   },
+   "M2": {
+    "n": 25,
+    "nDCG@10": 0.02,
+    "MRR@10": 0.0133,
+    "Recall@10": 0.04,
+    "Recall@1": 0.0
+   },
+   "M3e": {
+    "n": 25,
+    "nDCG@10": 0.5597,
+    "MRR@10": 0.4568,
+    "Recall@10": 0.88,
+    "Recall@1": 0.24
+   },
+   "M3g": {
+    "n": 25,
+    "nDCG@10": 0.9409,
+    "MRR@10": 0.92,
+    "Recall@10": 1.0,
+    "Recall@1": 0.84
+   },
+   "H": {
+    "n": 25,
+    "nDCG@10": 0.2342,
+    "MRR@10": 0.1293,
+    "Recall@10": 0.6,
+    "Recall@1": 0.04
+   },
+   "He": {
+    "n": 25,
+    "nDCG@10": 0.0379,
+    "MRR@10": 0.025,
+    "Recall@10": 0.08,
+    "Recall@1": 0.0
+   },
+   "Hg": {
+    "n": 25,
+    "nDCG@10": 0.078,
+    "MRR@10": 0.0552,
+    "Recall@10": 0.16,
+    "Recall@1": 0.04
+   },
+   "H4": {
+    "n": 25,
+    "nDCG@10": 0.0667,
+    "MRR@10": 0.0514,
+    "Recall@10": 0.12,
+    "Recall@1": 0.04
+   }
+  },
+  "topic": {
+   "scope": "type topic",
+   "B0": {
+    "n": 30,
+    "nDCG@10": 0.0193,
+    "MRR@10": 0.0667,
+    "Recall@10": 0.01,
+    "Recall@1": 0.0667
+   },
+   "M1": {
+    "n": 30,
+    "nDCG@10": 0.6144,
+    "MRR@10": 0.9167,
+    "Recall@10": 0.6196,
+    "Recall@1": 0.8667
+   },
+   "M2": {
+    "n": 30,
+    "nDCG@10": 0.5129,
+    "MRR@10": 0.95,
+    "Recall@10": 0.5056,
+    "Recall@1": 0.9
+   },
+   "M3e": {
+    "n": 30,
+    "nDCG@10": 0.7207,
+    "MRR@10": 0.9361,
+    "Recall@10": 0.7544,
+    "Recall@1": 0.9
+   },
+   "M3g": {
+    "n": 30,
+    "nDCG@10": 0.8806,
+    "MRR@10": 1.0,
+    "Recall@10": 0.9122,
+    "Recall@1": 1.0
+   },
+   "H": {
+    "n": 30,
+    "nDCG@10": 0.7686,
+    "MRR@10": 1.0,
+    "Recall@10": 0.8007,
+    "Recall@1": 1.0
+   },
+   "He": {
+    "n": 30,
+    "nDCG@10": 0.6866,
+    "MRR@10": 0.9583,
+    "Recall@10": 0.707,
+    "Recall@1": 0.9333
+   },
+   "Hg": {
+    "n": 30,
+    "nDCG@10": 0.7852,
+    "MRR@10": 1.0,
+    "Recall@10": 0.8087,
+    "Recall@1": 1.0
+   },
+   "H4": {
+    "n": 30,
+    "nDCG@10": 0.7138,
+    "MRR@10": 1.0,
+    "Recall@10": 0.7407,
+    "Recall@1": 1.0
+   }
+  },
+  "typo": {
+   "scope": "type typo",
+   "B0": {
+    "n": 15,
+    "nDCG@10": 0.0,
+    "MRR@10": 0.0,
+    "Recall@10": 0.0,
+    "Recall@1": 0.0
+   },
+   "M1": {
+    "n": 15,
+    "nDCG@10": 0.794,
+    "MRR@10": 0.7512,
+    "Recall@10": 0.9333,
+    "Recall@1": 0.6667
+   },
+   "M2": {
+    "n": 15,
+    "nDCG@10": 0.8595,
+    "MRR@10": 0.8111,
+    "Recall@10": 1.0,
+    "Recall@1": 0.6667
+   },
+   "M3e": {
+    "n": 15,
+    "nDCG@10": 0.9556,
+    "MRR@10": 0.9429,
+    "Recall@10": 1.0,
+    "Recall@1": 0.9333
+   },
+   "M3g": {
+    "n": 15,
+    "nDCG@10": 1.0,
+    "MRR@10": 1.0,
+    "Recall@10": 1.0,
+    "Recall@1": 1.0
+   },
+   "H": {
+    "n": 15,
+    "nDCG@10": 0.9667,
+    "MRR@10": 0.9556,
+    "Recall@10": 1.0,
+    "Recall@1": 0.9333
+   },
+   "He": {
+    "n": 15,
+    "nDCG@10": 0.9374,
+    "MRR@10": 0.9167,
+    "Recall@10": 1.0,
+    "Recall@1": 0.8667
+   },
+   "Hg": {
+    "n": 15,
+    "nDCG@10": 0.9287,
+    "MRR@10": 0.9056,
+    "Recall@10": 1.0,
+    "Recall@1": 0.8667
+   },
+   "H4": {
+    "n": 15,
+    "nDCG@10": 0.9667,
+    "MRR@10": 0.9556,
+    "Recall@10": 1.0,
+    "Recall@1": 0.9333
+   }
+  }
+ },
+ "by_lang": {
+  "en": {
+   "scope": "query language en, author queries excluded; judged types: ['known_item_paraphrase', 'known_item_xling', 'topic', 'typo']",
+   "n_queries": 38,
+   "B0": {
+    "n": 38,
+    "nDCG@10": 0.0,
+    "MRR@10": 0.0,
+    "Recall@10": 0.0,
+    "Recall@1": 0.0
+   },
+   "M1": {
+    "n": 38,
+    "nDCG@10": 0.7302,
+    "MRR@10": 0.759,
+    "Recall@10": 0.7947,
+    "Recall@1": 0.7105
+   },
+   "M2": {
+    "n": 38,
+    "nDCG@10": 0.6078,
+    "MRR@10": 0.6623,
+    "Recall@10": 0.7184,
+    "Recall@1": 0.5526
+   },
+   "M3e": {
+    "n": 38,
+    "nDCG@10": 0.8847,
+    "MRR@10": 0.9035,
+    "Recall@10": 0.9711,
+    "Recall@1": 0.8684
+   },
+   "M3g": {
+    "n": 38,
+    "nDCG@10": 0.976,
+    "MRR@10": 1.0,
+    "Recall@10": 0.9789,
+    "Recall@1": 1.0
+   },
+   "H": {
+    "n": 38,
+    "nDCG@10": 0.8273,
+    "MRR@10": 0.8487,
+    "Recall@10": 0.8526,
+    "Recall@1": 0.8421
+   },
+   "He": {
+    "n": 38,
+    "nDCG@10": 0.8029,
+    "MRR@10": 0.8322,
+    "Recall@10": 0.8395,
+    "Recall@1": 0.8158
+   },
+   "Hg": {
+    "n": 38,
+    "nDCG@10": 0.825,
+    "MRR@10": 0.8454,
+    "Recall@10": 0.85,
+    "Recall@1": 0.8421
+   },
+   "H4": {
+    "n": 38,
+    "nDCG@10": 0.8109,
+    "MRR@10": 0.8459,
+    "Recall@10": 0.8421,
+    "Recall@1": 0.8421
+   }
+  },
+  "kk": {
+   "scope": "query language kk, author queries excluded; judged types: ['known_item_paraphrase', 'known_item_xling', 'topic', 'typo']",
+   "n_queries": 26,
+   "B0": {
+    "n": 26,
+    "nDCG@10": 0.0223,
+    "MRR@10": 0.0769,
+    "Recall@10": 0.0115,
+    "Recall@1": 0.0769
+   },
+   "M1": {
+    "n": 26,
+    "nDCG@10": 0.4139,
+    "MRR@10": 0.5321,
+    "Recall@10": 0.456,
+    "Recall@1": 0.4615
+   },
+   "M2": {
+    "n": 26,
+    "nDCG@10": 0.4302,
+    "MRR@10": 0.5705,
+    "Recall@10": 0.4321,
+    "Recall@1": 0.5
+   },
+   "M3e": {
+    "n": 26,
+    "nDCG@10": 0.5818,
+    "MRR@10": 0.6039,
+    "Recall@10": 0.7983,
+    "Recall@1": 0.4231
+   },
+   "M3g": {
+    "n": 26,
+    "nDCG@10": 0.854,
+    "MRR@10": 0.875,
+    "Recall@10": 0.9692,
+    "Recall@1": 0.7692
+   },
+   "H": {
+    "n": 26,
+    "nDCG@10": 0.6251,
+    "MRR@10": 0.6757,
+    "Recall@10": 0.8564,
+    "Recall@1": 0.6154
+   },
+   "He": {
+    "n": 26,
+    "nDCG@10": 0.4737,
+    "MRR@10": 0.5769,
+    "Recall@10": 0.5218,
+    "Recall@1": 0.5385
+   },
+   "Hg": {
+    "n": 26,
+    "nDCG@10": 0.5331,
+    "MRR@10": 0.6282,
+    "Recall@10": 0.5737,
+    "Recall@1": 0.6154
+   },
+   "H4": {
+    "n": 26,
+    "nDCG@10": 0.5174,
+    "MRR@10": 0.6401,
+    "Recall@10": 0.5603,
+    "Recall@1": 0.6154
+   }
+  },
+  "ru": {
+   "scope": "query language ru, author queries excluded; judged types: ['known_item_paraphrase', 'known_item_xling', 'topic', 'typo']",
+   "n_queries": 36,
+   "B0": {
+    "n": 36,
+    "nDCG@10": 0.0,
+    "MRR@10": 0.0,
+    "Recall@10": 0.0,
+    "Recall@1": 0.0
+   },
+   "M1": {
+    "n": 36,
+    "nDCG@10": 0.4853,
+    "MRR@10": 0.5729,
+    "Recall@10": 0.5426,
+    "Recall@1": 0.5278
+   },
+   "M2": {
+    "n": 36,
+    "nDCG@10": 0.5144,
+    "MRR@10": 0.6759,
+    "Recall@10": 0.5176,
+    "Recall@1": 0.6667
+   },
+   "M3e": {
+    "n": 36,
+    "nDCG@10": 0.8463,
+    "MRR@10": 0.9059,
+    "Recall@10": 0.8883,
+    "Recall@1": 0.8611
+   },
+   "M3g": {
+    "n": 36,
+    "nDCG@10": 0.9642,
+    "MRR@10": 1.0,
+    "Recall@10": 0.9713,
+    "Recall@1": 1.0
+   },
+   "H": {
+    "n": 36,
+    "nDCG@10": 0.7007,
+    "MRR@10": 0.7522,
+    "Recall@10": 0.8154,
+    "Recall@1": 0.7222
+   },
+   "He": {
+    "n": 36,
+    "nDCG@10": 0.5825,
+    "MRR@10": 0.669,
+    "Recall@10": 0.6318,
+    "Recall@1": 0.6111
+   },
+   "Hg": {
+    "n": 36,
+    "nDCG@10": 0.6452,
+    "MRR@10": 0.6992,
+    "Recall@10": 0.7235,
+    "Recall@1": 0.6667
+   },
+   "H4": {
+    "n": 36,
+    "nDCG@10": 0.6235,
+    "MRR@10": 0.713,
+    "Recall@10": 0.6571,
+    "Recall@1": 0.6944
+   }
+  }
+ },
+ "cross_lingual": {
+  "scope": "cross-lingual subset of judged queries; types: ['known_item_xling']",
+  "definition": "query language not among the text languages of the (relevant) articles",
+  "n_queries": 25,
+  "B0": {
+   "n": 25,
+   "nDCG@10": 0.0,
+   "MRR@10": 0.0,
+   "Recall@10": 0.0,
+   "Recall@1": 0.0
+  },
+  "M1": {
+   "n": 25,
+   "nDCG@10": 0.04,
+   "MRR@10": 0.04,
+   "Recall@10": 0.04,
+   "Recall@1": 0.04
+  },
+  "M2": {
+   "n": 25,
+   "nDCG@10": 0.02,
+   "MRR@10": 0.0133,
+   "Recall@10": 0.04,
+   "Recall@1": 0.0
+  },
+  "M3e": {
+   "n": 25,
+   "nDCG@10": 0.5597,
+   "MRR@10": 0.4568,
+   "Recall@10": 0.88,
+   "Recall@1": 0.24
+  },
+  "M3g": {
+   "n": 25,
+   "nDCG@10": 0.9409,
+   "MRR@10": 0.92,
+   "Recall@10": 1.0,
+   "Recall@1": 0.84
+  },
+  "H": {
+   "n": 25,
+   "nDCG@10": 0.2342,
+   "MRR@10": 0.1293,
+   "Recall@10": 0.6,
+   "Recall@1": 0.04
+  },
+  "He": {
+   "n": 25,
+   "nDCG@10": 0.0379,
+   "MRR@10": 0.025,
+   "Recall@10": 0.08,
+   "Recall@1": 0.0
+  },
+  "Hg": {
+   "n": 25,
+   "nDCG@10": 0.078,
+   "MRR@10": 0.0552,
+   "Recall@10": 0.16,
+   "Recall@1": 0.04
+  },
+  "H4": {
+   "n": 25,
+   "nDCG@10": 0.0667,
+   "MRR@10": 0.0514,
+   "Recall@10": 0.12,
+   "Recall@1": 0.04
+  }
+ },
+ "exploratory_posthoc": {
+  "label": "exploratory_posthoc",
+  "note": "M1-and requires every query token (AND). Specified in the change log before any H/M3g number; no Holm, no hypothesis decision; never replaces the primary M1/H.",
+  "overall": {
+   "scope": "all judged queries (120 of 120); types: ['author', 'known_item_paraphrase', 'known_item_xling', 'topic', 'typo']",
+   "M1-and": {
+    "n": 120,
+    "nDCG@10": 0.0446,
+    "MRR@10": 0.1167,
+    "Recall@10": 0.0329,
+    "Recall@1": 0.1167
+   },
+   "H-and": {
+    "n": 120,
+    "nDCG@10": 0.7462,
+    "MRR@10": 0.7739,
+    "Recall@10": 0.8039,
+    "Recall@1": 0.725
+   }
+  },
+  "by_type": {
+   "author": {
+    "M1-and": {
+     "n": 20,
+     "nDCG@10": 0.0,
+     "MRR@10": 0.0,
+     "Recall@10": 0.0,
+     "Recall@1": 0.0
+    },
+    "H-and": {
+     "n": 20,
+     "nDCG@10": 0.0174,
+     "MRR@10": 0.025,
+     "Recall@10": 0.0187,
+     "Recall@1": 0.0
+    }
+   },
+   "known_item_paraphrase": {
+    "M1-and": {
+     "n": 30,
+     "nDCG@10": 0.0333,
+     "MRR@10": 0.0333,
+     "Recall@10": 0.0333,
+     "Recall@1": 0.0333
+    },
+    "H-and": {
+     "n": 30,
+     "nDCG@10": 0.9833,
+     "MRR@10": 0.9778,
+     "Recall@10": 1.0,
+     "Recall@1": 0.9667
+    }
+   },
+   "known_item_xling": {
+    "M1-and": {
+     "n": 25,
+     "nDCG@10": 0.0,
+     "MRR@10": 0.0,
+     "Recall@10": 0.0,
+     "Recall@1": 0.0
+    },
+    "H-and": {
+     "n": 25,
+     "nDCG@10": 0.7916,
+     "MRR@10": 0.7213,
+     "Recall@10": 1.0,
+     "Recall@1": 0.52
+    }
+   },
+   "topic": {
+    "M1-and": {
+     "n": 30,
+     "nDCG@10": 0.1449,
+     "MRR@10": 0.4333,
+     "Recall@10": 0.0982,
+     "Recall@1": 0.4333
+    },
+    "H-and": {
+     "n": 30,
+     "nDCG@10": 0.8303,
+     "MRR@10": 1.0,
+     "Recall@10": 0.8697,
+     "Recall@1": 1.0
+    }
+   },
+   "typo": {
+    "M1-and": {
+     "n": 15,
+     "nDCG@10": 0.0,
+     "MRR@10": 0.0,
+     "Recall@10": 0.0,
+     "Recall@1": 0.0
+    },
+    "H-and": {
+     "n": 15,
+     "nDCG@10": 1.0,
+     "MRR@10": 1.0,
+     "Recall@10": 1.0,
+     "Recall@1": 1.0
+    }
+   }
+  },
+  "cross_lingual": {
+   "M1-and": {
+    "n": 25,
+    "nDCG@10": 0.0,
+    "MRR@10": 0.0,
+    "Recall@10": 0.0,
+    "Recall@1": 0.0
+   },
+   "H-and": {
+    "n": 25,
+    "nDCG@10": 0.7916,
+    "MRR@10": 0.7213,
+    "Recall@10": 1.0,
+    "Recall@1": 0.52
+   }
+  }
+ },
+ "hypotheses": {
+  "HA1": {
+   "hypothesis": "Hybrid fusion beats the best single method",
+   "metric": "nDCG@10, all queries",
+   "supported_if": "H − best of {M1, M3e, M3g} ≥ +0.03 and adjusted p < 0.05",
+   "criterion_source": "eval/HYPOTHESES_articles.md",
+   "scope": "all 120 queries",
+   "best_single": "M3g",
+   "single_means": {
+    "M1": 0.46648105196858397,
+    "M3e": 0.6606878920772348,
+    "M3g": 0.7841150426925938
+   },
+   "H_mean": 0.610513743942504,
+   "diff": -0.17360129875008967,
+   "p_raw": 9.999000099990002e-05,
+   "test": {
+    "n": 120,
+    "mean_diff": -0.17360129875008967,
+    "p": 9.999000099990002e-05,
+    "method": "monte_carlo_10000"
+   },
+   "p_adjusted": 0.00019998000199980003,
+   "supported": false,
+   "status": "decided",
+   "provisional": true,
+   "provisional_reason": "queries are ai_draft until the team reviews them",
+   "amended_by": [
+    "- 2026-11-11 19:35: **Method corrections after the S6 Opus review.** :: 3. **HA1 and HA2 stay undecided** until the topic qrels exist (\"all queries\" means all 120)."
+   ]
+  },
+  "HA2": {
+   "hypothesis": "Gemini embeddings beat e5-small for cross-lingual queries (query language ≠ every language of the target papers)",
+   "metric": "nDCG@10, cross-lingual subset",
+   "supported_if": "M3g − M3e > 0 and adjusted p < 0.05",
+   "criterion_source": "eval/HYPOTHESES_articles.md",
+   "scope": "cross-lingual subset of all 120 queries",
+   "diff": 0.38120038693987757,
+   "p_raw": 9.999000099990002e-05,
+   "test": {
+    "n": 25,
+    "mean_diff": 0.38120038693987757,
+    "p": 9.999000099990002e-05,
+    "method": "monte_carlo_10000"
+   },
+   "p_adjusted": 0.00019998000199980003,
+   "supported": true,
+   "status": "decided",
+   "provisional": true,
+   "provisional_reason": "queries are ai_draft until the team reviews them",
+   "amended_by": [
+    "- 2026-11-11 19:35: **Method corrections after the S6 Opus review.** :: 3. **HA1 and HA2 stay undecided** until the topic qrels exist (\"all queries\" means all 120)."
+   ]
+  },
+  "HA3": {
+   "hypothesis": "Cyrillic/Latin author unification is accurate and improves author search",
+   "metric": "pairwise F1 on `eval/authors_gold.json`; Recall@10 on author-type queries",
+   "supported_if": "F1 ≥ 0.90 **and** F1 > exact-string baseline **and** author-query Recall@10 (unified) > Recall@10 (raw string ILIKE)",
+   "criterion_source": "eval/HYPOTHESES_articles.md",
+   "search_recall_definition": "Recall@k = |relevant ∩ top-k| / min(|relevant|, k)  (so the maximum is 1 when more than k papers are relevant)",
+   "search_precision_definition": "P@10 = relevant in the returned top-10 / number returned (<= 10); unjudged returned papers count as not relevant",
+   "queries_status": "ai_draft (Latin and Cyrillic; Cyrillic by gemini-pro-latest)",
+   "amended_by": [
+    "- 2026-11-11: **HA3 dataset changed. Threshold and metric unchanged.**",
+    "- 2026-11-11 19:35: **Method corrections after the S6 Opus review.** :: 1. **HA3 author-search recall.** The automatic author qrels were circular: the targets were a subset of what the system returns by construction, and the Cyrillic queries came from the inverse of the system's own transliteration. The fix:"
+   ],
+   "search_by_script": {
+    "latin": {
+     "n_queries": 10,
+     "n_queries_in_set": 10,
+     "unified": {
+      "P@10": 1.0,
+      "Recall@10": 1.0
+     },
+     "raw_ilike_baseline": {
+      "P@10": 1.0,
+      "Recall@10": 0.9667
+     }
+    },
+    "cyrillic": {
+     "n_queries": 10,
+     "n_queries_in_set": 10,
+     "unified": {
+      "P@10": 1.0,
+      "Recall@10": 1.0
+     },
+     "raw_ilike_baseline": {
+      "P@10": 0.0,
+      "Recall@10": 0.0
+     }
+    }
+   },
+   "recall10_unified": 1.0,
+   "recall10_ilike_baseline": 0.4833,
+   "recall_test": {
+    "n": 20,
+    "mean_diff": 0.5166666666666667,
+    "p": 0.0006999300069993001,
+    "method": "monte_carlo_10000"
+   },
+   "pairwise": {
+    "source": "2026-11-15_authors_test_eval.json",
+    "f1_weighted_clusterer": 0.9169,
+    "f1_weighted_baseline": 0.3075,
+    "labels_source": "two LLM judges (ai_draft_llm), blind to system output; disagreements adjudicated by a team member"
+   },
+   "supported": true,
+   "dev_set_descriptive_only": {
+    "source": "2026-11-11_authors_eval.json",
+    "clusterer_f1": 0.928,
+    "baseline_f1": 0.2368,
+    "note": "authors_gold.json is the development set and is not used for HA3"
+   },
+   "status": "decided",
+   "provisional": true,
+   "provisional_reason": "queries are ai_draft until the team reviews them"
+  },
+  "HA4": {
+   "hypothesis": "RAG answers are grounded",
+   "metric": "citation precision (share of cited papers judged relevant), invalid-citation rate, faithfulness rating (1–5, two raters)",
+   "supported_if": "citation precision ≥ 0.80 **and** invalid-citation rate ≤ 0.05 **and** median faithfulness ≥ 4",
+   "criterion_source": "eval/HYPOTHESES_articles.md",
+   "citation_precision": 0.7235,
+   "invalid_citation_rate": 0.0,
+   "median_faithfulness": 5.0,
+   "supported": false,
+   "provisional": true,
+   "provisional_reason": "queries are ai_draft until the team reviews them",
+   "status": "decided",
+   "amended_by": [
+    "- 2026-11-11 19:35: **Method corrections after the S6 Opus review.** :: 5. **HA4 citation precision** is computed over all answers that cite ≥1 paper, out-of-corpus questions included. HA4 stays undecided unless all 30 questions have an answer, and an LLM failure counts as a failure."
+   ]
+  }
+ },
+ "latency": {
+  "machine": "arm64 Darwin 3.12.14",
+  "chip": "Apple M1",
+  "note": "warm (each query run once to warm up, second pass timed), in-process, 20 seeded queries from the eval set; includes query encoding (e5 on CPU) and the Gemini query call; excludes HTTP; hnsw.ef_search as in the code",
+  "n": 20,
+  "gemini_query_failures": 0,
+  "valid_for_paper": true,
+  "systems": {
+   "B0": {
+    "p50_ms": 2.3,
+    "p95_ms": 6.1
+   },
+   "M1": {
+    "p50_ms": 4.4,
+    "p95_ms": 9.9
+   },
+   "M2": {
+    "p50_ms": 45.4,
+    "p95_ms": 66.7
+   },
+   "M3e": {
+    "p50_ms": 31.8,
+    "p95_ms": 47.8
+   },
+   "M3g": {
+    "p50_ms": 376.9,
+    "p95_ms": 439.9
+   },
+   "H": {
+    "p50_ms": 414.8,
+    "p95_ms": 465.4
+   },
+   "He": {
+    "p50_ms": 35.5,
+    "p95_ms": 55.1
+   },
+   "Hg": {
+    "p50_ms": 380.6,
+    "p95_ms": 444.5
+   },
+   "H4": {
+    "p50_ms": 460.3,
+    "p95_ms": 511.6
+   }
+  }
+ },
+ "meta": {
+  "date": "2026-11-15 02:25",
+  "queries_sha256": "c02dd3654f71dc0c09a193b9091f539ff1ab7c8258db66cb566a7eedaef5071c",
+  "n_queries": 120,
+  "n_queries_judged": 120,
+  "qrels_topic_sha256": "63dcca83578ea09dad00b97c31c14e5660d7bc0cd2ceecf085f0054051bdd79e",
+  "topic_status": "complete",
+  "qrels_author_sha256": "cebb8e2461997620067d01b4e846902d262b7dd2c75297d262eb4822b2ed2dfa",
+  "author_status": "complete",
+  "automatic_qrels_sha256": "d25cc230bf1d77aac30f77db8115f77c63875385599a89d0187eb2c518233f75",
+  "pool_index_sha256": "854fe3d0588e89fbb6d97d4cc77586b628da1c7f3e3e1c8991187221d5aeb0d4",
+  "articles_in_db": 444,
+  "articles_active": 442,
+  "gemini_vectors": 728,
+  "gemini_vectors_pending": null,
+  "pending_systems": [],
+  "seed": 12345,
+  "permutations": 10000,
+  "source_of_queries": "ai_draft (the Cyrillic author queries are an AI substitute, gemini-pro-latest, see judging/llm_judges_meta.json)",
+  "label_source": "ai_draft_llm",
+  "git_commit": "d079549ed9ebda9dc244bab68c2665e483e6baf8",
+  "working_tree_dirty_in_backend_eval": true,
+  "e5_checkpoint": "intfloat/multilingual-e5-small",
+  "gemini_embed_model": "gemini-embedding-2",
+  "gemini_mode": "taskType",
+  "llm_model_env": "auto (recorded per answer in the RAG results)",
+  "hnsw_ef_search": 200,
+  "ram_gb": 8.0,
+  "versions": {
+   "numpy": "2.1.3",
+   "psycopg": "3.2.3",
+   "sentence-transformers": "3.3.1",
+   "pgvector": "0.3.6"
+  }
+ }
+}

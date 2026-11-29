@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/myrzanizimbetov/Desktop/indexing-system/backend/app/build_embeddings.py", line 26, in <module>
+    run(sys.argv[1] if len(sys.argv) > 1 else "e5-small")
+  File "/Users/myrzanizimbetov/Desktop/indexing-system/backend/app/build_embeddings.py", line 21, in run
+    cur.execute("INSERT INTO journal_embeddings VALUES (%s,%s,%s,%s)", (jid, model, v, text_hash(t)))
+  File "/Users/myrzanizimbetov/Desktop/indexing-system/backend/.venv/lib/python3.12/site-packages/psycopg/cursor.py", line 97, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.InvalidTextRepresentation: invalid input syntax for type vector: "c77ead46ba099f35"
+DETAIL:  Vector contents must start with "[".
+CONTEXT:  unnamed portal parameter $4 = '...'

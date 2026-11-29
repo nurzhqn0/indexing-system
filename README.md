@@ -38,15 +38,30 @@ Selected for the core: Python, FastAPI, PostgreSQL with full-text search, `pg_tr
 ```
 docs/           REPORT.md, lit/references.bib
 diagrams/       Mermaid sources and SVG exports
-backend/        planned: FastAPI, search core, migrations
-frontend/       planned: Vue client
+backend/        FastAPI, search core, migrations
+frontend/       Vue 3 client (search, filters, journal cards, status check)
 integration/    enrichment/ started (Node.js, ISSN/language/website from OJS OAI-PMH); planned: registry import scripts and JSON schema
 evaluation/     planned: query set and metrics harness
 deploy/         planned: Docker Compose
 ```
 
 ## Setup, run, test
-Core system: not runnable yet. Instructions will be added with the first runnable code (`docker compose up`, test commands).
+### Frontend (Vue 3 + Vite)
+```bash
+cd frontend
+npm install
+npm run dev     # Starts development server at http://localhost:5173
+npm run build   # Builds production distribution into frontend/dist
+```
+The frontend features full trilingual support (Kazakh, Russian, English), search with filtering by level and IT/CS, journal cards with metadata, status verification ("Is this journal recommended?"), and CSV export. When the FastAPI backend is running, it queries the backend API; when standalone/offline, it seamlessly queries the built-in 243-journal Committee registry.
+
+### Backend (FastAPI)
+```bash
+cd backend
+# With virtual environment:
+source .venv/bin/activate
+uvicorn app.main:app --reload --port 8000
+```
 
 Enrichment prototype (Node.js 20+), see [integration/enrichment/README.md](integration/enrichment/README.md):
 ```

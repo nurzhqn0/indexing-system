@@ -1,0 +1,1417 @@
+[
+ {
+  "article_id": 1198,
+  "kind": "known_item_xling",
+  "query_lang": "ru",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "FUSION VIEW-NET: DUAL-VIEW DEEP LEARNING FOR ROBUST MAMMOGRAPHIC BREAST CANCER CLASSIFICATION",
+    "abstract": "Breast cancer is still one of the top causes of cancer-related death for women globally, and better patient outcomes depend on early identification. Although mammography is the main imaging modality used for screening, the delicate nature of early clinical symptoms and inter-reader variability sometimes compromise diagnostic accuracy. We examine the application of deep convolutional neural networks (CNNs) to automated classification of mammogram images in this work. FusionView-Net (FV-Net) is also presented, a novel dual-view integration framework that combines data from mediolateral oblique (MLO) and craniocaudal (CC) views to improve diagnostic precision. To produce a more comprehensive de"
+   }
+  }
+ },
+ {
+  "article_id": 977,
+  "kind": "known_item_xling",
+  "query_lang": "ru",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "Intelligent Dam Breach Threat Monitoring System",
+    "abstract": "The article is devoted to the development of a river flow modeling technique. The paper considers possible approaches to modeling the flow of fluids, as well as an analysis of existing solution methods and the formulation of research problems. The task is analyzed and the main problems that may arise in the course of its solution are identified. A general description of the problem and the formulation of research objectives are given. The advantages and disadvantages of the described methods are highlighted. A comparative analysis of known methods for complex analysis, forecasting the consequences of natural and man-made emergencies using modern technologies of mathematical modeling and a co"
+   }
+  }
+ },
+ {
+  "article_id": 1137,
+  "kind": "known_item_xling",
+  "query_lang": "ru",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "AN EVALUATION METHOD OF AN ENERGY CONSUMPTION AS AN OPERATION PARAMETER IN A CYBER-PHYSICAL SYSTEM",
+    "abstract": "The research of energy consumption in an Internet of Things network and its analytical evaluation is the goal of this work. The authors of this work concentrate on developing a model for calculating the actual gain in power consumption in order to estimate the actual energy required. The method suggests measuring the difference in energy usage under three primary battery-powered working modes to maximize a device's lifetime. Due to the fact that each CPS device state has its own energy metrics, it is feasible to choose the best operation course for entire network. The presented technique is certainly viable, as demonstrated by the experimental examination of Zigbee and BLE devices. The compa"
+   }
+  }
+ },
+ {
+  "article_id": 1173,
+  "kind": "known_item_xling",
+  "query_lang": "ru",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "DEVELOPMENT OF A SOUND-BASED MOBILE APPLICATION FOR ROAD ACCIDENT DETECTION USING MACHINE LEARNING AND SPECTROGRAM ANALYSIS",
+    "abstract": "Road accidents continue to pose a serious threat to public safety, underscoring the need for innovative, automated emergency response systems. This study presents the development of a mobile application that detects road accidents by analyzing audio signals in real time and immediately sends SMS alerts with GPS coordinates to emergency services and user-specified contacts. The system comprises two parts: a user-facing Android application and a server-side component for data processing. To build and train the detection models, we leverage the MIVIA Road Audio Events dataset and applied preprocessing techniques including amplitude normalization, background noise filtering, and data augmentatio"
+   }
+  }
+ },
+ {
+  "article_id": 1081,
+  "kind": "known_item_xling",
+  "query_lang": "ru",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "CENTRALIZED COLLECTION AND ANALYSIS OF LABORATORY RESEARCH RESULTS ON COVID-19",
+    "abstract": "This article describes the process of centralized collection of laboratory study results for COVID-19. Their further analysis using web service technology since the spread of COVID-19 has affected the economic and social life in all countries of the world, including the Republic of Kazakhstan, which has led to an acceleration in the adopting of digital technologies in a wide variety of areas. Digitalization contributes to the transition to the online environment of health care, office work, education, and receiving more data on the spread of the virus, and exchanging information on laboratory studies results. The presented solution is an analytical module and it is based on the LIS SmartLAB "
+   }
+  }
+ },
+ {
+  "article_id": 1122,
+  "kind": "known_item_xling",
+  "query_lang": "ru",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "CLUSTERING OF SCIENTISTS' PUBLICATIONS, CONSIDERING FINDING SIMILARITIES IN ABSTRACTS AND TEXTS OF PUBLICATIONS BASED ON N-GRAM ANALYSIS AND IDENTIFYING POTENTIAL PROJECT GROUPS",
+    "abstract": "The article describes the solution to the problem of clustering scientists' publications, taking into account the finding of similarities in the annotations and texts of these publications based on n-grams of analysis and cross-references, as well as the tasks of identifying potential project groups for the implementation of research and educational projects based on the results of clustering. The selection of scientific partners in the world practice is done without a comprehensive assessment of their activities. Most of the well-known indexes for evaluating the research activities of scientists need to consider information about citations fully. The methods developed in the study for evalu"
+   }
+  }
+ },
+ {
+  "article_id": 1208,
+  "kind": "known_item_xling",
+  "query_lang": "ru",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "MODELING THE EFFECTIVENESS OF FPV DRONE OPERATOR TRAINING USING SIMULATORS AND ONLINE PLATFORMS",
+    "abstract": "This article examines the key conditions and factors influencing the training efficiency of FPV drone operators through simulators and online platforms in Kazakhstan. The study aims to address the lack of standardized methodologies and national frameworks for UAV operator training by identifying socio-economic, technical, and pedagogical determinants that shape learning outcomes. Using a mixed-method approach combining literature analysis, comparative assessment of international practices (USA, China, the UK, and Australia), and mathematical modeling, the research formalizes the relationship between simulator-based learning, real flight practice, and external factors. The proposed integrated"
+   }
+  }
+ },
+ {
+  "article_id": 1059,
+  "kind": "known_item_xling",
+  "query_lang": "ru",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "SYNERGETIC APPROACH TO THE STUDY OF CONTROL SYSTEMS",
+    "abstract": "The paper considers a new direction of scientific research – «synergetics». The key provisions and its development as a science are considered. The focus is on open feedback systems as objects of research. The properties of these systems – openness, nonlinearity, dissipation and multidimensionality, allow the use of a synergistic approach in the study. Due to new trends in information technology in recent years, interest in the new architecture of Software Defined Networks has grown. A programmable controller is used as a control mechanism for SDN networks. The connection between the logical controller and the physical network is made using the OpenFlow protocol. &nbsp;The graph of the netwo"
+   }
+  }
+ },
+ {
+  "article_id": 1176,
+  "kind": "known_item_xling",
+  "query_lang": "ru",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "THE IMPACT OF AI AND PEER FEEDBACK ON RESEARCH WRITING SKILLS: A STUDY USING THE CGSCHOLAR PLATFORM AMONG KAZAKHSTANI SCHOLARS",
+    "abstract": "This research studies the impact of AI and Peer feedback on the academic writing development of Kazakhstani scholars using the CGScholar platform − the product of cutting-edge research and development into collaborative learning, big data, and artificial intelligence developed by educators and computer scientists at the University of Illinois Urbana-Champaign (UIUC). The study aimed to find out how familiarity with AI tools and peer feedback processes affects participants’ openness to incorporating feedback into their academic writing. The study involved 36 Bolashak scholars enrolled in a scientific internship focused on education at the University of UIUC. A survey with 15 questions with mu"
+   }
+  }
+ },
+ {
+  "article_id": 1038,
+  "kind": "known_item_xling",
+  "query_lang": "kk",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "MODELS, METHODS, AND MEANS OF REPRODUCTION OF EXPERT KNOWLEDGE IN INTELLIGENT SUPPORT SYSTEM BUILDING-TECHNICAL EXPERTISE",
+    "abstract": "The paper is devoted to solving such a scientific and practical problem as the creation of computerized infocommunication systems for support building-technical expertise to determine the causes of destruction and deformation of buildings and structures. The analysis of the current state of expert activity within the framework of building-technical expertise is carried out. Perspective directions of the introduction of intelligent infocommunication systems in the course of performance of building-technical expertise and expert researches are outlined. The architecture of Intelligent Support System Building-Technical Expertise and the communication scheme of experts with the system are shown."
+   }
+  }
+ },
+ {
+  "article_id": 1215,
+  "kind": "known_item_xling",
+  "query_lang": "kk",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "PHYSICALLY BASED EVALUATION OF SNOWPACK SENSITIVITY TO TEMPERATURE PERTURBATIONS IN EAST KAZAKHSTAN",
+    "abstract": "Seasonal snowpack is a critical regulator of water supply and flood risk in continental climates, yet its reliable assessment in Central Asia is constrained by sparse observations. This study applies the multilayer Snow Thermal Model, driven by ERA5-Land reanalysis, to simulate snowpack evolution in East Kazakhstan during the 2022-2023 season and evaluates its performance against snow depth and snow water equivalent observations from the Kazhydromet network. The model reproduced snow accumulation, peak storage, and melt onset with high accuracy, achieving explained variance above 90%. Importantly, analysis of energy fluxes and stratigraphy revealed that more than half of simulated meltwater "
+   }
+  }
+ },
+ {
+  "article_id": 1120,
+  "kind": "known_item_xling",
+  "query_lang": "kk",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "DEVELOPMENT OF A METHOD FOR COMBINING DATA IN ORDER TO PREVENT DUPLICATION OF RECORDS IN THE DATABASE OF THE INFORMATION SYSTEM FOR THE DEVELOPMENT OF METHODOLOGICAL COMPETENCE OF TEACHERS OF IT DISCIPLINES",
+    "abstract": "The article assesses the outcomes of digitization on higher education in Kazakhstan. Given current trends, there is a need to establish a dedicated focus on the ongoing professional growth of educators. A crucial measure in this regard involves shifting from disjointed learning approaches to implementing a cohesive system for the continuous professional development of teaching staff. It is crucial to highlight that in accordance with the Development Concept of Higher Education and Science in the Republic of Kazakhstan the duration of an individual's active economic engagement has extended from 35-40 years to 50-60 years. This shift underscores the growing necessity for continuous learning th"
+   }
+  }
+ },
+ {
+  "article_id": 1073,
+  "kind": "known_item_xling",
+  "query_lang": "kk",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "EXPERIENCE IN USING DISTANCE LEARNING TOOLS IN PROFESSIONAL DEVELOPMENT PEDAGOGICAL CORPS",
+    "abstract": "The article presents and describes a tool for the professional development of teachers. Special attention is paid to the subject-methodical section, the implementation of which since 2020 has been taking place in an online form with the use of distance educational technologies. The article describes and presents the concepts of «e-learning» and «distance learning technologies,» and briefly presents the history of the development of distance education in the world. The article contains a description of the advantages of distance learning, as well as an analysis of the difficulties experienced by students of training courses and seminars, and advanced training of distance courses. In the post-"
+   }
+  }
+ },
+ {
+  "article_id": 1079,
+  "kind": "known_item_xling",
+  "query_lang": "kk",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "DISTRIBUTION OF ETHEREUM BLOCKCHAIN ADDRESSES",
+    "abstract": "In the contemporary world, Ethereum is a very reliable financial saving among cryptocurrencies. It is also well known as a blockchain platform for creating and launching its own cryptocurrency. The applications run on Ethereum executed by a platform-specific cryptographic token, ether. During 2014, Ethereum had launched a pre-sale for ether, which had received an overwhelming response. Ether is used broadly for two purposes: it is traded as a digital currency exchange like other cryptocurrencies, and it is used inside Ethereum to run applications and even to monetize work. It should be noticed that the smart contract has brought a significant share of the success to Ethereum. The smart contr"
+   }
+  }
+ },
+ {
+  "article_id": 1171,
+  "kind": "known_item_xling",
+  "query_lang": "kk",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "NEW APPROACH TO ADDRESSING CLASS IMBALANCE IN MEDICAL DATASETS CONSIDERING SPECIFICS",
+    "abstract": "Currently, the popularization of the integration of machine learning into the field of medicine for data processing and analysis is being traced, but at the same time difficulties such as class imbalance and noisy datasets arise. Due to the prevalence of the problem, there are already existing solutions, but in all of them there is an abstraction from the field of medicine, namely, gender, racial and other differences are not taken into account. It is this side of the problem that is solved in our resampling algorithm. A feature of our algorithm is the use of splitting the dataset by an important feature through the p-value of Spearman correlation, which helps to consider subgroups of observ"
+   }
+  }
+ },
+ {
+  "article_id": 1020,
+  "kind": "known_item_xling",
+  "query_lang": "kk",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "EFFECTIVE MANAGEMENT AND OPTIMIZATION OF BUSINESS PROCESSES",
+    "abstract": "This article discusses the problems of introducing an effective business, as well as optimizing business processes. Various approaches to managing and optimizing business processes are analyzed. The reasons for which it is necessary to improve the process and each component of this process are identified and described. Two main approaches to improving business processes are considered: functional and approach, the main differences between them, as well as the advantages and disadvantages of each of them are demonstrated. Any process has a life cycle, thanks to which it follows; the article considers the life cycle of six sigma. Based on the material studied, methods for improving business pr"
+   }
+  }
+ },
+ {
+  "article_id": 1204,
+  "kind": "known_item_xling",
+  "query_lang": "kk",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "INTERFACE DESIGN OF AN INTELLIGENT INTERACTIVE LEARNING SYSTEM",
+    "abstract": "This study presents the design, implementation, and evaluation of an Intelligent Interactive Learning System that employs multimodal interaction to improve the adaptability, accessibility, and engagement of digital education. Conventional e-learning platforms typically rely on static and text-based resources, which restrict personalization and reduce learner motivation. The proposed system integrates natural language processing, speech synthesis, and avatar-based interfaces to deliver lectures through synchronized speech, gestures, and facial expressions. The system automatically processes uploaded lecture scripts and slide presentations, segmenting and aligning them to generate interactive "
+   }
+  }
+ },
+ {
+  "article_id": 1044,
+  "kind": "known_item_xling",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "ru": {
+    "title": "ОЦЕНКА ПАРАМЕТРОВ ПОМЕХ ТЕХНОЛОГИИ LTE",
+    "abstract": "Статья посвящена оценке параметров помех экспериментальным путем. В статье рассмотрены технология LTE, основные параметры и услуги технологии LTE, проведен расчет внутренних параметров. Установлено, что потери зависят от расстояния между передатчиком и антенной. Результаты, полученные в ходе проведения данного эксперимента, показали, что при использовании аппаратуры сотовой связи в зоне обслуживания радиусом порядка 1,9 км связь в направлении АС-БС будет устанавливаться в 90% времени и мест с отношением сигнал/шум на выходе приемника не хуже 16 дБ. Как видно из расчетов, технология LTE обеспечивает эффективное радио покрытие и может работать с высокими скоростями для абонентов, находящихся в"
+   }
+  }
+ },
+ {
+  "article_id": 1043,
+  "kind": "known_item_xling",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "ru": {
+    "title": "ПЛАНИРОВАНИЕ ЗНАНИЕВОГО КОНТЕНТА ОБРАЗОВАТЕЛЬНОЙ ПРОГРАММЫ С ИСПОЛЬЗОВАНИЕМ ОНТОЛОГИЧЕСКОГО ИНЖИНИРИНГА И ПРОЕКТНО-КОМПЕТЕНТНОСТНОГО ПОДХОДА",
+    "abstract": "В статье рассматривается инновационная методика формирования знаниевых компонентов планируемого обучения, основанная на концепциях и механизмах онтологического инжиниринга, проектно-ориентированной технологии обучения и компетентностной модели выпускника. Показаны возможности образовательной среды, связанные, во-первых, с традиционным формирование знаниевого контента дисциплин учебного плана; во-вторых, в случае использования проектно-ориентированной технологии обучения, планировать знаниевый тренд и формировать знаниевый контент профилирующих и базовых дисциплин учебного плана специальности в соответствии с компетенциями компетентностных моделей этапов CDIO и, в-третьих, используя проектно-"
+   }
+  }
+ },
+ {
+  "article_id": 1069,
+  "kind": "known_item_xling",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "ru": {
+    "title": "МЕТОД СОКРЫТИЯ КОНФИДЕНЦИАЛЬНОЙ ИНФОРМАЦИИ",
+    "abstract": "Рассмотрены вопросы сокрытия текстовой информации в графическом файле. Наиболее часто модифицируют один или два младших бита пикселов изображения. Для этого каждый байт секретного сообщения разбиваются на 8 или 4 части. Использование младших битов графического файла для передачи секретного сообщения значительно ограничивает размеры исходного сообщения, кроме того, позволяет программам стеганографического анализа обнаруживать и дешифровать передаваемые данные. Предложена формула и разработан алгоритм встраивания секретного текста в случайные пиксели изображения. Алгоритм сокрытия информации заключается в том, что байты секретного сообщения смешиваются с байтами пикселей изображения-ключа по с"
+   }
+  }
+ },
+ {
+  "article_id": 1042,
+  "kind": "known_item_xling",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "ru": {
+    "title": "ЭРОЗИЯ КОМПЕТЕНЦИЙ ИННОВАЦИОННЫХ ПРОЕКТОВ ДИГИТАЛИЗАЦИИ",
+    "abstract": "Рассмотрены структура и функции механизмов развития и эрозии (размывания) компетенций в инновационных проектах по внедрению информационно-коммуникационных технологий в дигитализации общества. Определены факторы развития и эрозии компетенций. Была построена модель оценки компетенций и компетенций для успешного внедрения информационных и коммуникационных технологий на примере программ управления проектами и оцифровки. Предлагаемая модель развития компетенций проектной команды по созданию и внедрению основана на балансе факторов развития компетенций инновационного проекта и их эрозии в процессе реализации. Изучение факторов развития и эрозии компетенций в управлении инновационными проектами по "
+   }
+  }
+ },
+ {
+  "article_id": 1068,
+  "kind": "known_item_xling",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "ru": {
+    "title": "КОНВЕРГЕНЦИЯ И ГИБРИДИЗАЦИЯ МЕТОДОЛОГИЙ УПРАВЛЕНИЯ ПРОЕКТАМИ",
+    "abstract": "Предметом статьи является разработка гибридных методологий управления проектами, программами и портфелями проектов. Существенные сокращения жизненных циклов инфраструктурных программ, которые содержат проекты различных направлений деятельности и различными методологиями управления, например «водопадные» с жестким жизненным циклом и Agile с гибким жизненным циклом методологии, требуют использования инструментов конвергенции для формирования «гибридных» методологий. Цель – разработать конвергентный подход к построению гибридных методологий управления проектами с точки зрения процессов принятия решений в управлении проектами на основе различных платформ. Результаты исследования получены на осно"
+   }
+  }
+ },
+ {
+  "article_id": 1392,
+  "kind": "known_item_xling",
+  "query_lang": "kk",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Study of the positional cross-section of acoustic wave scattering for a system of sound-permeable spheres",
+    "abstract": "In the frame of solving the acoustic scattering problem on a system consisting of many sound-permeable spheres, one of the main characteristics of the scattering phenomenon, namely, the positional scattering cross-section, is investigated. This characteristic allows one to analyze the intensity of a scattered wave in a fixed direction. The formula for this characteristic is transformed in the case of many scatterers, taking into account the interaction between the spheres in the system. This formula is applicable to any number of spheres in the system and their arbitrary distribution in 3D space. Two types of external pressure are considered --- a plane wave and a spherical wave from a monop"
+   },
+   "ru": {
+    "title": "Исследование позиционного сечения рассеяния акустической волны для системы звукопроницаемых сфер",
+    "abstract": "В рамках решения задачи акустического рассеяния на системе, состоящей из множества звукопроницаемых сфер, исследуется одна из основных характеристик явления рассеяния, а именно, позиционное сечение рассеяния. Данная характеристика позволяет провести анализ интенсивности рассеянной волны в заданном направлении. Преобразована формула для данной характеристики в случае множества рассеивателей, учитывающая взаимодействие между сферами в системе. Данная формула применима для любого числа сфер в системе и произвольного их расположения в трехмерном пространстве. Рассмотрены два вида внешнего воздействия~--- плоская волна и сферическая волна от монопольного источника излучения. Проведена верификация"
+   }
+  }
+ },
+ {
+  "article_id": 1389,
+  "kind": "known_item_xling",
+  "query_lang": "kk",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Investigation of Fluid Column Oscillations in an Open Vertical Well",
+    "abstract": "The natural oscillations of a liquid column in an oil well caused by a sudden stop of pumps (hydraulic hammer) are analyzed. It should be noted that the wave parameters of the oscillations depend on the rheological properties of the liquid, the reservoir characteristics of the bottomhole formation zone and the hydraulic fractures of the formation. Based on a mathematical model describing the movement of liquid in a well with an open upper end and the filtration flow in the bottomhole zone with hydraulic fracturing, taking into account the initial and boundary conditions, analytical solutions in the form of standing waves for the problem of natural damped oscillations of a liquid column in a "
+   },
+   "ru": {
+    "title": "Исследования колебаний столба жидкости в открытой вертикальной скважине",
+    "abstract": "Проанализированы собственные колебания столба жидкости в нефтяной скважине, вызванные резкой остановкой насосов (гидроудар). Отметим, что волновые параметры колебаний зависят от реологических свойств жидкости, коллекторских характеристик призабойной зоны пласта и трещин гидравлического разрыва пласта. На основе математической модели, описывающей движение жидкости в скважине с открытым верхним концом и фильтрационное течение в призабойной зоне с гидроразрывом пласта, с учетом начальных и граничных условий найдены аналитические решения в виде стоячих волн задачи о собственных затухающих колебаниях столба жидкости в скважине. Получены выражения для нахождения давления и скорости жидкости в сква"
+   }
+  }
+ },
+ {
+  "article_id": 1325,
+  "kind": "known_item_xling",
+  "query_lang": "en",
+  "source": "enu",
+  "text_langs": [
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "kk": {
+    "title": "Жолақта күшті-ерекше және әлсіз-ерекше сызығымен берілген Вольтер типті моделді емес екі өлшемді теңдеулер теориясы туралы",
+    "abstract": "Мақалада жолақта күшті-ерекше және әлсіз-ерекше сызығымен берілген Вольтер типті моделдіемес екі өлшемді теңдеулер қарастырылған.Бұрын параметрлері бір-бірімен байланысқан және байланыспаған болған жағдайда жолақта күшті-ерекше жәнеәлсіз-ерекше сызығымен берілген Вольтер типті моделді емес екі өлшемді теңдеулер қарастырылған.Бұл жұмыста моделді емес екі өлшемді ядродағы функциялар бір-бірімен байланысқан жағдайда жолақта күштіерекше және ілсіз-ерекше сызықты Вольтер типті интегралдық теңдеулер зерттеледі. Осы функциялардың ерекшенүктелердегі таңбаларына сәйкес интегралдық теңдеудің шешімі бір жағдайда бір айнымалыға тәуелді екі еркінфункциядан, екінші жағдайда бір айнымалыға тіуелді бір еркі"
+   },
+   "ru": {
+    "title": "К теории немодельных двумерных интегральных уравнений типа Вольтерра с сильно-особой и слабо-особой линией на полосе",
+    "abstract": "В данной статье изучается немодельное двумерное интегральное уравнение типа Вольтерра ссильно-особой и слабо-особой линией на полосе.Ранее было изучено модельное двумерное интегральное уравнение типа Вольтерра с граничными сильно-особойи слабо-особой линией на полосе в случае, когда параметры уравнения связаны между собой и не связаны междусобой.В данной работе исследуется немодельное двумерное интегральное уравнение типа Вольтерра с сильно-особойи слабо-особой линией на полосе в случае, когда функции, присутствующие в ядрах связаны между собой. Взависимости от знаков данных функций в особых точках, в одном из случаев решение интегрального уравнениясодержит две произвольные функции, зависящи"
+   }
+  }
+ },
+ {
+  "article_id": 1232,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en",
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "CLOUD-BASED SYSTEM FOR AGRICULTURAL LAND MONITORING USING REMOTE SENSING DATA IN NORTHERN KAZAKHSTAN",
+    "abstract": "Satellite remote sensing offers strong opportunities for monitoring agricultural lands, especially in climate-sensitive regions such as Northern Kazakhstan. However, most existing agricultural monitoring platforms rely mainly on optical vegetation indices (e.g., Normalized vegetation index (NDVI) or Enhanced Vegetation Index (EVI)) and provide limited information on soil moisture and surface temperature. As a result, early signs of water and heat stress at the field level are often missed. This study presents a cloud-based agricultural monitoring system that differs from existing solutions by integrating optical, microwave, and thermal satellite data within a unified framework. The system co"
+   },
+   "ru": {
+    "title": "Облачная система мониторинга сельскохозяйственных земель с использованием данных дистанционного зондирования в Северном Казахстане",
+    "abstract": ""
+   }
+  }
+ },
+ {
+  "article_id": 1164,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "INTEGRATED MODEL FOR FORECASTING TIME SERIES OF ENVIRONMENTAL POLLUTION PARAMETERS",
+    "abstract": "The quality of life in large urban areas is considerably diminished by air pollution, with major contributors being motor vehicles, industrial activities, and fossil fuel combustion. A major contributor to air pollution is coal-fired and thermal power plants, which are commonly found in emerging markets. In Astana, Kazakhstan, a rapidly expanding city's significant reliance on coal for heating and considerable building exacerbate air pollution. This research is essential for improving urban development practices that support sustainable growth in rapidly expanding cities. Using time series data from four monitoring stations in Astana using fractal R/S analysis, the study looks at long-term p"
+   }
+  }
+ },
+ {
+  "article_id": 986,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "TRACKING OF NON-STANDARD TRAJECTORIES USING MPC METHODS WITH CONSTRAINTS HANDLING ALGORITHM",
+    "abstract": "In recent decades, a Model-Based Predictive Control (MPC) has revealed its dominance over other control methods such as having an ability of constraints handling and input optimization in terms of the value function. However, the complexity of the realization of the MPC algorithm on real mechatronic systems remains one of the major challenges. Traditional predictive control approaches are based on zero regulation or a step change. Nevertheless, more complicated systems still exist that need to track setpoint trajectories. Currently, there is an active development of robotics and the creation of transport networks of movement without human participation. Therefore, the issue of programming th"
+   }
+  }
+ },
+ {
+  "article_id": 1259,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en",
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "COMPARATIVE EVALUATION OF SEMANTIC SEGMENTATION MODELS FOR CRACK DETECTION",
+    "abstract": "Cracks on concrete and asphalt surfaces are an early warning that a dam, a bridge, or a road is starting to fail, and missing them can be expensive. Inspection is increasingly done with drones, which produce far more images than an engineer can check by hand, so the analysis has to be automated. In this paper we compare five semantic segmentation networks for crack detection and, unlike most such comparisons, we push all of them through exactly the same pipeline. Four are convolutional (U-Net, UNet++, DeepLabV3+, and a Feature Pyramid Network) and one is a transformer (SegFormer-B2). Every model sees the same data, the same 320 x 320 inputs, the same augmentation, the same Binary Cross-Entro"
+   },
+   "ru": {
+    "title": "Сравнительная оценка моделей семантической сегментации на основе глубокого обучения для обнаружения трещин.",
+    "abstract": "Надежное обнаружение трещин является важнейшей частью мониторинга состояния гидротехнических сооружений, таких как плотины. Обнаружение трещин на поверхности помогает инженерам оценить целостность конструкции и тем самым предотвратить возможные разрушения. В современных системах для обнаружения трещин на поверхности плотин используются беспилотные летательные аппараты, которые делают снимки с высоким разрешением для эффективного обследования этих сооружений. Это позволяет инженерам регулярно проводить мониторинг. Однако большой объем визуальных данных требует эффективных методов анализа, которые позволят точно определять расположение трещин на поверхности плотины. В этом исследовании предлаг"
+   }
+  }
+ },
+ {
+  "article_id": 1209,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "NUMERICAL SIMULATION OF WATER FLOW THROUGH A POROUS MEDIUM: VERIFICATION BY THE LIN 1999 EXPERIMENT",
+    "abstract": "The presented study verifies a numerical model of fluid flow through a porous structure based on the experiment by Lin (1999). Water flows through porous media with a free surface are common in hydraulic engineering applications, such as dam breaks, seepage through dams, and the operation of wave protection structures. For a more accurate forecast, numerical modeling and verification should be performed using reliable experimental data. The experiment studied flow motion after a sudden removal of a partition (analogous to a dam break) in a rectangular channel with a porous obstacle. The laboratory setup had dimensions of 0.892 m × 0.37 m × 0.44 m, and the porous insert of 0.29 m × 0.37 m × 0"
+   }
+  }
+ },
+ {
+  "article_id": 972,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "TRAFFIC SIGN RECOGNITION WITH CONVOLUTIONAL NEURAL NETWORK",
+    "abstract": "Recognizing road signs is one of the most important steps drivers can take to help prevent accidents. The purpose of the research work is to develop a recognition system, increasing the classification accuracy of the model, using deep learning methods of the road sign recognition system for drivers in real time on the road. Stages of road sign image classification were carried out, and other authors' solutions were analyzed. In addition, in this work, a convolutional neural network (CNN) was used for an autonomous traffic and road sign detection and recognition system. The proposed system works in real-time on the recognition of road signs images. In this paper, a model is trained using deep"
+   }
+  }
+ },
+ {
+  "article_id": 975,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "DEVELOPMENT OF A DATABASE OF DIGITAL MULTICULTURAL CONTENT AND APPLICATION IN JOURNALISM LESSONS",
+    "abstract": "The development of digital technologies stimulates changes in the field of education, including for students of the educational programs «Digital Journalism» and «Media Technologies». This paper presents the practice of using a database of digital multicultural content in journalism lessons. The relevance of this scientific publication is due to the need to integrate digital technologies into the educational process and the development of students’ skills in working with programming languages. The importance of using such content is described by the modern realities of the educational system, when all members of the academic community are involved in the process of forming national identity "
+   }
+  }
+ },
+ {
+  "article_id": 1063,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "DESIGNING DIGITAL CONTROLLERS FOR A CONTROLLED PLANT",
+    "abstract": "This paper report contains an explanation of how to design a digital controller using the Laplace Transform to z-Transform conversion method. The objectives are that the controlled system should track step input with a reasonably small steady-state error and a settling time faster than the open-loop settling time. Furthermore, it should do so with the minimum overshoot that is reasonably possible. The main contribution is to establish the feasibility and ease of the systematic design procedure and future work will focus in more detail on applying the Sampling Theorem and deadbeat controller.There are several objectives that the controlled system should reach:1. Track step input with a reason"
+   }
+  }
+ },
+ {
+  "article_id": 1077,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "BLOCKCHAIN AS DATA PROTECTION IN FINANCE",
+    "abstract": "Five years ago, it would have been difficult to describe Kazakhstan’s economy as highly digitized. However, the country is currently implementing state programs aimed at improving the socio-economic conditions of its citizens, with a focus on digitalization and the streamlining of financial monitoring systems for budget expenditure. The process of introducing digital technologies, in various forms, serves to increase transparency in state reporting, which in turn helps to control budget expenditures and investments. The goal of these efforts is to improve economic indicators within the state budget system and to allocate public funds more efficiently in order to achieve the best results acro"
+   }
+  }
+ },
+ {
+  "article_id": 1136,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "OPTIMIZING PROCESSOR WORKLOADS AND SYSTEM EFFICIENCY THROUGH GAME-THEORETIC MODELS IN DISTRIBUTED SYSTEMS",
+    "abstract": "The primary goal of this research is to examine how different strategic behaviors adopted by processors affect the workload management and overall efficiency of the system. Specifically, the study focuses on the attainment of a pure strategy Nash Equilibrium and explores its implications on system performance. In this context, Nash Equilibrium is considered as a state where no player has anything to gain by changing only their own strategy unilaterally, suggesting a stable, yet not necessarily optimal, configuration under strategic interactions. The paper rigorously develops a formal mathematical model and employs extensive simulations to validate the theoretical findings, thus ensuring the "
+   }
+  }
+ },
+ {
+  "article_id": 1070,
+  "kind": "known_item_paraphrase",
+  "query_lang": "ru",
+  "source": "aitu",
+  "text_langs": [
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "ru": {
+    "title": "ОПРЕДЕЛЕНИЕ ПАРАМЕТРОВ И ИХ ЗАВИСИМОСТЕЙ В АККАУНТАХ СОЦИАЛЬНЫХ СЕТЕЙ",
+    "abstract": "В статье приведена статистика использования социальных сетей по итогам 2018 года на территории Республики Казахстан в сравнении с данными Комитета статистики. Из года в год основными целями использования Интернет гражданами страны является участие в социальных сетях, размещение информации и обмен мгновенными сообщениями, что показывает все увеличивающийся интерес к социальным сетям. В свою очередь, целью статьи является определение параметров, указывающих на реальность аккаунта. Отобраны три группы параметров: информация об аккаунте, наполненность аккаунта и друзья. Согласно открытой информации социальных сетей и их API, каждая группа включает в себя ряд параметров, указывающих, что аккаунт "
+   }
+  }
+ },
+ {
+  "article_id": 1267,
+  "kind": "known_item_paraphrase",
+  "query_lang": "ru",
+  "source": "aitu",
+  "text_langs": [
+   "en",
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "GRADIENT-VELOCITY VECTOR LYAPUNOV ANALYSIS OF APERIODIC ROBUST STABILITY IN CYBER-DEFENSE ASSET DYNAMICS",
+    "abstract": "An enterprise security posture changes over time as exploits are disclosed, patches are applied, and assets age out of vendor support. Empirical incident studies indicate that many breaches follow not from a single point of failure but from a gradual decline of the posture over weeks and months. In this paper the population of protected assets in an information-technology infrastructure is modeled as a multidimensional, continuous-time linear dynamical system and analyzed for stability by the gradient-velocity vector Lyapunov function method. Robust aperiodic stability conditions are derived as an explicit system of linear inequalities in the patching, aging and recovery rates. These conditi"
+   },
+   "ru": {
+    "title": "АНАЛИЗ АПЕРИОДИЧЕСКОЙ РОБАСТНОЙ УСТОЙЧИВОСТИ ДИНАМИКИ АКТИВОВ КИБЕРЗАЩИТЫ МЕТОДОМ ГРАДИЕНТНО-СКОРОСТНОЙ ВЕКТОРНОЙ ФУНКЦИИ ЛЯПУНОВА",
+    "abstract": "Современные предприятия обладают состоянием информационной безопасности, которое является не только динамическим, но и эволюционирует с течением времени: по мере старения инфраструктуры, появления новых эксплойтов, установки обновлений, воздействия злоумышленников и накопления технического износа. Эмпирические исследования показывают, что большинство инцидентов безопасности возникает не вследствие единственной точки отказа, а является результатом постепенного ухудшения состояния безопасности в течение недель и месяцев. В данной работе совокупность защищаемых активов информационно-технологической инфраструктурной системы (ITS) моделируется как многомерная динамическая система непрерывного вре"
+   }
+  }
+ },
+ {
+  "article_id": 1245,
+  "kind": "known_item_paraphrase",
+  "query_lang": "ru",
+  "source": "aitu",
+  "text_langs": [
+   "en",
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "EVENT-DRIVEN SERVERLESS ARCHITECTURE FOR SMART CITY E-PARTICIPATION PLATFORMS UNDER DIGITAL SOVEREIGNTY CONSTRAINTS",
+    "abstract": "With the digital transformation of urban governance and the development of the \"smart city\" concept, the role of digital civic participation platforms for engaging the public in decision-making processes is increasing. However, most existing e-participation systems are based on monolithic or containerized architectures, which limits their scalability, resilience to peak loads, and the ability to integrate intelligent analytics. This article proposes an event-driven, serverless architecture for a digital civic participation platform designed for use in urban ecosystems while adhering to digital sovereignty requirements. The architecture is based on a formal Citizen Participation Event Model ("
+   },
+   "ru": {
+    "title": "",
+    "abstract": "В условиях цифровой трансформации городского управления и развития концепции «умного города» возрастает роль цифровых платформ гражданского участия в вовлечении общественности в процессы принятия решений. Однако большинство существующих систем электронного участия основаны на монолитных или контейнеризированных архитектурах, что ограничивает их масштабируемость, устойчивость к пиковым нагрузкам и возможность интеграции интеллектуальной аналитики. В данной статье предлагается событийно-ориентированная бессерверная архитектура для цифровой платформы гражданского участия, предназначенной для использования в городских экосистемах и соответствующей требованиям цифрового суверенитета. Архитектура "
+   }
+  }
+ },
+ {
+  "article_id": 1300,
+  "kind": "known_item_paraphrase",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Embedding and Approximation Theories in the Context of Computational (Numerical) Diameter andInternal Problems of the Theory of Functions",
+    "abstract": "The Computational (numerical) diameter, as we see it, is quite distinctly at the level \"For all times!\" formulates the main tasks of the Approximation Theory, Computational Mathematics and Numerical Analysis with theaccompanying computer service maintenance. Moreover, already at the task formulation stage, the corresponding unim-provable theorems of the theory of embeddings are among the first requirements for the correctness of the statement. Atthe same time, as P.L. Ulyanov claimed, that \"internal problems\" were in the Embedding Theorems and ApproximationTheory. This article is devoted to this."
+   },
+   "kk": {
+    "title": "Компьютерлік (есептеуіш) диаметр және функциялар теориясының ішкі мәселелері мәнмәтініндегіжуықтау және енгізу теориясы",
+    "abstract": "Компьютерлік (есептеуіш) диаметр, біздің ойымызша, Жуықтау теориясы, Есептеуіш математикажәне Сандық анализдің басты есептерін айқын \"Барлық уақытқа!\" деңгейінде тікелей компьютерлік есептеуқызметімен қоса береді. Сонымен есеп қойылып жатқан кездегі оның дұрыстығына қойылатын алғашқы шарттарғаенгізу теориясының жақсармайтын теоремалары сәйкес келеді. Сонымен қатар, П.Л. Ульяновтің сөзімен айтқанда,олардың өзінде – бұл жерде ол – Енгізу теориясы және жуықтау теориясы, – ¾ішкі мәселелері¿ бар. Осы мақаласоның дәл өзіне арналған."
+   },
+   "ru": {
+    "title": "Теории вложений и приближений в контексте К(В)П и внутренних проблем теории функций",
+    "abstract": "Компьютерный (вычислительный) поперечник, как нам представляется, вполне отчетливо на уровне \"На все времена!\" напрямую формулирует главные задачи Теории приближений, Вычислительной математики и Численного анализа с сопровождающим сервисным обслуживанием компьютерных вычислений. При этом уже на стадии формулировки задачи к числу первых требований к корректности постановки относятся соответствующие неулучшаемые теоремы теории вложений. Вместе с тем, в них самих - здесь это Теоремы вложения и Теория приближений - имеются, говоря словами П.Л. Ульянова, \"внутренние проблемы\". Тому и посвящена настоящая статья."
+   }
+  }
+ },
+ {
+  "article_id": 1403,
+  "kind": "known_item_paraphrase",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "Analyzing the security of ZigBee communication in smart environments via SDR",
+    "abstract": "The development of smart cities is accompanied by the widespread adoption of wirelessnetworks based on the ZigBee protocol, due to its energy efficiency and compatibility with Internetof Things architectures. However, the active use of this protocol in an open radio environmentincreases the risk of unauthorized radio-frequency interference. The study aims to experimentallyassess the vulnerability of ZigBee networks to targeted jamming using software-defined radio. Thepaper presents the stages of preparing a test environment with real devices, identifying the activedata transmission channel, and generating tone interference using the SDR platform HackRF Oneand the GNU Radio environment. The c"
+   },
+   "kk": {
+    "title": "SDR көмегімен ақылды ортада Zigbee байланыс қауіпсіздігін талдау",
+    "abstract": "Ақылды қалалардың дамуы Zigbee хаттамасына негізделген сымсыз желілерді кеңінен енгізумен қатар жүреді, оның энергия тиімділігі мен заттар интернетінің архитектурасымен үйлесімділігі бар. Алайда, бұл хаттаманы ашық радио ортада белсенді пайдалану рұқсат етілмеген радиоэлектрондық әсерге байланысты тәуекелдердің артуына әкеледі. Бұл зерттеудің мақсаты ZigBee желілерінің бағдарламалық құралмен анықталған радионы пайдалана отырып, сигналды бағытталған өшіруге осалдығын эксперименттік бағалау болып табылады. Жұмыста нақты құрылғылармен сынақ ортасын дайындау кезеңдері, белсенді деректер арнасын анықтау және hackrf платформасы, SDR платформасы мен GNU radio ортасы арқылы тондық кедергілерді құру "
+   },
+   "ru": {
+    "title": "Анализ безопасности связи ZigBee в умной среде с помощью SDR",
+    "abstract": "Развитие умных городов сопровождается широким внедрением беспроводных сетей, построенных на протоколе ZigBee, благодаря его энергоэффективности и совместимости с архитектурой интернета вещей. Однако активное использование данного протокола в открытой радиосреде приводит к возрастанию рисков, связанных с несанкционированным радиоэлектронным воздействием. Цель настоящего исследования заключается в экспериментальной оценке уязвимости ZigBee-сетей к направленному глушению сигнала с использованием программно-определяемого радио. В работе представлены этапы подготовки тестовой среды с реальными устройствами, определение активного канала передачи данных и генерация тональной помехи с помощью SDR-пл"
+   }
+  }
+ },
+ {
+  "article_id": 1375,
+  "kind": "known_item_paraphrase",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "Uniformly convex subspaces of measures with the kantorovich norm",
+    "abstract": "In this paper, we consider signed Borel measures on a compact metric space. We study the uniform convexity of the Kantorovich norm on subspaces of the whole space of signed measures. We construct an example of an infinite-dimensional subspace of measures on which the Kantorovich norm is uniformly convex. We also obtain an example of an infinite compact set $(X, \\rho)$ such that all uniformly convex subspaces of the space of measures on $X$ are finite-dimensional."
+   },
+   "kk": {
+    "title": "Канторович нормалы бірқалыпты дөңес өлшемдер ішкі кеңістіктері",
+    "abstract": "Мақалада компактты метрикалық кеңістіктегі борелдік өлшемдер қарастырылады. Барлық өлшемдер жиынының жиыншаларында Канторович нормасының бірқалыпты дөңестігі қарастырылады. Канторович нормасы бірқалыпты дөңес болатындай шексіз өлшемді өлшемдердің ішкі кеңістігі құрылды. Барлық бірқалыпты өлшемдер кеңістігінің ішкі кеңістіктері $X$-та ақырлы өлшемді болатындай $(X, \\rho)$ ақырсыз компактының мысалы алынды."
+   },
+   "ru": {
+    "title": "Равномерно выпуклые подпространства мер с нормой Канторовича",
+    "abstract": "В работе мы рассматриваем борелевские меры на компактном метрическом пространстве. Мы изучаем равномерную выпуклость нормы Канторовича на подпространствах всего пространства мер. Построен пример бесконечномерного подпространства мер на котором норма Канторовича равномерно выпукла. Также получен пример бесконечного компакта $(X, \\rho)$ такого, что все равномерно выпуклые подпространства пространства мер на $X$ конечномерны."
+   }
+  }
+ },
+ {
+  "article_id": 1361,
+  "kind": "known_item_paraphrase",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "About one Problematic Moment in Textbooks on Probability Theory",
+    "abstract": "In the article is studied, according to our opinion, the problematic moment \"An experiment was performed, the outcome is known. Did the event occur?\" and the associated calculations of the frequencies of the occurrence of this event in the context of determining the probability. Namely, theoretical and practical detailed discussions of these topics are justificated."
+   },
+   "kk": {
+    "title": "Ықтималдықтар теориясы оқулықтарындағы бір проблемалық мәселе туралы",
+    "abstract": "Біздің ойымызша, Ықтималдықтар теориясы бойынша оқулықтарда кездесетін \"Тәжірибе жүргізілді, нәтижесі белгілі. Оқиға орындалды ма?\" проблемасы мен онымен байланысты ықтималдық анықтамасы мәнмәтініндегі оқиға орындалу жиілігін есептеу қарастырылады. Атап айтқанда, бұл тақырыптар теориялық және практикалық тұрғыдан егжей-тегжейлі қарастырылады."
+   },
+   "ru": {
+    "title": "Об одном проблемном моменте в учебниках по Теории вероятностей",
+    "abstract": "Изучается, на наш взгляд, имеющийся в учебниках по Теории вероятностей проблемный момент \"Произвели эксперимент, известен исход. Произошло ли событие?\" и связанные с ним вычисления частот осуществления данного события в контексте определения вероятности. Именно, проводятся теоретические и практические развернутые обсуждения этих тем с обоснованиями."
+   }
+  }
+ },
+ {
+  "article_id": 1310,
+  "kind": "known_item_paraphrase",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "The effect of collective protection in the predator-prey system",
+    "abstract": "The article discusses the transformation of the Lotka-Volter model of the predator-prey system, in whichthe effect of \"collective protection\" is implemented. It is assumed that when a certain number of victims is reached, theclarity of predation decreases and the number of predators increases. The dynamic modes of the model are investigated fordifferent values of the parameters and, namely, it is shown that within the model there are different transformations of th mode of certain flashes and the mode of the reverse flash. The dynamics of species interaction based on the Lotka-Volterprinciple is described. An analysis of a series of transformations of the Lotka-Volter model for the case when"
+   },
+   "kk": {
+    "title": "Жыртқыш-олжа жүйесіндегі бірлесіп қорғану әсері",
+    "abstract": "Ұсынылған жұмыста жыртқыш-олжа жүйесінің «бірлесіп қорғану» әсеріжүзеге асатын Лотка-Вольтер моделінің түрленуі қарастырылады. Популяцияның саныбелгілі бір мөлшерге жеткен кезде жыртқыштық қарқындылығы және жыртқыштарсанының өсуі азаяды деп болжанады. Жұмыста параметрлердің әр түрлі мәндері кезіндегімодельдің динамикалық режимі көрсетіледі. Лотка-Вольтер қағидаларына негізделіпөзара әрекеттесу динамикасы сипатталады. Олжалар популяциясында бірлесіп қорғануәсері пайда болған кездегі жағдайы үшін Лотка-Вольтер моделінің түрлену қатарынталдауы осы әсердің әрекеті жыртқыштар санының азаюына және олжалардың көбеюінерас әкелетінін көрсетеді. Сонымен қатар, параметрлердің белгілі бір қатынасы кезін"
+   },
+   "ru": {
+    "title": "Эффект коллективной защиты в системе хищник-жертв",
+    "abstract": "В статье рассматривается преобразование модели Лотки-Вольтерра системы хищник-жертва, вкоторой осуществляется эффект \"коллективной защиты\". Предполагается, что при достижении определеннойчисленности жертв уменьшается ясность хищничества и увеличение численности хищников. Исследуетсядинамические режимы модели при разных значениях параметров и, а именно, показываются, что в рамках моделиосуществляется разные преобразования режима определенных вспышек и режим реверсивной вспышки. Излогаетсядинамика взаимодействия видов на основе принципа Лотки-Вольтерра. Анализ ряда преобразований моделиЛотки-Вольтерра для случая, когда в популяции жертв осуществляется эффект коллективной защиты, можноувидеть, "
+   }
+  }
+ },
+ {
+  "article_id": 1382,
+  "kind": "known_item_paraphrase",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Method of Penalty Functions in One Problem of Optimal Control of a Process In a Chemical Reactor",
+    "abstract": "The paper considered the problem of optimal control of a process in a nonadiabatic tubular reactor used in chemical technology. Gas feeds the reactor that undergoes a first order exothermic reaction. The reactor has an outer jacket - casing. Through the casing flows reactor coolant liquid. In turn, the reactor changes the temperature in the casing. As a control function, the coolant supply rate to the casing is taken. The liquid supplied to the casing has a constant temperature. So the control function depends only on time. The values of the reactor temperature, the concentration of the reacting mixture vary along the length of the reactor and the reaction time. The mathematical model of the"
+   },
+   "kk": {
+    "title": "Химиялық реактордағы тиімді басқару есебіндегі айыптық функциялар әдісі",
+    "abstract": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Жұмыста химиялық технологияда қолданатын адиабатты емес құбырлы реактордағы процесті тиімді&nbsp; басқару мәселесі қарастырылған.&nbsp; Реакторға&nbsp; бірінші ретті экзотермиялық реакцияға түсетін газ беріледі. Реактордың сыртқы&nbsp; қабығы- қаптамасы бар. Қаптама арқылы реакторды&nbsp; салқындататын сұйықтық&nbsp; ағады. Өз кезегінде&nbsp; реактор қаптамадағы&nbsp; температураны өзгертеді. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Басқару&nbsp; функциясы&nbsp; ретінде&nbsp; қаптамаға&nbsp; берілген салқындатқыш сұйықтықтың жылдамдығы&nbsp; алынады. Қаптамаға берілетін сұйықтықтың температурасы тұрақты. Сондықтан басқару функциясы&nbs"
+   },
+   "ru": {
+    "title": "Метод штрафных функций в одной задаче оптимального управления процессом в химическом реакторе",
+    "abstract": "В работе рассматривается задача оптимального управления процессом в неадиабатическом трубчатом реакторе используемом в химической технологии. В реактор подается газ, который подвергается экзотермической реакции первого порядка. Реактор имеет внешнюю оболочку - кожух. Через кожух течет охлаждающая реактор жидкость. В свою очередь реактор изменяет температуру в кожухе. &nbsp; &nbsp;В качестве функции управления принимается скорость подачи охлаждающей жидкости в кожух. Подаваемая в кожух жидкость имеет постоянную температуру. Поэтому функция управления зависит лишь от времени. &nbsp;&nbsp; &nbsp; Величины температура реактора, концентрации реагирующей смеси меняются по протяженности реактора и "
+   }
+  }
+ },
+ {
+  "article_id": 1336,
+  "kind": "known_item_paraphrase",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Odd automorphisms of two generated braided free associative algebras",
+    "abstract": "It is proved that an endomorphism ϕ of an braided free associative algebra in two generators over anarbitrary field k with an involutive diagonal braiding τ = (−1, −1, −1, −1) given by the rule ϕ(x1) = x1, ϕ(x2) =αx2 +βxm1, where α, β ∈ k, m is an odd number, is an odd automorphism. It is also proved that the linear endomorphismψ of this algebra is an automorphism if and only if ψ is affine. It is shown that the group of all automorphisms of braidedfree associative algebra in two variables over an arbitrary field k with an involutive diagonal braiding τ = (−1, −1, −1, −1)coincides with the group of odd automorphisms of this algebra."
+   },
+   "kk": {
+    "title": "Екі айнымалы өрілген еркін ассоциативті алгебралардың тақ автоморфизмдері",
+    "abstract": "Кез келген k өрісіндегі екі айнымалы τ = (−1, −1, −1, −1) инволютивті диагоналды өрімі барөрілген еркін ассоциативті алгебраның ϕ(x1) = x1, ϕ(x2) = αx2+βxm1( α, β ∈ k, m – тақ сан) ережесімен берілген ϕэндоморфизмі тақ автоморфизм болатыны дәлелденген. Сонымен қатар, осы алгебраның ψ сызықты эндоморфизміψ аффинді болған жағдайда және тек сонда ғана автоморфизм болатындығы ксетілген. Кез келген k өрісіндегі екіайнымалы τ = (−1, −1, −1, −1) инволютивті диагоналды өрімі бар өрілген еркін ассоциативті алгебраның барлықавтоморфизмдер группасы осы алгебраның тақ автоморфизмдер группасымен сәйкес келетіндігі көрсетілді."
+   },
+   "ru": {
+    "title": "Нечетные автоморфизмы сплетенных свободных ассоциативных алгебр от двух порождающих",
+    "abstract": "Доказано, что эндоморфизм ϕ сплетенной свободной ассоциативнойалгебры от двух порождающих x1, x2 над произвольным полем k с инволютивнымдиагональным сплетением τ = (−1, −1, −1, −1) заданный правилом ϕ(x1) = x1, ϕ(x2) =αx2 + βxm1, где α, β ∈ k, m – нечетное число, является нечетным автоморфизмом.Также доказано, что линейный эндоморфизм ψ этой алгебры является автоморфизмомтогда и только тогда, когда ψ аффинный. Установлено, что группа всех автоморфизмовдвупорожденной сплетенной свободной ассоциативной алгебры над произвольным полемk с инволютивным диагональным сплетением τ = (−1, −1, −1, −1) совпадает с группойнечетных автоморфизмов этой алгебры"
+   }
+  }
+ },
+ {
+  "article_id": 1316,
+  "kind": "known_item_paraphrase",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Transformation and Absolute Convergence of Trigonometric Fourier Series",
+    "abstract": "The article is devoted to the problems of the theory of summability and absolute convergence of trigonometricFourier series with the formulation of problems belonging to P.L. Ulyanov, in the context of the further development ofthese areas of research."
+   },
+   "kk": {
+    "title": "Тригонометриялық Фурье қатарларының түрлендірулері мен абсолютті жинақталуы",
+    "abstract": "Мақалада тригонометриялық Фурье қатарларының түрлендірулері мен абсолютті жинақталумәселелері қарастырылған. Және де осы зерттеулерді ары қарай жалғастыру қойылымдары, солардың ішіндеП.Л. Ульяновтың да қойылымдары келтірілген."
+   },
+   "ru": {
+    "title": "Преобразования и абсолютная сходимость тригонометрических рядов Фурье",
+    "abstract": "В статье рассматриваются проблемы теории суммируемости иабсолютной сходимости тригонометрических рядов Фурье с постановками задач, включаяпринадлежащие П.Л. Ульянову, в контексте дальнейшего развития этих направленийисследований."
+   }
+  }
+ },
+ {
+  "article_id": 1412,
+  "kind": "known_item_paraphrase",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "On Bredon Cohomology with Mackey Functor in Morava $K$-Theory",
+    "abstract": "Utilizing the algebraic framework of Mackey functors, we analyze the cochain complex and explicitly compute the cellular differentials governed by restrictions and transfer maps within Morava $K$-theory $K(n)^*$. We focus on the geometric construction of the octahedral surface 2-complex, isolating purely equivariant phenomena driven by stabilizer jumps. By analyzing the complex directly over the Morava ring $K(n)_*[x,y]$, we determine the zero-th and first codifferentials. We show that while the underlying space is geometrically trivial in degree one, the equivariant chromatic classes persist due to the cluster's sector geometry. Finally, we provide a complete description of the first Bredon"
+   },
+   "kk": {
+    "title": "Морава $K$-теориясындағы Макки функторымен берілген Бредон когомологиясы туралы",
+    "abstract": "Макки функторларының алгебралық аппараты негізінде коцептік кешенге талдау жүргізіліп, $K(n)^{\\star}$ түрдегі $K$-Морава теориясындағы шектеу және трансфер бейнелеулері арқылы анықталатын ұяшықтық дифференциалдар айқын түрде есептеледі. Ерекше назар эквивариантты емес жағдайда жиырылатын кеңістік болып табылатын октаэдрдің радиалды 2-қаңқасының геометриялық құрылымына аударылады, бұл тұрақтандырғыштардың секірмелі өзгерістерінен туындайтын таза эквивариантты құбылыстарды бөліп көрсетуге мүмкіндік береді. $K(n)_{∗}[x,y]$ Морава сақинасы үстінде Смиттің қалыпты формасына (Smith Normal Form, SNF) келтіру арқылы нөлінші және бірінші кодифференциалдар анықталады. Негізгі кеңістіктің геометриялық "
+   },
+   "ru": {
+    "title": "О бредоновской когомологии с функтором Макки в теории Моравы $K$-типа",
+    "abstract": "Используя алгебраический аппарат функторов Макки, проводится анализ коцепного комплекса и явное вычисление клеточных дифференциалов, задаваемых отображениями ограничения и трансфера в теории Моравы \\(K\\)-типа \\(K(n)^{*}\\). Особое внимание уделяется геометрической конструкции радиального \\(2\\)-остова октаэдра, который неэквивариантно является стягиваемым пространством, что позволяет выделить чисто эквивариантные явления, обусловленные скачками стабилизаторов. Путём приведения к нормальной форме Смита (Smith Normal Form, SNF) над кольцом \\(K(n)_{*}[x,y]\\) определяются нулевой и первый кодифференциалы. Показано, что, несмотря на геометрическую тривиальность лежащего в основе пространства, эквив"
+   }
+  }
+ },
+ {
+  "article_id": 1359,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "kk",
+  "texts": {
+   "en": {
+    "title": "METHODS OF TEACHING NUMBERS AND THE OPERATIONS OF ADDITION AND MULTIPLICATION APPLIED TO THEM IN ELEMENTARY SCHOOL AND THE GENERAL PROBLEMS RELATED TO THEM",
+    "abstract": "What is the methodology of reaching the level of \"mathematical perfection\" in primary school,including the number, arithmetic operations used for them, the multiplication table, the displacement law ofaddition and multiplication operations, what principles should be taken as a basis during the education of thechild and their place in the field of modern science is widely stated."
+   },
+   "kk": {
+    "title": "Бастауыш мектептегі сан және оған қолданылатын қосу және көбейту амалдарын оқыту әдістемелері мен соның төңірегіндегі жалпы мәселелер",
+    "abstract": "Нәтижесінде «Математикалық кемелдену» деңгейіне жеткізу үшінзаманауи Жасанды интеллекттің жалпы идеялары негізіндегі сандар, оларғақолданылатын қосу және көбейту амалдары тақырыптарын беруде тікелей қолданыстағыәдістеме мен бастауыш мектепте «Көбейту кестесін» өз бетінше құру әдістемесі ұсынылады."
+   },
+   "ru": {
+    "title": "Методика обучения числам и применяемым к ним операциям сложения и умножения в начальной школе и лежащие в их основе общие проблемы",
+    "abstract": "В рамках достижения итоговой \"Математической зрелости\" на основе современныхобщих идей искусственного интеллекта предложена методология прямого применения в изложении темчисел, действий сложения и умножения над ними, самостоятельных постолбцевых вычислений \"Таблицыумножения\" в Начальной школе."
+   }
+  }
+ },
+ {
+  "article_id": 1369,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Numerical modeling of coolant parameters in helicoid heat exchangers",
+    "abstract": "The article is devoted to the numerical simulation of heat exchange processes in a helicoid heat exchanger. An intensified heat exchanger is used here. The heat exchanger used is an intensified one, consisting of a bundle of profiled tubes fixed in a spiral-seam housing made of corrosion-resistant material. The article presents the case of one tube for heating and one tube for heated heat carriers. Heat transfer occurs from the flow of the heating medium to the flow of the heated one through tubes with a helicoid profile. The main difference between heat exchangers of this design is the profiled heat exchange surface of the tubes. This paper employs a hybrid approach to obtain dependencies f"
+   },
+   "kk": {
+    "title": "Геликоидты жылу алмастырғыштағы жылу тасымалдағыш параметрлерін сандық модельдеу",
+    "abstract": "Мақала тақырыбында геликоидты жылу алмастырғыштағы жылу алмасу процестерін сандық модельдеуге арналған. Мұнда қарқынды жылу алмастырғыш қолданылады. Бұл коррозияға төзімді материалдан жасалған профильді түтіктердің спираль тәрізді корпусына бекітілген жылу алмастырғыш (бұл мақалада жылытылатын түтікке арналған бір түтік және қыздырғыш салқындатқыштарға арналған бір түтік), олардың қабырғалары арқылы жылыту ортасының ағынынан қыздырылатын түтікке жылу беру жүзеге асырылады. Түтіктердің геликоидты профилі бар. Бұл дизайндағы жылу алмастырғыштардың негізгі айырмашылығы дәл түтіктердің профильді жылу алмасу бетінде жатыр. Жұмыста гибридті тәсіл қолданылады: сандық эксперименттен тұтқырлығы қатты"
+   },
+   "ru": {
+    "title": "Численное моделирование параметров теплоносителей в теплообменниках геликоидной формы",
+    "abstract": "Статья посвящена численному моделированию теплообменных процессов в теплообменнике геликоидной формы. Здесь используется интенсифицированный теплообменник. Это теплообменник, представляющий собой закреплённый в спиральношовном корпусе пучок профилированных трубок (в данной статье представлен случай одной трубки для нагреваемого и одной трубки для нагревающего теплоносителей) из коррозионностойкого материала, через стенки которых осуществляется теплопередача от потока греющей среды к потоку нагреваемой. Трубки имеют геликоидный профиль. Основное отличие теплообменников такой конструкции заключается именно в профилированной теплообменной поверхности трубок. В работе применен гибридный подход: "
+   }
+  }
+ },
+ {
+  "article_id": 1385,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "Mathematical aspects of occupational risk and its classification considering statistical indicators",
+    "abstract": "Occupational risk emerges as a comparatively novel concept within the regulation of social and labor relations in the Republic of Kazakhstan, serving as an indicator of the risk for loss of work capacity or the death of an employee during the execution of their work-related (official) duties due to an occupational accident. This article elucidates the statistical aspects of occupational risk content, affirming the mathematical ubiquity and the validity of the scientific framework employed. The methodological foundation for assessing occupational risk incorporates universally accepted statistical methods for comparison, grouping, and systematisation through the juxtaposition of credible stati"
+   },
+   "kk": {
+    "title": "Кәсіби тәуекелдің және статистикалық көрсеткіштерді ескере отырып оның жіктелуінің математикалық аспектілері",
+    "abstract": "Кәсіптік тәуекел Қазақстан Республикасындағы әлеуметтік-еңбек қатынастарын реттеудегі салыстырмалы түрде жаңа ұғым болып табылады және еңбек қызметіне байланысты жазатайым оқиға нәтижесінде еңбек (қызметтік) міндеттерін атқару кезінде еңбекке қабілеттілігінен айырылу не қызметкердің қайтыс болу тәуекелінің көрсеткішісі ретінде қолданылады. Экономикалық қызметтің 132 түрлерінде (екі таңбалы, соның ішінде кейбір бес таңбалы) үлкен деректері бар Машиналық оқыту теориясын қолдану кәсіби тәуекелдің 22 сыныбына бөлінген жіктеу процедурасын жүргізуге мүмкіндік берді. Кәсіби тәуекелді бағалаудың әдістемелік негізі сенімді статистикалық деректерді пайдалану арқылы салыстырудың, топтастырудың және жүй"
+   },
+   "ru": {
+    "title": "Математические аспекты профессионального риска и его классификации с учетом статистических показателей",
+    "abstract": "Профессиональный риск является относительно новым понятием в регулировании социальнотрудовых отношений в Республике Казахстан и применяется в качестве индикатора риска утраты трудоспособности либо смерти работника при исполнении трудовых (служебных) обязанностей в результате несчастного случая, связанного с трудовой деятельностью. В статье раскрываются статистические аспекты содержания профессионального риска в подтверждении математической вездесущности и обоснованности научного аппарата. Методической основой оценки профессионального риска являются общепринятые статистические методы сравнения, группировки и систематизации посредством сопоставления достоверных статистических данных. Цель иссл"
+   }
+  }
+ },
+ {
+  "article_id": 1402,
+  "kind": "known_item_paraphrase",
+  "query_lang": "en",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "Generalizations of the Rudin - Keisler preorder and their model-theoretic applications",
+    "abstract": "Generalizing of the Rudin--Keisler preorder, we introduce relations $R_\\alpha$ (and $R_{&lt;\\alpha}$) on the set $\\beta\\omega$ of ultrafilters on~$\\omega$. They form an ordinal sequence of length~$\\omega_1$ which is strictly increasing by inclusion and lies between the Rudin--Keisler preorder and the Comfort preorder. We show that the composition of these relations is expressed via a~multiplication-like operation on ordinals. Explicit calculations of this operation show that $R_{&lt;\\alpha}$ is transitive (and so, a preorder) if the ordinal~$\\alpha$ is multiplicatively indecomposable. The proposed constructions have several model-theoretic consequences. Generalizing significantly results of "
+   },
+   "kk": {
+    "title": "Рудин-Кейслер алдыңғы ретінің жалпылаулары және олардың теориялық-модельдік қолданыстары",
+    "abstract": "Мақалада Рудин–Кейслердің алғы ретін жалпылай отырып, $\\omega$-дағы $\\beta\\omega$ ультрасүзгілер жиынында $ R_\\alpha $ (және $R_{&lt;\\alpha})$ қатынастары енгізілді. Бұл қатынастар $\\omega_1$ ұзындықты, кірістіру бойынша қатаң өспелі және Рудин-Кейслер және Комфорт алғы реттерінің арасында жататын ординал тізбек құрайды. Мақалада осы қатынастардың композициясы ординалдарды көбейту амалына жақын операция арқылы өрнектелетіні көрсетілді. Бұл операцияны нақты есептеу $\\alpha$ ординалы мультипликативті жіктелмесе және тек сонда ғана $ R_{&lt;\\alpha}$ қатынасы транзитивті екендігін (сондықтан алғы рет те болатындығын) көрсетеді. Ұсынылған құрылымдар бірқатар теориялық-модельдік салдарға ие. Жарты"
+   },
+   "ru": {
+    "title": "Обобщения предпорядка Рудин–Кейслера и их теоретико-модельные приложения",
+    "abstract": "В статье введены отношения $R_\\alpha$ (и~$R_{&lt;\\alpha}$) на множестве $\\beta\\omega$ ультрафильтров на $\\omega$, которые обобщают предпорядок Рудин-Кейслера. Эти отношения образуют ординальную последовательность длины $\\omega_1$, строго возрастающую по включению и лежащую между предпорядком Рудин–Кейслера и предпорядком Комфорта. В статье показано, что композиция этих отношений выражается через операцию, близкую к умножению ординалов. Явные вычисления этой операции показывают, что $R_{&lt;\\alpha}$ является транзитивным (и, следовательно, предпорядком), тогда и только тогда, когда ординал $\\alpha$ мультипликативно неразложим. Предложенные конструкции имеют ряд теоретико-модельных следствий. "
+   }
+  }
+ },
+ {
+  "article_id": 1333,
+  "kind": "known_item_paraphrase",
+  "query_lang": "kk",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Scientific, scientific-methodological and organizational report “The Institute of theoretical mathematics and scientific computing (ITMSC) L.N.Gumilyov Eurasian National University in 2019 year (Part I)”",
+    "abstract": "As the name implies, the Report is conducted in three areas: science, methodology ofbasic mathematical training, and organization and management of Education and Science. Probably,on the issue of Education problems and what should be done here, it is impossible to say better thanthe materials of the Collection \"Education that we can lose\" on the example of Russia and the UnitedStates. At the same time, we see something else - 20 years have passed since then, and based on thecurrent state of school education, we can draw a principled conclusion that highly reasoned correct wordsthemselves do not have decisive consequences.In two examples, and it is repeatedly checked in detail on the methodol"
+   },
+   "kk": {
+    "title": "«Л.Н. Гумилев атындағы Еуразия ұлттық университетінің Теориялық математика және ғылыми есептеулер институты 2019 жылыу» ғылыми, ғылыми-әдістемелік және ұйымдастырушылық есебі (I бөлім)",
+    "abstract": "Атында тұрғандай, Есеп үш бағыттан - ғылымнан, негізгі (базалық) математикадайындағының методологиясынан және Білім мен Ғылымды бақарудан тұрады. Біліммәселелерінің сұрақтар мен онда не істеуге болатындығы жайлы АҚШ пен Ресей жағдайларымысалға алына отырып жазылған \"Образование, которое мы можем потерять\" (\"Біз жоғалтуымызмүмкін білім\") материалдар жиынтығынан артық ешнәрсе де айтуга болмайтын шығар. Соныменқатар, мән беретін тағы да бір жәйт, содан бері 20 жыл өтсе де, қазіргі уақыттағы мектеп білімініңжағдайынан жоғары деңгейде дәлелді дұрыс сөздердің өз бетінше шешуші салдары болмайды дегенпринципиалді қорытындылар жасауға болады. Екі \"Көбейту кестесі\" мен бәрін құрытатын, бөлімдерін мінд"
+   },
+   "ru": {
+    "title": "Научный, научно-методический и организационный отчет «Институт теоретической математики и научных вычислений (ИТМиНВ) Евразийского национального университета имени Л.Н.Гумилева в 2019 году (Часть I)»",
+    "abstract": "Как это вынесено в само название, Отчет ведется по трем направлениям:наука, методология базовой математической подготовки и организация и управлениеОбразованием и Наукой. Наверное, по вопросу проблем Образования и что здесьнужно делать, лучше материалов Сборника \"Образование, которое мы можем потерять\"(Институт компьютерных исследований МГУ им.М.В.Ломоносова,Москва, 2003) напримере России и США, сказать нельзя. Вместе с тем, видится и другое - стех пор прошло 20 лет и по современному состоянию школьного образования можносделать принципиальный вывод, что сами по себе в высшей степени аргументированныеправильные слова решающих последствий не имеют.На двух примерах, а это многократно на детях п"
+   }
+  }
+ },
+ {
+  "article_id": 1405,
+  "kind": "known_item_paraphrase",
+  "query_lang": "kk",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "kk",
+  "texts": {
+   "en": {
+    "title": "TYPOLOGICAL DIFFERENCES BETWEEN SYNTHETIC AND ANALYTICAL CAUSAL STRUCTURES IN THE KAZAKH LANGUAGE",
+    "abstract": "This article presents a methodology for the manual annotation and structural-semantic systematization of causal constructions in the Kazakh language based on the KazCausal annotation scheme. The aim of the study is to formally describe the morphological, lexical, and syntactic means of expressing causality in Kazakh through an annotation model and to provide a scientific basis for the development of a corpus adapted to natural language processing tasks. The study is based on 1,250 causal sentences selected from scientific, journalistic, and normative texts. All sentences were considered as linguistic units expressing cause-and-effect relations and were classified into three main structural t"
+   },
+   "kk": {
+    "title": "ҚАЗАҚ ТІЛІНДЕГІ СИНТЕТИКАЛЫҚ ЖӘНЕ АНАЛИТИКАЛЫҚ СЕБЕПТІК ҚҰРЫЛЫМДАРДЫҢ ТИПОЛОГИЯЛЫҚ АЙЫРМАШЫЛЫҒЫ",
+    "abstract": "Мақалада KazCausal сұлбасы негізінде қазақ тіліндегі себеп-салдарлық құрылымдарды қолмен аннотациялау және құрылымдық-семантикалық тұрғыдан жүйелеу әдістемесі ұсынылады. Зерттеудің мақсаты – қазақ тіліндегі себептілікті білдіретін морфологиялық, лексикалық және синтаксистік құралдарды формалды аннотациялық модель арқылы сипаттау және табиғи тілді өңдеу міндеттеріне бейімделген корпус құрудың ғылыми негізін көрсету. Зерттеу нысаны ретінде ғылыми, публицистикалық және нормативтік мәтіндерден іріктелген 1250 каузалды сөйлемдер алынды. Барлық сөйлемдер себеп-салдарлық қатынасты білдіретін тілдік бірлік ретінде қарастырылып, үш негізгі құрылымдық типке бөлінді: SYNTHETIC\\_CAUSE, ANALYTICO\\_SYNTHE"
+   },
+   "ru": {
+    "title": "ТИПОЛОГИЧЕСКИЕ РАЗЛИЧИЯ СИНТЕТИЧЕСКИХ И АНАЛИТИЧЕСКИХ ПРИЧИННЫХ СТРУКТУР В КАЗАХСКОМ ЯЗЫКЕ",
+    "abstract": "В статье предлагается методика ручного аннотирования и структурно-семантической систематизации причинно-следственных конструкций казахского языка на основе схемы KazCausal. Цель исследования заключается в формальном описании морфологических, лексических и синтаксических средств выражения каузальности в казахском языке посредством аннотационной модели, а также в обосновании научных принципов создания корпуса, адаптированного к задачам обработки естественного языка. В качестве объекта исследования были использованы 1250 каузальных предложений, отобранных из научных, публицистических и нормативных текстов. Все предложения рассматривались как языковые единицы, выражающие причинно-следственные от"
+   }
+  }
+ },
+ {
+  "article_id": 1292,
+  "kind": "known_item_paraphrase",
+  "query_lang": "kk",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Fundamental and generalized solutions of the equations of the non-stationary dynamics of thermoelastic rods",
+    "abstract": "The equations of unbound thermoelasticity in the spatially one-dimensional case are considered that describe thedynamics of rods with allowance for their thermoelastic properties for longitudinal vibrations. A generalized Fourier transform ofthe matrix of fundamental solutions is constructed and its regularization is carried out to reconstruct the original of the Green’stensor. The Green’s tensor of the equations of unbound thermoelasticity is constructed, which describes the thermodynamicsof the medium under the action of instant concentrated power and thermal sources. Generalized solutions of the equations ofunbound thermoelasticity are obtained and their regular integral representations a"
+   },
+   "kk": {
+    "title": "Термосерпімді стерженьдердің стационарлы емес динамикасы теңдеулерінің фундаментальді және жалпыланған шешімдері",
+    "abstract": "&nbsp;Бойлық тербелістерге арналған термосерпімді қасиеттерін ескере отырып, шыбықтардың динамикасынсипаттайтын кеңістіктегі бір өлшемді жағдайдағы термосерпімділіктің теңдеулері қарастырылады. Фундаменталдышешімдер матрицасының жалпыланған Фурье түрлендіруі қурылып, оның Грин тензоры түпнұсқасын құруғақажетті регляризациясы жасалған. Шоғырландырылған лездік қуат пен жылу көздерінің әрекеті кезінде ортаныңтермодинамикасын сипаттайтын байланыспаған тертерпосерпімді теңдеулердің Грин тензоры құрылды. Байланыспағантермосерпімді теңдеулердің жалпыланған шешімдері алынып, олардың тұрақты интегралдық көріністері беріледі."
+   },
+   "ru": {
+    "title": "Фундаментальные и обобщенные решения уравнений нестационарной динамики термоупругих стержней",
+    "abstract": "Рассматриваются уравнений несвязанной термоупругости в пространственноодномерном случае, описывающие динамику стержней с учетом их термоупругих свойствпри продольных колебаниях. Построено обобщенное преобразование Фурье матрицыфундаментальных решений и проведена его регуляризация для восстановления оригиналатензора Грина. Построен тензор Грина уравнений несвязанной термоупругости, описывающийтермодинамику среды при действии мгновенных сосредоточенных силовых и тепловыхисточников. Получены обобщенные решения уравнений несвязанной термоупругости и даныих регулярные интегральные представления."
+   }
+  }
+ },
+ {
+  "article_id": 1319,
+  "kind": "known_item_paraphrase",
+  "query_lang": "kk",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "On the Reduction of the Linear System of the Differential Equations to the Bi-Diagonal Kind",
+    "abstract": "For the linear homogeneous differenrial system, whose coefficients are representedas an absolutely and uniformly convergent Fourier-series with slowly varying coefficients andfrequency, the existence of the transformation which leads it to bi-diagonal kind, are proved."
+   },
+   "kk": {
+    "title": "Сызықты дифференциалдық теңдеулер жүйесін екідиагоналды түрге келтіру туралы",
+    "abstract": "Коэффициенттері мен жиілігі баяу өзгеретін абсолютті және бірқалыпты жинақталатынФурье қатарларымен берілген сызықты біртекті дифференциалдық жүйелерін екідиагоналды түрге келтіретінтүрлендірудің бар болатындығы дәлелденген."
+   },
+   "ru": {
+    "title": "О сведении линейной системы дифференциальных уравнений к двухдиагональному виду",
+    "abstract": "Для линейной однородной дифференциальной системы, коэффицииенты которой представимыабсолютно и равномерно сходящимися рядами Фурье с медленно меняющимися коэффициентами и частотой,доказано существование преобразования, сводящего её к двухдиагональному виду."
+   }
+  }
+ },
+ {
+  "article_id": 1040,
+  "kind": "known_item_typo_base",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "THE SYSTEM RECOGNIZES SURFACE DEFECTS OF MARBLE SLABS BASED ON SEGMENTATION METHODS",
+    "abstract": "A system for recognizing surface defects in marble slabs is proposed. The pattern recognition method based on segmentation methods was further developed. The algorithm of the recognition system. The article describes methods for determining damage from digital images on various hard surfaces. Research in this field is relevant for a wide range of industrial enterprises that specialize in the production of various kinds of materials: parts, marble slabs, building materials, etc. To solve this problem, it is proposed to use the k-means clustering method. It has been experimentally established that Gaussian blurring algorithms, the Hough transform, and the Kenny algorithm are best suited for re"
+   }
+  }
+ },
+ {
+  "article_id": 1264,
+  "kind": "known_item_typo_base",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "A BREAKPOINT MODEL FOR DATA VOLUME AND NETWORK CAPACITY IN INTERNET OF THINGS",
+    "abstract": "The migration from fifth generation (5G) to sixth generation (6G) mobile networks is driven by the Massive Internet of Things (IoT), which targets device densities of up to ten million units per square kilometer. Two scaling limits govern such systems: a data-volume limit, beyond which batch analytics must give way to distributed streaming, and a network-capacity limit, beyond which the radio access network can no longer carry the aggregate uplink. These limits have so far been treated independently, and no empirical anchor exists for Central Asia. This study makes three contributions. First, it derives a closed-form, dimensionless separation ratio that couples the two breakpoints through sh"
+   }
+  }
+ },
+ {
+  "article_id": 1103,
+  "kind": "known_item_typo_base",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "USING A VIRTUAL TWIN OF A BUILDING TO ENSURE SECURITY IN EDUCATIONAL INSTITUTIONS",
+    "abstract": "This research paper delves into the exploration of computer vision technology and digital twins as a means to enhance security measures in educational institutions. The study primarily focuses on the creation of a virtual replica of the first floor of a school and the integration of a person detection algorithm with the existing surveillance cameras. By leverag- ing the capabilities of the digital twin and real-time monitoring, comprehensive surveillance of the premises becomes feasible, resulting in simplified security operations. The paper sheds light on the significant potential of training neural networks for specific security tasks, such as the identification of weapons or the detection"
+   }
+  }
+ },
+ {
+  "article_id": 1088,
+  "kind": "known_item_typo_base",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "THE EMOTIONAL INFECTION OF THE VIRTUAL INNOVATION PROJECT TEAM",
+    "abstract": "Emotional infection is considered as a social and psychological mechanism of transferring the mental mood of the manager to the virtual project team and stakeholders of the projects. Emotional impact in the face of direct contact and the inclusion of the virtual team members in certain mental states have an impact on the effectiveness of project management. The main objective of emotional infection analysis is educated and creates the organization of new behavior in adverse, deadly, and aggressive external conditions the manager or virtual team. In times of global crisis and depression 2.0, the emotional behavior of the innovationproject manager and his infection with the project team is exa"
+   }
+  }
+ },
+ {
+  "article_id": 1126,
+  "kind": "known_item_typo_base",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "COMPARATIVE EFFECTIVENESS OF RULE-BASED AND MACHINE LEARNING METHODS IN SENTIMENT ANALYSIS OF KAZAKH LANGUAGE TEXTS",
+    "abstract": "Sentiment analysis is increasingly pivotal in natural language processing (NLP), crucial for deciphering public opinions across diverse sectors. This research conducts a comparative examination of rule-based and machine learning (ML) methods in sentiment analysis, specifically targeting the Kazakh language. Given the Kazakh language's limited exposure in computational linguistics, the study meticulously evaluates datasets from news articles, literature, and Amazon product reviews, aiming to compare the efficiency, adaptability, and overall performance of these distinct approaches. Employing a detailed set of evaluation metrics such as accuracy, precision, recall, and computational efficiency"
+   }
+  }
+ },
+ {
+  "article_id": 1228,
+  "kind": "known_item_typo_base",
+  "query_lang": "en",
+  "source": "aitu",
+  "text_langs": [
+   "en"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "DETECTING AND RANKING URBAN BOTTLENECKS FROM PASSIVE SPEED AGGREGATES",
+    "abstract": "Urban traffic congestion remains a persistent problem, yet many cities still lack dense sensor networks, calibrated simulation models, or detailed origin-destination data for operational bottleneck monitoring. This study develops a lightweight framework for detecting and ranking urban bottlenecks using passive probe-based speed aggregates alone. For each road segment, a free-flow benchmark is estimated from high night-time speeds. Hourly median speeds are then converted into travel times, and cumulative delay is normalized by segment length and mildly regularized to reduce instability on short urban links. The framework is applied to a 20-day probe-data sample for Astana containing 6.34 mill"
+   }
+  }
+ },
+ {
+  "article_id": 1363,
+  "kind": "known_item_typo_base",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "Trees of Dot Products in Thin Subsets of Rd",
+    "abstract": "A. Iosevich and K. Taylor showed that compact subsets of Rd with Hausdorff dimension greater than (d + 1)=2 contain trees with gaps in an open interval. Under the same dimensional threshold, we prove the analogous result where distance is replaced by the dot product. We additionally show that the gaps of embedded trees of dot products are prevalent in a set of positive Lebesgue measure, and for Ahlfors-David regular sets, the number of trees with given gaps agrees with the regular value theorem."
+   },
+   "kk": {
+    "title": "Rd жиынының жіңішке жиыншаларындағы тура көбейтінділердің ағаштары",
+    "abstract": "А.Иосевич пен К.Тейлор хаусдор өлшемі (d + 1)/2 -ден артық болатын Rd&nbsp;кеңістігінің компакт жиыншалары ашық интервалда тесікті ағаштарды қамтитындығын дәлелдеген. Мақалада осы елшемдер үшін &nbsp;арақашықтықты тура көбейтіндіге алмастыру жағдайында ұқсас нәтижелер дәлелденді. Сонымен қатар, қамтылған тура көбейтінді ағашыныщ тесіктері оң Лебег өлшемді жиында үстемдік етеді, ал Альфорс-Дэвидтың регулярлық жиыны үшін берілген тесікті ағаштар саны регулярлық мәні жайлы теоремамен сәйкес келеді."
+   },
+   "ru": {
+    "title": "Деревья прямых произведений в тонких подмножествах Rd",
+    "abstract": "А.Иосевич и К.Тейлор доказали, что компактные подмножества Rd&nbsp;с хаусдорфовой размерностью больше (d + 1)/2 содержат деревья с пропусками в открытом интервале. В статье при том же размерном пороге доказан аналогичный результат с заменой расстояния на прямые произведения. Также получено, что пропуски вложенных деревьев прямого произведения преобладают во множестве с положительной мерой Лебега, а для регулярных множеств Альфорса-Дэвида, количество деревьев с заданными пропусками совпадает с теоремой о регулярном значении."
+   }
+  }
+ },
+ {
+  "article_id": 1305,
+  "kind": "known_item_typo_base",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Perspectives of use of microcomputer Raspberry Pi in effective Kazakhstan digitalization",
+    "abstract": "In the paper the popular among developers single-board computer Raspberry Pi is considered. The research projects on the basis of Raspberry Pi 3 Model B and Raspberry Pi Zero models providing, according to authors, rational decisions in the fields of activity requiring use of specialized hardware software support or the considerable hardware computing resources are offered, developed and described. The projects are devided into the following three groups according to the idea integrating them formulated in the paper: portable automated experts workplace; versatile budgetary computer class and specialized laboratory; the specialized hardware software devices protected from unauthorized access"
+   },
+   "kk": {
+    "title": "Raspberry Pi микрокомпьютерін Қазақстанды цифрландыруда тиімді пайдалану мүмкіндіктері",
+    "abstract": "Бұл жұмыста әзірлеушілер арасында танымал жалғыз платалы Raspberry Pi компьютеріқарастырылған. Raspberry Pi 3 Model B және Raspberry Pi Zero модельдері негізінде құрылған және авторлардыңкөзқарасы бойынша мамандандырылған программалық-аппараттық жабдықтама қолдануды, немесе елеуліаппараттық-есептеу ресурстарды талап ететін салаларда тиімді шешімдерді қамтамасыз ететін зерттеу жобаларыұсынылған, әзірленген және сипатталған. Жобалар оларды біріктіретін жұмыста сипатталған идея бойынша келесіүш топқа бөлінген: маманның портативті автоматты жұмыс орыны; көп профильді бюджеттік компъютерліксынып және мамандандырылған лаборатория; рұқсатсыз қолданудан қорғалған мамандандырылған программалық-аппара"
+   },
+   "ru": {
+    "title": "Перспективы использования микрокомпьютера Raspberry Pi в эффективной цифровизации Казахстана",
+    "abstract": "В работе рассмотрен популярный среди разработчиков одноплатный компьютер Raspberry Pi. Предложены, разработаны и описаны исследовательские проекты на основе моделей Raspberry Pi 3 Model B и Raspberry Pi Zero, предоставляющие на взгляд авторов рациональные решения в сферах деятельности, требующих использования специализированного программно-аппаратного обеспечения либо значительных аппаратно-вычислительных ресурсов. Проекты разбиты на следующие три группы соответственно объединяющей их идее, сформулированной в работе: портативное автоматизированное рабочее место специалиста; многопрофильный бюджетный компьютерный класс и специализированная лаборатория; специализированные программно-аппаратные"
+   }
+  }
+ },
+ {
+  "article_id": 1293,
+  "kind": "known_item_typo_base",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Hardy and Hardy-Littlewood fractional modified operators in the Hertz and Morrey-Hertz spaces",
+    "abstract": "We consider the conditions for boundedness of the modified fractional Hardy and Hardy-Littlewood operatorsand their commutators acting from one function space of bounded central oscillation to an other. The sharpness of the resultassociated to commutators of the fractional Hardy-Littlewood operators is established."
+   },
+   "kk": {
+    "title": "Герц және Морри-Герц кеңістіктерінде бөлшектік модификацияланған Харди және Харди-Литтлвуд операторлары",
+    "abstract": "Харди және Харди-Литтлвудтыңбөлшек модифицияланған операторлары мен олардыңшенелгенцентрлі осцилляциялы функциялар кеңістіктерінде символдары жататын коммутаторлары үшін олардың бір Герцмодифицияланған кеңістігінен екінші кеңістігіне бейнеленгендегі шенелгендігі зерттеледі. Харди-Литтлвуд бөлшекоператорларыныңкоммутаторларымен байланысқан нәтижелердіңдәлдігі анықталды."
+   },
+   "ru": {
+    "title": "Дробные модифицированные операторы Харди и Харди-Литтлвуда в пространствах Герца и Морри-Герца",
+    "abstract": "Для модифицированных дробных операторов Харди и Харди-Литтлвуда и ихкоммутаторов с символом из пространства функций ограниченной центральной осцилляции мыизучаем условия их органиченности при действии из одного модифицированного пространстваГерца в другое. Устанавливается точность результата, связанного с коммутаторами дробногооператора Харди-Литтлвуда."
+   }
+  }
+ },
+ {
+  "article_id": 1311,
+  "kind": "known_item_typo_base",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Turan´ s inequality type for polygamma functions and some new inequalities",
+    "abstract": "Turan’s inequality is known asPn−1(x)Pn+1(x) ≤ P2n(x), x ∈ [−1, 1], n = 1, 2, ...,where Pn denotes the Legendre polynomial of degree n . In this note, we show that Turan´sinequality is still true when the Legendre polynomial of degree n replace byΨn(x) = 1(−1)n+1 Z ∞0e−txtn1 − e−tdtpolygamma function of order n. In fact, we prove more than Turn’s type inequality that zerois the greatest lower bound of the sequence{Ψ2n(x) − Ψn−1(x)Ψn+1(x)}.Moreover, some new inequalities for polygamma function of order n are established."
+   },
+   "kk": {
+    "title": "Полигамдық функциялар үшін Туран типті және кейбір жаңа теңсіздіктер",
+    "abstract": "n− нші ретті Pn(x) Лежандр полиномдары үшінPn−1(x)Pn+1(x) ≤ P2n(x), x ∈ [−1, 1], n = 1, 2, ...Туран теңсіздігі орындалады. Мақалада n− нші ретті Ψn(x) Лежандр полиномдары үшін де Туран теңсіздігініңΨn(x) = 1(−1)n+1 Z ∞0e−txtn1 − e−tdtорындалатындығы көрсетілді. Сонымен қатар,{Ψ2n(x) − Ψn−1(x)Ψn+1(x)}тізбегінің төменгі шекараларының үлкені нөл болатындығы дәлелденді.Және де n− нші ретті полигамдық функциялары үшін кейбір жаңа теңсіздіктер дәлелденді"
+   },
+   "ru": {
+    "title": "Неравенства типа Турана для полигамных функций и некоторые новые неравенства",
+    "abstract": "Для полиномов Лежандра Pn порядка n выполнены неравенства ТуранаPn−1(x)Pn+1(x) ≤ P2n(x), x ∈ [−1, 1], n = 1, 2, ....В работе показано, что неравенство Турана справеливо для полигамных функций порядка nΨn(x) = 1(−1)n+1 Z ∞0e−txtn1 − e−tdt.Более того, доказано, что ноль есть наибольшая нижняя граница последовательности{Ψ2n(x) − Ψn−1(x)Ψn+1(x)}.Также установлены некоторые новые неравенства для полигамных функций порядка n."
+   }
+  }
+ },
+ {
+  "article_id": 1331,
+  "kind": "known_item_typo_base",
+  "query_lang": "ru",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Chrestenson-Levy system and step scaling functions",
+    "abstract": "Using the Chrestenson-Levy system and the modified Cohen condition, step scaling functions are constructedthat generate multiresolution analyzes in L2(R+) . Analogies with orthogonal wavelet constructions and Parseval framesfor Vilenkin groups are discussed."
+   },
+   "kk": {
+    "title": "Крестенсон-Леви жүйесі және баспалдақты масштабтаушы функциялар",
+    "abstract": "L2(R+)− дегі еселі масштабты анализдерді туындатушы Крестенсон-Леви жүйесі менмодификацияланған Коэн шарты арқылы баспалдақты масштабтаушы функциялар құрылды. Виленкинтоптарындағы ортогоналды вэйвлеттер және Парсеваль фреймдеріне ұқсас құрылымдар талқыланады."
+   },
+   "ru": {
+    "title": "Система Крестенсона-Леви и ступенчатые масштабирующие функции",
+    "abstract": "С помощью системы Крестенсона-Леви и модифицированногоусловия Коэна построены ступенчатые масштабирующие функции, порождающиекратномасштабные анализы в L2(R+). Обсуждаются аналогии с конструкциямиортогональных всплесков и фреймов Парсеваля на группах Виленкина."
+   }
+  }
+ },
+ {
+  "article_id": 1288,
+  "kind": "known_item_typo_base",
+  "query_lang": "en",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "en",
+  "texts": {
+   "en": {
+    "title": "Galerkin approximation for parametric and stochastic elliptic PDEs",
+    "abstract": "We study the Galerkin approximation for the parametric elliptic problem \\begin{equation} \\nonumber - \\operatorname{div} \\big(a(y)(x)\\nabla u(y)(x)\\big) \\ = \\ f(x) \\quad x \\in D, \\ y \\in \\mathbb{I}^{\\infty}, \\quad u|_{\\partial D} \\ = \\ 0, \\end{equation}where $D \\subset \\mathbb{R}^m$ is a bounded Lipschitz domain, $\\mathbb{I}^{\\infty}:=[-1,1]^\\infty$, $f \\in L_2(D)$, and the diffusions $a$ satisfy the uniform ellipticity assumption and are affinely dependent with respect to $y$. Assume that we have an approximation property that there is a sequence of finite element approximations with a certain error convergence rate in energy norm of the space $V:=H^1_0(D)$ for the nonparametric problem $- \\"
+   },
+   "kk": {
+    "title": "Параметрлі және стохастикалық эллиптикалық дербес туындылы теңдеулердің шешімдерінің Галеркин жуықтауылары",
+    "abstract": "Шенелген Липшиц облысы $D \\subset \\mathbb{R}^m,$ $\\mathbb{I}^{\\infty}:=[-1,1]^\\infty$, $f \\in L_2(D),$ бірқалыпты эллиптикалық шартты қанағаттандыратын және $y$-қа аффинді тәуелді $a(y)$ диффузиясы жағдайларындағы $ \\operatorname{div} \\big(a(y)(x)\\nabla u(y)(x)\\big)=f(x) \\quad x \\in D, \\ y \\in \\mathbb{I}^{\\infty}, \\quad u|_{\\partial D} \\ = \\ 0, $ параметрлік эллиптикалық теңдеу үшін Галеркиннің жуықтауы зерттеледі. Параметрлік емес $- \\operatorname{div}\\big(a(y_0)(x)\\nabla u(y_0)(x)\\big) = f(x)$ теңдеуі үшін $\\mathbb{I}^{\\infty}$ жиынының $y_0$ барлық нүктелерінде дерлік $\\mathbb{I}^{\\infty}$ жиынындағы $\\mu$ бірқалыпты ықтималдық өлшемі бойынша $V:=H^1_0(D)$ кеңістігінің энергетикалық норма"
+   },
+   "ru": {
+    "title": "Приближения Галеркина решений параметрических и стохастических эллиптических уравнений в частных производн",
+    "abstract": "Изучается приближение Галеркина для параметрической эллиптической задачи \\begin{equation} \\nonumber - \\operatorname{div} \\big(a(y)(x)\\nabla u(y)(x)\\big) \\ = \\ f(x) \\quad x \\in D, \\ y \\in \\mathbb{I}^{\\infty}, \\quad u|_{\\partial D} \\ = \\ 0, \\end{equation} где $D \\subset \\mathbb{R}^m$ - ограниченная область Липшица, $\\mathbb{I}^{\\infty}:=[-1,1]^\\infty$, $f \\in L_2(D)$, а диффузия $a(y)$ удовлетворяет условию равномерной эллиптичности и аффинно зависит от $y$. Предположим, что почти в каждой точке $y_0 \\in \\mathbb{I}^{\\infty}$ относительно равномерной вероятностной меры $\\mu$ на $\\mathbb{I}^{\\infty}$ для непараметрической задачи $- \\operatorname{div}\\big(a(y_0)(x)\\nabla u(y_0)(x)\\big) = f(x)$ су"
+   }
+  }
+ },
+ {
+  "article_id": 1312,
+  "kind": "known_item_typo_base",
+  "query_lang": "en",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Areas of Triangles and SL2 Actions in Finite Rings",
+    "abstract": "In Euclidean space, one can use the dot product to give a formula for the area ofa triangle in terms of the coordinates of each vertex. Since this formula involves only addition,subtraction, and multiplication, it can be used as a definition of area in R2, where R is anarbitrary ring. The result is a quantity associated with triples of points which is still invariantunder the action of SL2(R). One can then look at a configuration of points in R2in terms ofthe triangles determined by pairs of points and the origin, considering two such configurationsto be of the same type if corresponding pairs of points determine the same areas. In this paperwe consider the cases R = Fq and R = Z/p`Z , and p"
+   },
+   "kk": {
+    "title": "Үшбұрыштар аудандары мен ақырлы сақиналардағы SL2 әрекеттер",
+    "abstract": "Евклид кеңістігінде вектор координаталары бойынша үшбұрыш ауданының формуласын алудакөбейту операторы қолданылады. Бұл формула тек қосу, алу және көбейту амалдарын қолданғандықтаноны R кез келген сақина болған жағдайда R2-дегі аудан анықтамасы түрінде қабылдауға болады. НәтижеSL2(R) әсерінен өзгерріссіз қалатын үштік нүктелерге қатысты сандық көсеткіштер болып табылады. R2-дегінүктелер жұбы мен бас нүкте конфигурациясы арұлы жасалған үшбұрыштар терминдері бойынша R2-де бұндайконфигурациялар жаңаша қарастырылады. Бұнда бірдей облыстарды анықтайтын нүктелер жұбы бірдей депесептелінед2. Мақалада R = Fq и R = Z/p`Z жағдайы қарастырылып, R2-нің жеткілікті үлкен жиыншаларыосындай конфигурацияларды"
+   },
+   "ru": {
+    "title": "Площади треугольников и SL2 действия в конечных кольцах",
+    "abstract": "В евклидовом пространстве используется оператор умножения для получения формулы площадитреугольника по координатам векторов. Так как данная формула использует только операции суммирования,разности и произведения, она может быть использована как определение площади в R2, где R есть произвольноекольцо. Результат есть связанное с тройками точек количество, остающееся неизменным под действием SL2(R) .В терминах треугольников, определяемых конфигурациями из пары точек и начала координат (считая иходинаковыми, если соответствующие пары точек определяют одинаковые области) можно по новому взглянутьна такие конфигурации в R2. В данной статье рассмотрен случай R = Fq и R = Z/p`Z , и доказывается,что "
+   }
+  }
+ },
+ {
+  "article_id": 1327,
+  "kind": "known_item_typo_base",
+  "query_lang": "kk",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Generalized Solutions of boundary value problems for the d’Alembert equation with local and associated boundary conditions",
+    "abstract": "The initial-boundary value problems for the wave equations with local and non-local linear boundaryconditions at the ends of a general segment are considered. To solve them, a generalize functions method has beendeveloped, which translates the original boundary value problems to solving the wave equation with a singular right-handside containing a singular simple and double layers, the densities of which are determined by the boundary and initial valuesof the desired function and its derivatives. Received integral representation of the solution in terms of boundary functions,which are a generalization of Green’s formula for solutions of the wave equation. To determine the unknown boundaryfun"
+   },
+   "kk": {
+    "title": "Локалді және байланысты шекаралық шартты д’Аламбер теңдеуі үшін шекаралық есептердің жалпыланған шешімдері",
+    "abstract": "Жалпы түрдегі сегменттің ұштарында локалді және локалді емес сызықтық шекаралық шарттарыбар толқындық теңдеуі үшін бастапқы-шекаралық есептері қарастырылады. Оларды шешу үшін бастапқышекаралық есептерді оң жағы тығыздығы ізделінді функция мен оның туындыларының шекаралық және бастапқымәндері арқылы анықталатын қарапайым және қос қабатты сингулярлығы бар толқындық теңдеуді шешуге алыпкелетін жалпылама функциялар әдісі әзірленді. Толқындық теңдеудің шешімдері үшін Грин формуласыныңжалпылауы болып табылатын шекаралық функциялар арқылы өрнектелетін шешімнің интегралдық түрі алынды.Белгісіз шекаралық функцияларды анықтау үшін, уақыт бойынша Фурье түрлендіруі кеңістігінде 4 шекаралықшешімдері мен "
+   },
+   "ru": {
+    "title": "Обобщенные решения краевых задач для уравнения Даламбера с локальными и связанными граничными условиями",
+    "abstract": "Рассматриваются начально-краевые задачи для волнового уравнения слокальными и нелокальными линейными краевыми условиями на концах отрезка общеговида. Для их решения разработан метод обобщенных функций, который переводитисходные краевые задачи в решение волнового уравнения с сингулярной правой частью,содержащей сингулярные простые и двойные слои, плотности которых определяютсяграничными и начальными значениями искомой функции и ее производных. Полученоинтегральное представление решения через граничные функции, которые являютсяобобщением формулы Грина для решений волнового уравнения. Для определениянеизвестных граничных функций построена в пространстве преобразований Фурье повремени разрешающа"
+   }
+  }
+ },
+ {
+  "article_id": 1345,
+  "kind": "known_item_typo_base",
+  "query_lang": "kk",
+  "source": "enu",
+  "text_langs": [
+   "en",
+   "kk",
+   "ru"
+  ],
+  "primary_lang": "ru",
+  "texts": {
+   "en": {
+    "title": "Stabilization of combustion of kerosene-air mixture by hydrogen injection",
+    "abstract": "On aircrafts at high flight speeds, the ramjet engine (ramjet) is of greatest interest at present, the efficiency of which can be increased by using the thermochemical fuel conversion (TFC) technology. Some aspects of the operation of such an engine can be simulated numerically. In this work, a theoretical and experimental study of the processes in the combustion chamber is carried out, and a method is proposed for stabilizing the combustion of a kerosene-air mixture by injecting molecular hydrogen into a direct-flow combustion chamber. An experimental setup created at TsAGI was used, on which the influence of the hydrogen temperature, the location and size of the mass supply area on the com"
+   },
+   "kk": {
+    "title": "Керосин-ауа қоспасының жануын сутегі айдау арқылы тұрақтандыру",
+    "abstract": "Ұшу жылдамдығы жоғары әуе кемелерінде қазіргі кезде тура ағынды ауа-реактивті қозғалтқышы үлкен қызығушылық тудырады, оның тиімділігі отынды термохимиялық конверсиялау технологиясын қолдану арқылы жоғарылатуға болады. Мүндай қозғалтқыштың жүмысының кейбір аспектілерін сандық моделдеуге болады. Бүл жүмыста жану камерасындағы процестерді теориялық және эксперименттік зерттеу жүргізілілді және тікелей ағынды жану камерасына молекулалық сутегіні айдау арқылы керосин-ауа қоспасының жануын түрақтандыру әдісі үсынылды. ЦАГИ-де қүрылған эксперименттік қондырғы пайдаланылды, ондағы жану процесіне сутегі температурасының, масса беру аймағының орналасуы мен өлшемдерінің әсері зерттелді. Теориялық зертт"
+   },
+   "ru": {
+    "title": "Стабилизация горения керосино-воздушной смеси инжекцией водорода",
+    "abstract": "На летательных аппаратах при высоких скоростях полета в настоящее время наибольший интерес представляет прямоточный воздушно-реактивный двигатель (ПВРД), эффективность которого может быть повышена при использовании технологии термохимической конверсии топлива (ТКТ). Некоторые аспекты работы такого двигателя можно смоделировать численно. В настоящей работе проведено исследование процессов в камере сгорания, и предложен метод стабилизации горения керосино-воздушной смеси посредством инжекции в прямоточную камеру сгорания молекулярного водорода. Изучено влияние на процесс горения температуры водорода, места расположения и размера области массоподвода. Для теоретического исследования применена с"
+   }
+  }
+ }
+]

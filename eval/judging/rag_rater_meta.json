@@ -1,0 +1,8 @@
+{
+ "answers_file": "2026-11-12_2037_rag_answers.json",
+ "answers_sha256": "3a7e7103c584aae4572c42a2235986fcfcea84b102bcc71dbaecc31f39da01ea",
+ "csv_files": [
+  "rag_rater1.csv",
+  "rag_rater2.csv"
+ ]
+}

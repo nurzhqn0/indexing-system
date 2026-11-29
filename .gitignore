@@ -16,8 +16,26 @@ venv/
 
 # Node / enrichment output
 node_modules/
+frontend/dist/
 integration/enrichment/out/
 integration/enrichment/logs/
 
 # Course brief, not project content
 /*.docx
+
+backend/.venv/
+__pycache__/
+.pytest_cache/
+eval/results/uvicorn.log
+eval/results/evidence/uvicorn.log
+
+# Harvested data
+data/raw/
+data/*.log
+data/ask_log.jsonl
+
+# Scopus API response cache (licensed content)
+.cache/
+
+# Deploy evidence and VPS secrets
+.deploys/

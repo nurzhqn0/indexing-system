@@ -1,0 +1,28 @@
+{
+ "seed": 12345,
+ "variants": 1121,
+ "blocked_pool": 1944,
+ "blocking": "JW>=0.85 or trigram>=0.5 on translit family",
+ "strata": {
+  "i": {
+   "population": 73,
+   "sampled": 40
+  },
+  "ii": {
+   "population": 149,
+   "sampled": 30
+  },
+  "iii": {
+   "population": 1609,
+   "sampled": 30
+  },
+  "iv": {
+   "population": 14,
+   "sampled": 14
+  },
+  "v": {
+   "population": 99,
+   "sampled": 30
+  }
+ }
+}

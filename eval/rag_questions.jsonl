@@ -1,0 +1,30 @@
+{"id": "rag-01", "q": "What deep learning methods are used for classifying medical images?", "lang": "en", "answerable": true, "topic_id": "top-01", "source": "ai_draft"}
+{"id": "rag-02", "q": "Which machine learning models are applied to time series forecasting in these papers?", "lang": "en", "answerable": true, "topic_id": "top-02", "source": "ai_draft"}
+{"id": "rag-03", "q": "What cybersecurity threats and information security problems are studied?", "lang": "en", "answerable": true, "topic_id": "top-03", "source": "ai_draft"}
+{"id": "rag-04", "q": "How is natural language processing applied to the Kazakh language?", "lang": "en", "answerable": true, "topic_id": "top-04", "source": "ai_draft"}
+{"id": "rag-05", "q": "What research exists on smart city and internet of things systems?", "lang": "en", "answerable": true, "topic_id": "top-05", "source": "ai_draft"}
+{"id": "rag-06", "q": "What is studied about blockchain and cryptocurrency?", "lang": "en", "answerable": true, "topic_id": "top-06", "source": "ai_draft"}
+{"id": "rag-07", "q": "How is digital transformation affecting higher education in Kazakhstan?", "lang": "en", "answerable": true, "topic_id": "top-07", "source": "ai_draft"}
+{"id": "rag-08", "q": "Which methods are used to detect objects in images with neural networks?", "lang": "en", "answerable": true, "topic_id": "top-08", "source": "ai_draft"}
+{"id": "rag-09", "q": "Какие методы машинного обучения применяются для прогнозирования?", "lang": "ru", "answerable": true, "topic_id": "top-11", "source": "ai_draft"}
+{"id": "rag-10", "q": "Какие проблемы информационной безопасности и киберзащиты рассматриваются в статьях?", "lang": "ru", "answerable": true, "topic_id": "top-12", "source": "ai_draft"}
+{"id": "rag-11", "q": "Что известно о цифровой криминалистике?", "lang": "ru", "answerable": true, "topic_id": "top-13", "source": "ai_draft"}
+{"id": "rag-12", "q": "Какие результаты получены о сходимости рядов Фурье?", "lang": "ru", "answerable": true, "topic_id": "top-14", "source": "ai_draft"}
+{"id": "rag-13", "q": "Как цифровизация влияет на образование и дистанционное обучение?", "lang": "ru", "answerable": true, "topic_id": "top-17", "source": "ai_draft"}
+{"id": "rag-14", "q": "Как обрабатывают тексты на казахском языке?", "lang": "ru", "answerable": true, "topic_id": "top-18", "source": "ai_draft"}
+{"id": "rag-15", "q": "Как моделируют процессы теплообмена?", "lang": "ru", "answerable": true, "topic_id": "top-20", "source": "ai_draft"}
+{"id": "rag-16", "q": "Машиналық оқыту әдістері қандай міндеттерде қолданылады?", "lang": "kk", "answerable": true, "topic_id": "top-21", "source": "ai_draft"}
+{"id": "rag-17", "q": "Киберқауіпсіздік және ақпараттық қорғау туралы қандай зерттеулер бар?", "lang": "kk", "answerable": true, "topic_id": "top-22", "source": "ai_draft"}
+{"id": "rag-18", "q": "Қазақ тілін автоматты өңдеу қалай жүзеге асады?", "lang": "kk", "answerable": true, "topic_id": "top-23", "source": "ai_draft"}
+{"id": "rag-19", "q": "Білім беруді цифрландыру қандай нәтиже береді?", "lang": "kk", "answerable": true, "topic_id": "top-27", "source": "ai_draft"}
+{"id": "rag-20", "q": "Жылу алмасу процестерін модельдеуде қандай әдістер қолданылады?", "lang": "kk", "answerable": true, "topic_id": "top-29", "source": "ai_draft"}
+{"id": "rag-21", "q": "What is the best treatment for type 2 diabetes?", "lang": "en", "answerable": false, "topic_id": null, "source": "ai_draft"}
+{"id": "rag-22", "q": "How do CRISPR gene-editing techniques work in plants?", "lang": "en", "answerable": false, "topic_id": null, "source": "ai_draft"}
+{"id": "rag-23", "q": "Which medieval kingdoms ruled the Kazakh steppe before the 15th century?", "lang": "en", "answerable": false, "topic_id": null, "source": "ai_draft"}
+{"id": "rag-24", "q": "What were the main causes of the 2008 financial crisis?", "lang": "en", "answerable": false, "topic_id": null, "source": "ai_draft"}
+{"id": "rag-25", "q": "Какие рецепты традиционного казахского бешбармака существуют?", "lang": "ru", "answerable": false, "topic_id": null, "source": "ai_draft"}
+{"id": "rag-26", "q": "Как работает квантовый компьютер на сверхпроводящих кубитах?", "lang": "ru", "answerable": false, "topic_id": null, "source": "ai_draft"}
+{"id": "rag-27", "q": "Какое влияние оказывает лунная гравитация на приливы в океане?", "lang": "ru", "answerable": false, "topic_id": null, "source": "ai_draft"}
+{"id": "rag-28", "q": "Бозон Хиггсінің массасы қандай?", "lang": "kk", "answerable": false, "topic_id": null, "source": "ai_draft"}
+{"id": "rag-29", "q": "Қазақ ұлттық домбыра музыкасының тарихы қандай?", "lang": "kk", "answerable": false, "topic_id": null, "source": "ai_draft"}
+{"id": "rag-30", "q": "Жүрек инфарктын емдеудің заманауи әдістері қандай?", "lang": "kk", "answerable": false, "topic_id": null, "source": "ai_draft"}

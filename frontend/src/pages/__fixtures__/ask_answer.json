@@ -1,0 +1,100 @@
+{
+  "question": "What research exists on robot navigation and path planning?",
+  "lang": "en",
+  "degraded": false,
+  "degraded_reason": null,
+  "answer": "Several articles address robot navigation, path planning, and trajectory tracking:\n\n- **Multi-Robot SLAM and Exploration:** Onabek et al. evaluated centralized multi-robot SLAM for mobile turtlebot robots in a labyrinth, integrating frontier-driven exploration with inter-robot loop closure detection [1].\n- **Swarm Motion and Formation Control:** Kyzyrkanov et al. presented behavior-based algorithms allowing groups of autonomous mobile robots to navigate around obstacles, avoid collisions, and maintain geometric formations along paths [4][7].\n- **Trajectory Tracking:** Khaimuldin et al. examined Model-Based Predictive Control (MPC) with constraint handling to track non-standard trajectories for systems such as self-driving cars, drones, and robot arms [8].\n- **Autonomous Vehicle Navigation:** Kuatbayeva et al. utilized DNN and CNN architectures to predict steering angles and achieve autonomous navigation along tracks in a driving simulator [3].\n- **UAV Route Planning:** Seksembayeva et al. developed an intelligent route-planning model for urban drone delivery using Google OR-Tools to optimize flight time and ensure safety around obstacles [6].",
+  "citations": [
+    {
+      "n": 1,
+      "article_id": 1233,
+      "title": "EFFICIENT MULTI-ROBOT SLAM IN A LABYRINTH ENVIRONMENT: A CENTRALIZED APPROACH USING ALGEBRAIC CONNECTIVITY AUGMENTATION",
+      "year": 2026,
+      "journal": "Scientific Journal of Astana IT University",
+      "doi": "10.37943/VNCP6721",
+      "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/963"
+    },
+    {
+      "n": 3,
+      "article_id": 1161,
+      "title": "DEEP NEURAL NETWORK AND CNN MODEL OF DRIVING BEHAVIOR PREDICTION FOR AUTONOMOUS VEHICLES IN SMART CITY",
+      "year": 2024,
+      "journal": "Scientific Journal of Astana IT University",
+      "doi": "10.37943/20MNZJ4935",
+      "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/639"
+    },
+    {
+      "n": 4,
+      "article_id": 1092,
+      "title": "METHOD OF COORDINATION OF MOTION OF SWARM ROBOTIC SYSTEMS",
+      "year": 2023,
+      "journal": "Scientific Journal of Astana IT University",
+      "doi": "10.37943/13FEUH2535",
+      "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/281"
+    },
+    {
+      "n": 6,
+      "article_id": 1227,
+      "title": "INTELLIGENT DRONE ROUTE PLANNING IN URBAN ENVIRONMENTS: OPTIMIZATION AND SAFETY",
+      "year": 2026,
+      "journal": "Scientific Journal of Astana IT University",
+      "doi": "10.37943/25ONQV4873",
+      "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/937"
+    },
+    {
+      "n": 7,
+      "article_id": 1365,
+      "title": "The algorithm of the formation control of a swarm of autonomousmobile robots",
+      "year": 2023,
+      "journal": "Л.Н.Гумилев атындағы Еуразия ұлттық университетінің хабаршысы. Математика, компьютерлік ғылымдар, механика сериясы",
+      "doi": "10.32523/2616-7182/bulmathenu.2023/3.3",
+      "url": "https://bulmathmc.enu.kz/index.php/main/article/view/119"
+    },
+    {
+      "n": 8,
+      "article_id": 986,
+      "title": "TRACKING OF NON-STANDARD TRAJECTORIES USING MPC METHODS WITH CONSTRAINTS HANDLING ALGORITHM",
+      "year": 2022,
+      "journal": "Scientific Journal of Astana IT University",
+      "doi": "10.37943/AEPO1273",
+      "url": "https://journal.astanait.edu.kz/index.php/ojs/article/view/52"
+    }
+  ],
+  "retrieved": [
+    1233,
+    1159,
+    1161,
+    1092,
+    1111,
+    1227,
+    1365,
+    986
+  ],
+  "invalid_citations": [],
+  "grounded": true,
+  "not_covered": false,
+  "not_covered_midtext": false,
+  "truncated": false,
+  "model": "gemini-3.8-flash",
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "finish_reason": "STOP",
+    "usage": {
+      "promptTokenCount": 2804,
+      "candidatesTokenCount": 234,
+      "totalTokenCount": 3038,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2804
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "thinking": {
+      "thinkingLevel": "low"
+    }
+  },
+  "latency_ms": 5519
+}

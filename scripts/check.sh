@@ -1,22 +1,33 @@
 #!/usr/bin/env bash
-# Run before every stage report. Unit tests always; db tests only when Postgres is reachable.
+# The gate. A skipped suite fails it. CHECK_ALLOW_SKIP=1 allows skips for a quick local run; that run is never the gate.
 set -uo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PY="$ROOT/backend/.venv/bin/python"
 status=0
+
+skip() {
+  echo "== $1: SKIPPED ($2)"
+  [ "${CHECK_ALLOW_SKIP:-}" = "1" ] || status=1
+}
+
+echo "== paper/secret path guard"
+bash "$ROOT/scripts/check_paths.sh" || status=1
 
 cd "$ROOT/backend" || exit 1
 if "$PY" -c "import psycopg,sys; psycopg.connect('${DATABASE_URL:-postgresql://registry:registry@localhost:5433/registry}', connect_timeout=2).close()" 2>/dev/null; then
   echo "== pytest (unit + db)"
   "$PY" -m pytest -q || status=1
 else
-  echo "== pytest (unit only; database not reachable)"
+  skip "pytest (db tests)" "database not reachable"
+  echo "== pytest (unit only)"
   "$PY" -m pytest -q -m "not db" || status=1
 fi
 
 if command -v node >/dev/null && [ -d "$ROOT/integration/enrichment/node_modules" ]; then
   echo "== node tests (enrichment)"
   (cd "$ROOT/integration/enrichment" && node --test test/*.test.js) || status=1
+else
+  skip "node tests (enrichment)" "node or integration/enrichment/node_modules missing"
 fi
 
 if command -v npm >/dev/null && [ -d "$ROOT/frontend/node_modules" ]; then
@@ -30,7 +41,7 @@ if command -v npm >/dev/null && [ -d "$ROOT/frontend/node_modules" ]; then
     status=1
   fi
 else
-  echo "== frontend: skipped (npm or node_modules missing)"
+  skip "frontend" "npm or frontend/node_modules missing"
 fi
 
 exit $status

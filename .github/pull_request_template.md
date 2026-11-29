@@ -1,11 +1,7 @@
-## Task
-DIP-<n>: <title> (https://indexing-system.youtrack.cloud/issue/DIP-<n>)
+## Goal
 
-## Changes
--
+## Assumptions
 
-## How it was checked
--
+## Follow-ups
 
-## Notes for reviewer
--
+## Check output

@@ -1,4 +1,5 @@
 # P5c: Rule-based content analysis of RAG failures (qualitative part)
+> Status: paper work, outputs not in git. Commit: n/a.
 
 The Methods section promises that weak answers are sorted by failure type. No results file has that sort yet.
 Add it as a **deterministic, rule-based** sort over the existing judge labels and answer records. No new LLM calls and no new human labels.

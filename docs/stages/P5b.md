@@ -1,4 +1,5 @@
 # P5b: Paper text for the LLM judges + read the new results
+> Status: paper work, outputs not in git. Commit: n/a.
 
 The labels now come from two LLM judges. The provenance sidecar is `eval/judging/llm_judges_meta.json`. New results:
 - `eval/results/2026-11-14_1716_articles_eval.json`

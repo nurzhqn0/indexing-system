@@ -1,17 +1,19 @@
 import os
 
 import psycopg
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import Depends, FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.normalize import parse_issn
+from app.ratelimit import Limits, RateLimiter
 from app.routes_articles import router as articles_router
 from app.routes_ask import router as ask_router
 from app.routes_authors import router as authors_router
 from app.search import search
 
 DSN = os.environ.get("DATABASE_URL", "postgresql://registry:registry@localhost:5433/registry")
-app = FastAPI(title="КОКСНВО registry search (prototype)")
+app = FastAPI(title="КОКСНВО registry search (prototype)",
+              dependencies=[Depends(RateLimiter(Limits.from_env()))])
 
 app.add_middleware(
     CORSMiddleware,

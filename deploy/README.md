@@ -109,6 +109,7 @@ The first build takes several minutes. `db` must show `healthy` and `api` must s
 ## Part 5. Before you share the link
 
 - Set a daily quota on the Gemini key in Google AI Studio. Every `/api/ask` call spends it.
+- Daily caps are on by default, counted per client IP per UTC day: 1000 reads, 20 `/api/ask`, and 500 `/api/ask` across all clients. Over the cap the API returns 429 with `Retry-After`. Change them with `LIMIT_READ_PER_DAY`, `LIMIT_ASK_PER_DAY`, `LIMIT_ASK_GLOBAL_PER_DAY` in `deploy/.env`. Counters live in memory, so a container restart resets them. A client that spoofs `X-Forwarded-For` dodges the per-client cap but not the global one.
 - Decide about the Ask log. `rag.log_ask` appends visitor questions to `/data/ask_log.jsonl` inside the `api` container, and the file is lost when the container is recreated. The project rules allow only public article metadata, so keep the log off, or delete it after the demo.
 - Nightly backup. **[vps]** Run `mkdir -p ~/backups`, then `crontab -e` and add:
   ```

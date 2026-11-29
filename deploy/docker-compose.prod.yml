@@ -26,6 +26,10 @@ services:
     environment:
       DATABASE_URL: postgresql://registry:${POSTGRES_PASSWORD}@db:5432/registry
       GEMINI_API_KEY: ${GEMINI_API_KEY:?set GEMINI_API_KEY in deploy/.env}
+      # Daily caps per client (UTC day). /api/ask also has a global cap. See backend/app/ratelimit.py.
+      LIMIT_READ_PER_DAY: ${LIMIT_READ_PER_DAY:-1000}
+      LIMIT_ASK_PER_DAY: ${LIMIT_ASK_PER_DAY:-20}
+      LIMIT_ASK_GLOBAL_PER_DAY: ${LIMIT_ASK_GLOBAL_PER_DAY:-500}
     depends_on:
       db:
         condition: service_healthy

@@ -1,4 +1,5 @@
 # P5a: LLM judges fill the rater files, then the scoring pipeline runs
+> Status: done. Commit: DIP-37.
 
 Decision (user, 2026-11-14): the human rater labels are replaced by two multilingual LLM judges from different model families.
 - **Rater 1 / A** = `gemini-pro-latest`. Record the resolved `modelVersion` from each response.

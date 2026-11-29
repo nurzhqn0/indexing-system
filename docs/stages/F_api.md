@@ -1,4 +1,5 @@
 # Backend API contract for the frontend stages (F0–F4)
+> Status: contract. Commit: DIP-37.
 
 Taken from `backend/app/routes_articles.py`, `routes_authors.py`, `routes_ask.py`, `rag.py` and `app/query/`. If the code and this file disagree, the code wins: report the mismatch, do not change the backend in an F stage.
 

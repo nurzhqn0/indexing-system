@@ -1,6 +1,9 @@
-# Production stack on the VPS. Run from the repo root:
+# Production stack on the VPS, behind the existing nginx container (habit-tracker-nginx-1).
+# Run from the repo root:
 #   GIT_SHA=$(git rev-parse --short HEAD) docker compose -f deploy/docker-compose.prod.yml up -d --build
-# Secrets live in deploy/.env (git-ignored): POSTGRES_PASSWORD, GEMINI_API_KEY, API_DOMAIN.
+# Secrets live in deploy/.env (git-ignored): POSTGRES_PASSWORD, GEMINI_API_KEY.
+name: indexing-system
+
 services:
   db:
     image: pgvector/pgvector:pg16
@@ -28,22 +31,18 @@ services:
         condition: service_healthy
     volumes:
       - models:/models
+    networks:
+      default:
+      # The nginx container is on this network. It reaches the API as http://qazcite-api:8000.
+      habit:
+        aliases:
+          - qazcite-api
 
-  caddy:
-    image: caddy:2
-    restart: unless-stopped
-    ports:
-      - "80:80"
-      - "443:443"
-    environment:
-      API_DOMAIN: ${API_DOMAIN:?set API_DOMAIN in deploy/.env}
-    volumes:
-      - ./Caddyfile:/etc/caddy/Caddyfile:ro
-      - caddy_data:/data
-      - caddy_config:/config
+networks:
+  habit:
+    name: habit-tracker_default
+    external: true
 
 volumes:
   pgdata:
   models:
-  caddy_data:
-  caddy_config:

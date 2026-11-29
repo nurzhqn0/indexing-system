@@ -10,20 +10,24 @@ is_blocked() {
     docs/paper/* | data/paper_figs/* | supplementary/* | .agents/*) return 0 ;;
     scripts/build_final_paper.py | scripts/paper_refs.json | docs/demo_script.md) return 0 ;;
     .env.example | *.env.example) return 1 ;;
-    .env | *.env | .env.* | */.env.*) return 0 ;;
+    .env | *.env | .env.* | *.env.*) return 0 ;;
   esac
   return 1
 }
 
 bad=()
-while IFS= read -r p; do
+while IFS= read -r -d '' p; do
   [ -n "$p" ] && is_blocked "$p" && bad+=("$p")
-done < <({ git ls-files; git diff --cached --name-only; } | sort -u)
+done < <({ git ls-files -z; git diff --cached --name-only -z --diff-filter=d; } | sort -zu)
 
 branch="$(git rev-parse --abbrev-ref HEAD 2>/dev/null)"
-if [ "$branch" != "main" ] && base="$(git merge-base HEAD main 2>/dev/null)"; then
-  if { git diff --name-only "$base"; git ls-files --others --exclude-standard; } | grep -qx 'docs/lit/references.bib'; then
-    bad+=("docs/lit/references.bib (edited relative to main)")
+if [ "$branch" != "main" ]; then
+  if base="$(git merge-base HEAD main 2>/dev/null || git merge-base HEAD origin/main 2>/dev/null)"; then
+    if { git diff --name-only --no-renames "$base"; git diff --cached --name-only --no-renames "$base"; git ls-files --others --exclude-standard; } | grep -qx 'docs/lit/references.bib'; then
+      bad+=("docs/lit/references.bib (edited relative to main)")
+    fi
+  else
+    bad+=("(no main or origin/main to compare docs/lit/references.bib against)")
   fi
 fi
 

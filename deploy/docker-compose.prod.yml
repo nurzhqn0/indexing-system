@@ -1,6 +1,6 @@
 # Production stack on the VPS, behind the existing nginx container (habit-tracker-nginx-1).
 # Run from the repo root:
-#   GIT_SHA=$(git rev-parse --short HEAD) docker compose -f deploy/docker-compose.prod.yml up -d --build
+#   GIT_SHA=$(git rev-parse --short HEAD) docker compose -f deploy/docker-compose.prod.yml up -d --build --remove-orphans
 # Secrets live in deploy/.env (git-ignored): POSTGRES_PASSWORD, GEMINI_API_KEY.
 name: indexing-system
 

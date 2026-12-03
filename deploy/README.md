@@ -33,7 +33,7 @@ The new stack touches your existing apps in two places only: the `qazcite-api` c
 **[vps]**
 ```bash
 cd /var/www/indexing-system
-GIT_SHA=$(git rev-parse --short HEAD) docker compose -f deploy/docker-compose.prod.yml up -d --build
+GIT_SHA=$(git rev-parse --short HEAD) docker compose -f deploy/docker-compose.prod.yml up -d --build --remove-orphans
 docker compose -f deploy/docker-compose.prod.yml ps
 ```
 The first build takes several minutes. `db` must show `healthy` and `qazcite-api` must show `running`. If `qazcite-api` restarts in a loop, read `docker compose -f deploy/docker-compose.prod.yml logs qazcite-api`. The API publishes no host port, so it can't clash with your other apps.
@@ -134,7 +134,7 @@ Backend. Start the previous image without a rebuild.
 cd /var/www/indexing-system
 GIT_SHA=$(cat .prev_sha) docker compose -f deploy/docker-compose.prod.yml up -d --no-build qazcite-api
 ```
-`docker image ls indexing-api` lists every tag. A rollback does not undo a database restore or a migration, so take a dump before either one.
+`docker image ls indexing-api` lists every tag. A rollback does not undo a database restore or a migration, so take a dump before either one. Do not check out a commit from before DIP-43 on the VPS. Its compose file names the service `api` again, which clashes with habit-tracker.
 
 nginx. Put the backup back and reload: `cp /var/www/habit-tracker/nginx/nginx.conf.bak-<date> /var/www/habit-tracker/nginx/nginx.conf`, then `docker exec habit-tracker-nginx-1 nginx -t && docker exec habit-tracker-nginx-1 nginx -s reload`.
 

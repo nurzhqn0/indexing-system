@@ -6,7 +6,7 @@ Do the parts in order. Part 3 must pass before Part 4, because the frontend call
 
 Commands marked **[laptop]** run on your Mac from the repo root. Commands marked **[vps]** run over SSH on the server.
 
-The new stack touches your existing apps in two places only: the `api` container joins the `habit-tracker_default` network, and you add one `server` block to `nginx.conf`. Docker, ports 80 and 443, and the firewall are already set up. Your existing containers are not restarted. nginx only gets a graceful reload, after `nginx -t` passes.
+The new stack touches your existing apps in two places only: the `qazcite-api` container joins the `habit-tracker_default` network, and you add one `server` block to `nginx.conf`. Docker, ports 80 and 443, and the firewall are already set up. Your existing containers are not restarted. nginx only gets a graceful reload, after `nginx -t` passes.
 
 ## Part 1. Prepare the VPS (once)
 
@@ -26,17 +26,17 @@ The new stack touches your existing apps in two places only: the `api` container
    ```bash
    docker network ls --format '{{.Name}}' | grep -x habit-tracker_default
    ```
-   If it prints nothing, the habit-tracker stack is down and the `api` container can't start. Start habit-tracker first. If you run `docker compose down` in the habit-tracker folder later, this network disappears. Run `up -d` again here after that.
+   If it prints nothing, the habit-tracker stack is down and the `qazcite-api` container can't start. Start habit-tracker first. If you run `docker compose down` in the habit-tracker folder later, this network disappears. Run `up -d` again here after that.
 
 ## Part 2. Start the backend
 
 **[vps]**
 ```bash
 cd /var/www/indexing-system
-GIT_SHA=$(git rev-parse --short HEAD) docker compose -f deploy/docker-compose.prod.yml up -d --build
+GIT_SHA=$(git rev-parse --short HEAD) docker compose -f deploy/docker-compose.prod.yml up -d --build --remove-orphans
 docker compose -f deploy/docker-compose.prod.yml ps
 ```
-The first build takes several minutes. `db` must show `healthy` and `api` must show `running`. If `api` restarts in a loop, read `docker compose -f deploy/docker-compose.prod.yml logs api`. The API publishes no host port, so it can't clash with your other apps.
+The first build takes several minutes. `db` must show `healthy` and `qazcite-api` must show `running`. If `qazcite-api` restarts in a loop, read `docker compose -f deploy/docker-compose.prod.yml logs qazcite-api`. The API publishes no host port, so it can't clash with your other apps.
 
 ## Part 3. Load the data, add the HTTPS route, smoke the backend
 
@@ -58,7 +58,7 @@ The first build takes several minutes. `db` must show `healthy` and `api` must s
    ```bash
    docker exec habit-tracker-nginx-1 wget -qO- http://qazcite-api:8000/health
    ```
-   It must print JSON with `"status":"ok"` and `"articles":444`. If it can't resolve `qazcite-api`, the `api` container is not on `habit-tracker_default`.
+   It must print JSON with `"status":"ok"` and `"articles":444`. If it can't resolve `qazcite-api`, the `qazcite-api` container is not on `habit-tracker_default`.
 
 3. **[vps]** Get the certificate. This uses a DNS challenge, so nginx stays up and you change nothing on port 80.
    ```bash
@@ -110,7 +110,7 @@ The first build takes several minutes. `db` must show `healthy` and `api` must s
 
 - Set a daily quota on the Gemini key in Google AI Studio. Every `/api/ask` call spends it.
 - Daily caps are on by default, counted per client IP per UTC day: 1000 reads, 20 `/api/ask`, and 500 `/api/ask` across all clients. Over the cap the API returns 429 with `Retry-After`. Change them with `LIMIT_READ_PER_DAY`, `LIMIT_ASK_PER_DAY`, `LIMIT_ASK_GLOBAL_PER_DAY` in `deploy/.env`. Counters live in memory, so a container restart resets them. A client that spoofs `X-Forwarded-For` dodges the per-client cap but not the global one.
-- Decide about the Ask log. `rag.log_ask` appends visitor questions to `/data/ask_log.jsonl` inside the `api` container, and the file is lost when the container is recreated. The project rules allow only public article metadata, so keep the log off, or delete it after the demo.
+- Decide about the Ask log. `rag.log_ask` appends visitor questions to `/data/ask_log.jsonl` inside the `qazcite-api` container, and the file is lost when the container is recreated. The project rules allow only public article metadata, so keep the log off, or delete it after the demo.
 - Nightly backup. **[vps]** Run `mkdir -p ~/backups`, then `crontab -e` and add:
   ```
   0 3 * * * cd /var/www/indexing-system && docker compose -f deploy/docker-compose.prod.yml exec -T db pg_dump -U registry -Fc registry > ~/backups/registry-$(date +\%F).dump && find ~/backups -name 'registry-*.dump' -mtime +7 -delete
@@ -123,18 +123,18 @@ The first build takes several minutes. `db` must show `healthy` and `api` must s
 cd /var/www/indexing-system
 docker image ls indexing-api --format "{{.Tag}}" | head -1 > .prev_sha
 git pull --ff-only
-GIT_SHA=$(git rev-parse --short HEAD) docker compose -f deploy/docker-compose.prod.yml up -d --build
+GIT_SHA=$(git rev-parse --short HEAD) docker compose -f deploy/docker-compose.prod.yml up -d --build --remove-orphans
 ```
-Then run `bash deploy/smoke.sh https://qazcite.nurzhqn.com` from your laptop. A schema change runs `docker compose -f deploy/docker-compose.prod.yml exec api python -m app.migrate`. Take a `pg_dump` first.
+Then run `bash deploy/smoke.sh https://qazcite.nurzhqn.com` from your laptop. A schema change runs `docker compose -f deploy/docker-compose.prod.yml exec qazcite-api python -m app.migrate`. Take a `pg_dump` first.
 
 ## Rollback
 
 Backend. Start the previous image without a rebuild.
 ```bash
 cd /var/www/indexing-system
-GIT_SHA=$(cat .prev_sha) docker compose -f deploy/docker-compose.prod.yml up -d --no-build api
+GIT_SHA=$(cat .prev_sha) docker compose -f deploy/docker-compose.prod.yml up -d --no-build qazcite-api
 ```
-`docker image ls indexing-api` lists every tag. A rollback does not undo a database restore or a migration, so take a dump before either one.
+`docker image ls indexing-api` lists every tag. A rollback does not undo a database restore or a migration, so take a dump before either one. Do not check out a commit from before DIP-43 on the VPS. Its compose file names the service `api` again, which clashes with habit-tracker.
 
 nginx. Put the backup back and reload: `cp /var/www/habit-tracker/nginx/nginx.conf.bak-<date> /var/www/habit-tracker/nginx/nginx.conf`, then `docker exec habit-tracker-nginx-1 nginx -t && docker exec habit-tracker-nginx-1 nginx -s reload`.
 
@@ -145,9 +145,9 @@ Frontend. In the Vercel dashboard, open Deployments, pick the previous productio
 | Symptom | Check |
 |---|---|
 | `network habit-tracker_default declared as external, but could not be found` | the habit-tracker stack is down. Start it, then rerun Part 2 |
-| `api` restarts in a loop | `logs api`. A missing `GEMINI_API_KEY` or `POSTGRES_PASSWORD` stops compose before it starts |
+| `qazcite-api` restarts in a loop | `logs qazcite-api`. A missing `GEMINI_API_KEY` or `POSTGRES_PASSWORD` stops compose before it starts |
 | `nginx -t` fails | restore the backup, don't reload, and send me the error text |
-| Browser shows 502 for `qazcite.nurzhqn.com` | rerun the `wget` check in Part 3 step 2. The `api` container is down or off the network |
+| Browser shows 502 for `qazcite.nurzhqn.com` | rerun the `wget` check in Part 3 step 2. The `qazcite-api` container is down or off the network |
 | Certificate warning in the browser | the `qazcite_*.pem` files are missing or stale in `nginx/certs`. Repeat Part 3 step 3 and reload |
 | `/health` shows `"articles":0` | the data was not loaded. Run Part 3 step 1 |
 | Frontend loads but search fails | the push with `frontend/vercel.json` is not deployed, or the backend smoke fails |

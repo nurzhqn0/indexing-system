@@ -1,6 +1,6 @@
 # Production stack on the VPS, behind the existing nginx container (habit-tracker-nginx-1).
 # Run from the repo root:
-#   GIT_SHA=$(git rev-parse --short HEAD) docker compose -f deploy/docker-compose.prod.yml up -d --build
+#   GIT_SHA=$(git rev-parse --short HEAD) docker compose -f deploy/docker-compose.prod.yml up -d --build --remove-orphans
 # Secrets live in deploy/.env (git-ignored): POSTGRES_PASSWORD, GEMINI_API_KEY.
 name: indexing-system
 
@@ -19,7 +19,9 @@ services:
       interval: 5s
       retries: 10
 
-  api:
+  # Not "api": Compose aliases the service name on habit-tracker_default too, and habit-tracker
+  # has its own "api" there, so its nginx would split requests between both apps.
+  qazcite-api:
     build: ../backend
     image: indexing-api:${GIT_SHA:-latest}
     restart: unless-stopped
@@ -39,8 +41,6 @@ services:
       default:
       # The nginx container is on this network. It reaches the API as http://qazcite-api:8000.
       habit:
-        aliases:
-          - qazcite-api
 
 networks:
   habit:

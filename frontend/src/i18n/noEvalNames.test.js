@@ -76,8 +76,10 @@ describe('demo script inputs and clicks do not reuse eval data', () => {
   it('demo articles are not in any eval pool, qrels, target or label file', () => {
     for (const id of DEMO_ARTICLE_IDS) expect(IDS.has(String(id)), String(id)).toBe(false);
   });
-  it('docs/demo_script.md contains every typed input, click and article id', () => {
-    const md = readFileSync(resolve(root, 'docs/demo_script.md'), 'utf8');
+  // docs/demo_script.md is defence material kept out of the public repo (.git/info/exclude), so CI has no copy.
+  const demoScript = resolve(root, 'docs/demo_script.md');
+  it.skipIf(!existsSync(demoScript))('docs/demo_script.md contains every typed input, click and article id', () => {
+    const md = readFileSync(demoScript, 'utf8');
     for (const v of [...Object.values(DEMO_INPUTS), ...Object.values(DEMO_CLICKS)]) expect(md.includes(v), v).toBe(true);
     for (const id of DEMO_ARTICLE_IDS) expect(md.includes(String(id)), String(id)).toBe(true);
     expect(md.includes(translations.en.askEx1)).toBe(true);

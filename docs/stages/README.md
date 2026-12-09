@@ -34,4 +34,4 @@ A new stage copies the shape of a finished one and gets the next free name. Upda
 | [P5a](P5a.md) | LLM judges fill the rater files, then the scoring pipeline runs | done | DIP-37 |
 | [P5b](P5b.md) | Paper text for the LLM judges + read the new results | paper work, outputs not in git | n/a |
 | [P5c](P5c.md) | Rule-based content analysis of RAG failures (qualitative part) | done (paper text not in git) | DIP-37 |
-| [D1](D1.md) | Deploy (backend on a VPS, frontend on Vercel) | stages 3-4 verified 2026-12-09 (`deploy/smoke.sh` PASS on `qazcite.nurzhqn.com` and `maqala.nurzhqn.com`); browser check and stage 5 hardening open | DIP-38, DIP-39, DIP-50 |
+| [D1](D1.md) | Deploy (backend on a VPS, frontend on Vercel) | done 2026-12-09: `deploy/smoke.sh` PASS on `qazcite.nurzhqn.com` and `maqala.nurzhqn.com`, browser search and Ask checked, Gemini monthly spend cap $10 plus app daily caps (`backend/app/ratelimit.py`); nightly `pg_dump` and ask-log decision moved to DIP-52 | DIP-38, DIP-39, DIP-50 |

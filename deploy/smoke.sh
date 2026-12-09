@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Smoke-test a deployed origin: backend directly, or the Vercel frontend through its rewrites.
 #   bash deploy/smoke.sh https://qazcite.nurzhqn.com
-#   bash deploy/smoke.sh https://indexing-system.vercel.app
+#   bash deploy/smoke.sh https://maqala.nurzhqn.com   (Vercel production domain)
 set -uo pipefail
 BASE="${1:?usage: smoke.sh <base-url>}"
 fail=0

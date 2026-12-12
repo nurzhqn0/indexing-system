@@ -2,7 +2,8 @@ import { describe, it, expect } from 'vitest';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { translations } from './translations.js';
-import { DEMO_INPUTS, DEMO_CLICKS, DEMO_ARTICLE_IDS, HOME_EXAMPLES, ADVANCED_EXAMPLES, STATUS_SAMPLES } from '../utils/demoInputs.js';
+import { DEMO_INPUTS, DEMO_CLICKS, DEMO_ARTICLES, DEMO_ARTICLE_IDS, DEMO_YEAR, HOME_EXAMPLES, ADVANCED_EXAMPLES, STATUS_SAMPLES } from '../utils/demoInputs.js';
+import { addFacet } from '../utils/queryHelp.js';
 
 // UI examples and the demo script must not reuse names, queries or topics from the evaluation data.
 const root = resolve(__dirname, '../../..');
@@ -11,6 +12,7 @@ const evalDir = resolve(root, 'eval');
 const REQUIRED = ['authors_test_pairs.csv', 'authors_gold.json', 'queries_articles.jsonl', 'rag_questions.jsonl'];
 const listing = (dir, ext) => readdirSync(dir).filter((f) => f.endsWith(ext)).map((f) => resolve(dir, f));
 const files = [
+  ...listing(evalDir, '.csv'),
   ...listing(resolve(evalDir, 'judging'), '.csv'),
   ...listing(resolve(evalDir, 'judging'), '.json'), // pool_index.json is the authoritative pool list
   ...listing(evalDir, '.json'),
@@ -68,13 +70,23 @@ describe('demo script inputs and clicks do not reuse eval data', () => {
   }
   for (const [name, text] of Object.entries(DEMO_CLICKS)) {
     // Author names: every >=4-letter token is absent. Article titles: shown for the ids checked below.
-    if (name === 'paper' || name === 'crossLangHit') continue;
+    if (Object.hasOwn(DEMO_ARTICLES, name)) {
+      it(`article title: ${name}`, () => {
+        expect(inputs.includes(text.toLowerCase())).toBe(false);
+      });
+      continue;
+    }
     it(`clicked: ${name}`, () => {
       for (const tok of words(text, 4)) expect(corpus.includes(tok), tok).toBe(false);
     });
   }
   it('demo articles are not in any eval pool, qrels, target or label file', () => {
+    for (const key of Object.keys(DEMO_ARTICLES)) expect(DEMO_CLICKS[key]).toBeTruthy();
     for (const id of DEMO_ARTICLE_IDS) expect(IDS.has(String(id)), String(id)).toBe(false);
+  });
+  const filtered = addFacet(DEMO_INPUTS.advanced, 'year', DEMO_YEAR);
+  it('the full query after the year facet is absent from evaluation inputs', () => {
+    expect(inputs.includes(filtered.toLowerCase())).toBe(false);
   });
   // docs/demo_script.md is defence material kept out of the public repo (.git/info/exclude), so CI has no copy.
   const demoScript = resolve(root, 'docs/demo_script.md');
@@ -82,6 +94,7 @@ describe('demo script inputs and clicks do not reuse eval data', () => {
     const md = readFileSync(demoScript, 'utf8');
     for (const v of [...Object.values(DEMO_INPUTS), ...Object.values(DEMO_CLICKS)]) expect(md.includes(v), v).toBe(true);
     for (const id of DEMO_ARTICLE_IDS) expect(md.includes(String(id)), String(id)).toBe(true);
+    expect(md.includes(filtered), filtered).toBe(true);
     expect(md.includes(translations.en.askEx1)).toBe(true);
     expect(md.includes(translations.en.askEx3)).toBe(true);
   });

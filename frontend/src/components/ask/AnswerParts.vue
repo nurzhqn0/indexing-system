@@ -31,12 +31,12 @@ const emit = defineEmits(['active']); // source number under hover/focus, 0 when
 
 <style scoped>
 .ap-cite {
-  position: relative;
   display: inline-block;
+  min-width: var(--space-6);
   margin-inline: 1px;
   padding: 0 3px;
   font-size: var(--text-sm);
-  line-height: var(--leading-sm);
+  line-height: var(--space-6);
   font-weight: 600;
   text-align: center;
   border-radius: var(--radius-sm);
@@ -45,15 +45,10 @@ const emit = defineEmits(['active']); // source number under hover/focus, 0 when
 html.ds .ap-cite {
   text-decoration: none;
 }
-/* larger hit area (about 32px tall, 44px on touch) without changing the layout */
-.ap-cite::after {
-  content: '';
-  position: absolute;
-  inset: calc(var(--space-1) * -1.5) calc(var(--space-1) / -2);
-}
 @media (pointer: coarse) {
-  .ap-cite::after {
-    inset: calc(var(--space-3) * -1) calc(var(--space-1) * -1);
+  .ap-cite {
+    min-width: var(--touch-min);
+    line-height: var(--touch-min);
   }
 }
 .ap-cite:hover {

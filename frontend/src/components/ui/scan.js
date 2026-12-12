@@ -3,6 +3,8 @@ export const noComments = (s) => s.replace(/\/\*[\s\S]*?\*\//g, '').replace(/<!-
 export const styleCss = (src) => [...src.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/g)].map((m) => noComments(m[1])).join('\n');
 export const template = (src) => noComments(src.slice(src.indexOf('<template>'), src.lastIndexOf('</template>')));
 
+export const rawHtmlBinding = /\bv-(?:html|bind:innerHTML)\b|[:.]innerHTML\b/i;
+
 export const findHex = (src) => noComments(src).match(/#[0-9a-fA-F]{3,8}\b/g) || [];
 
 // any px other than 1px / 0px (negative values included)

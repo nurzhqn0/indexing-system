@@ -185,7 +185,7 @@ textarea.ui-search__control {
 }
 @media (pointer: coarse) {
   .ui-search__control {
-    min-height: calc(var(--touch-min) - 2 * 1px);
+    min-height: var(--touch-min);
   }
   .ui-search__icon {
     top: calc(var(--touch-min) / 2);

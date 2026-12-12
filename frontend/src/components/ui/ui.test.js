@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import {
-  noComments, styleCss, template, findHex, findPx, findColorLiterals, findLiteralText, findLiteralAttrs,
+  noComments, rawHtmlBinding, styleCss, template, findHex, findPx, findColorLiterals, findLiteralText, findLiteralAttrs,
 } from './scan.js';
 
 const dir = __dirname;
@@ -27,7 +27,7 @@ describe('ui component files', () => {
     const css = styleCss(src);
     it('has no raw hex colours outside comments', () => expect(findHex(src)).toEqual([]));
     it('has no named colours or rgb()/hsl()/oklch() literals', () => expect(findColorLiterals(css)).toEqual([]));
-    it('has no v-html', () => expect(src).not.toContain('v-html'));
+    it('has no raw HTML bindings', () => expect(src).not.toMatch(rawHtmlBinding));
     it('uses only defined tokens (or locally declared custom properties)', () => {
       const local = new Set([...css.matchAll(/(--[a-z0-9-]+)\s*:/g)].map((m) => m[1]));
       for (const v of [...css.matchAll(/var\(\s*(--[a-z0-9-]+)/g)].map((m) => m[1])) {
@@ -55,6 +55,12 @@ describe('no hard-coded visible text in templates', () => {
 
 // Mutation tests: each scanner must catch a deliberately broken snippet and pass a clean one.
 describe('scanners catch violations', () => {
+  it('rejects raw HTML bindings and allows text interpolation', () => {
+    for (const binding of ['v-' + 'html', 'v-bind:innerHTML', ':innerHTML', '.innerHTML']) {
+      expect(`<div ${binding}="answer"/>`).toMatch(rawHtmlBinding);
+    }
+    expect('<div>{{ answer }}</div>').not.toMatch(rawHtmlBinding);
+  });
   it('hex', () => {
     expect(findHex('<style>a{color:#fff}</style>')).toEqual(['#fff']);
     expect(findHex('a{color:#12345678}')).toEqual(['#12345678']);

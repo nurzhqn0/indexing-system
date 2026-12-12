@@ -26,7 +26,7 @@ A new stage copies the shape of a finished one and gets the next free name. Upda
 | [U4](U4.md) | Results pages (Articles and Journals) | done | DIP-37 |
 | [U5](U5.md) | Detail pages (article and author) | done | DIP-37 |
 | [U6](U6.md) | Ask AI page | done | DIP-37 |
-| [U7](U7.md) | Accessibility, responsive and dark-mode QA; clean-up; docs | unverified | DIP-37 |
+| [U7](U7.md) | Accessibility, responsive and dark-mode QA; clean-up; docs | unverified | DIP-49 |
 | [P1](P1.md) | IEEE Access–style layout, written in the builder (no external template) | paper work, outputs not in git | n/a |
 | [P2a](P2a.md) | Final paper. Define terms and acronyms (text only) | paper work, outputs not in git | n/a |
 | [P3](P3.md) | Final paper. Apply reference fixes + humanize the prose | paper work, outputs not in git | n/a |

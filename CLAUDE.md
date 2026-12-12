@@ -37,7 +37,7 @@ Workflow steps 2 and 8 add two more stop points. Everywhere else, pick the readi
 - deslop and no-comments act only on lines this diff wrote. Don't widen them to tidy the rest of a file.
 
 ## Workflow: one DIP, one PR
-Model roles come from `~/.claude/rules/pstack-models.md`. Where `README.md` disagrees (it still says commits go straight to `main`), this file wins.
+Model roles come from `~/.claude/rules/pstack-models.md`. Where `README.md` disagrees, this file wins.
 
 1. **Number.** Next `DIP-<n>` is the highest number in `git log` plus 1. Branch `dip-<n>-<slug>` from an up-to-date `main`. DIP keys label commits. Don't look them up: no Jira, and the user's YouTrack has no tool here.
 2. **Spec.** Stage work has a spec in `docs/stages/` (index and naming in `docs/stages/README.md`; update its status row in the same PR). No falsifiable done check: **spec-interview** first. Features and fixes with a cheap test path: **tdd**, failing test first. A refactor keeps the same tests green before and after.

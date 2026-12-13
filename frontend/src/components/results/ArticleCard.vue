@@ -96,6 +96,7 @@ function keywordHref(kw) {
   overflow-wrap: anywhere;
 }
 .ac__title a {
+  display: block;
   color: var(--color-fg);
   text-decoration-color: var(--color-border-strong);
 }
@@ -107,6 +108,12 @@ function keywordHref(kw) {
   margin: 0;
   font-size: var(--text-sm);
   line-height: var(--leading-sm);
+}
+.ac__authors a {
+  display: inline-block;
+  max-width: 100%;
+  line-height: var(--space-6);
+  overflow-wrap: anywhere;
 }
 .ac__meta {
   display: flex;

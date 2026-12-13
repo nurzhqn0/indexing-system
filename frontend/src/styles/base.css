@@ -200,12 +200,25 @@ html.ds .skip-link {
   html.ds .home__card-link,
   html.ds .ar__ext,
   html.ds .ap__ext,
+  html.ds .ap__src-title,
+  html.ds .au__meta a,
   html.ds .ac__doi,
   html.ds .aup__name a,
   html.ds .jr__title:not(.jr__title--card) {
     display: inline-flex;
     align-items: center;
     min-height: var(--touch-min);
+  }
+  html.ds .ac__authors a,
+  html.ds .ac__title a,
+  html.ds .au__paper-title {
+    display: inline-block;
+    min-height: var(--touch-min);
+    padding-block: max(0px, (var(--touch-min) - 1lh) / 2);
+  }
+  html.ds .au__meta a,
+  html.ds .ap__src-title {
+    margin-block: 0;
   }
   html.ds .ac__why-summary,
   html.ds .ap__summary,
@@ -228,7 +241,7 @@ html.ds .skip-link {
   html.ds *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+    transition-duration: 0s !important;
     scroll-behavior: auto !important;
   }
 }

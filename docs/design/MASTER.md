@@ -282,10 +282,12 @@ Pages in `src/pages/` (`ArticlesPage`, `JournalsPage`, `JournalStatusPage`, `Jou
 - **Loading:** status text, elapsed seconds (hidden from screen readers; the status text is the live part), Cancel, `UiSkeleton`, no fake steps.
 - **Answer:** light markdown from the model (`**bold**`, `-` lists, paragraphs) is rendered as `<strong>`, `<ul>`, `<p>`. `[n]` markers are small links (`aria-label` "Source n: title") to `#/article/:id`; hover or focus marks the source card with `aria-current` and a thicker edge. From `64rem` two columns (answer `--reading-max`, sources 24rem sticky, scrolls inside when taller than the viewport); below, stacked. Badges (icon + text) for not covered, no valid citation, reduced retrieval, cut off, invalid citations removed; permanent AI note; model and latency in a quiet footer; "Copy answer" (answer plus numbered sources, plain text, `copyText`, visible and announced confirmation or failure).
 
-## U7 final QA (done)
+## U7 accessibility and responsive behaviour
 
 Final state of the redesign. Document title: `<page> · KZ Scholar Search`; article and author pages use the article title or author name instead of the page part (`utils/docTitle.js`, pages emit `title`). Detail pages `lang`-tag the title and abstract. The dev gallery (`#/_ui`) is DEV-only and absent from the production bundle.
 
-Sweep (headless Chrome, every route family and state, widths 1920/1440/1152/768/375, light/dark, kk/en/ru): horizontal overflow, text/placeholder/boundary contrast, touch targets (24 px; 44 px for coarse pointers), accessible names, heading order, landmarks, duplicate ids, `lang`, dark-mode light backgrounds, clipped text, shrunken icons; plus keyboard order and traps, Esc on overlays with focus return, reduced motion, 200% zoom and 150% text size. Fixes made in U7: badge icons no longer shrink in table cells, chip remove button and DOI links reach 24 px, inline citation markers `[n]` have an enlarged hit area (`::after`) without layout change, the 404 empty states use a secondary button so the header search stays the only primary action.
+The minimum target is 24 CSS px, increasing to 44 px for coarse pointers. Inline citation links reserve their own width and line height, so neighbouring numbers have separate hit areas. Article titles, author names, paper links and source links wrap inside the available width. The 404 action uses a secondary button so the header search stays the only primary action.
 
-Known limits: the citation marker's visible box is 20 px (WCAG 2.5.8 inline exception; the hit area is larger); `theme-color` follows the OS scheme, not the manual theme; print stylesheet is out of scope.
+Segmented controls change foreground and background together. With reduced motion enabled, transitions are disabled and animations run once for at most 0.01 ms. The page applies the saved theme before first paint. The browser's `theme-color` follows the OS setting.
+
+For layout widths, keyboard checks, fixtures and screenshot steps, see the [frontend guide](../../frontend/README.md#screenshots-and-browser-checks) and [U7](../stages/U7.md).

@@ -83,9 +83,6 @@ function onKeydown(e, i) {
   font-weight: 600;
   font-size: var(--text-sm);
   cursor: pointer;
-  transition:
-    background-color var(--dur-base) var(--ease-standard),
-    color var(--dur-base) var(--ease-standard);
 }
 @media (pointer: coarse) {
   .ui-seg__item {

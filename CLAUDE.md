@@ -39,7 +39,7 @@ Workflow steps 2 and 8 add two more stop points. Everywhere else, pick the readi
 ## Workflow: one DIP, one PR
 Model roles come from `~/.claude/rules/pstack-models.md`. Where `README.md` disagrees (it still says commits go straight to `main`), this file wins.
 
-1. **Number.** Next `DIP-<n>` is the highest number in `git log` plus 1. Branch `dip-<n>-<slug>` from an up-to-date `main`. DIP keys label commits. Don't look them up: no Jira, and the user's YouTrack has no tool here.
+1. **Ticket.** Pick or create a ticket on the [DIP board](https://indexing-system.youtrack.cloud/projects/DIP) in YouTrack first. Use its key to branch from an up-to-date `main` as `dip-<n>-<slug>` and prefix both the commit message and the PR title with `DIP-<n>:`.
 2. **Spec.** Stage work has a spec in `docs/stages/` (index and naming in `docs/stages/README.md`; update its status row in the same PR). No falsifiable done check: **spec-interview** first. Features and fixes with a cheap test path: **tdd**, failing test first. A refactor keeps the same tests green before and after.
 3. **Build.** Main session delegates to `nrzhn-stack:poteto-agent` (role line `feature, refactoring` or `bug-fix`). The brief names the goal and the check that proves it done: a spec Verification step, a failing test, or a command with its expected output. A stage spec's "Don't commit" binds that subagent only; the main session commits.
 4. **Clean.** `/nrzhn-stack:deslop`, then **no-comments**.

@@ -1,6 +1,6 @@
 # QazCite · Intelligent System for Indexing Academic Journals (КОКСНВО МНВО РК)
 
-[Open the live application](https://maqala.nurzhqn.com) · [Project charter](docs/CHARTER.md) · [Prior work](docs/PRIOR_WORK.md) · [YouTrack](https://indexing-system.youtrack.cloud/projects/DIP)
+[Open the live application](https://maqala.nurzhqn.com) · [Project charter](docs/CHARTER.md) · [Prior work](docs/PRIOR_WORK.md) · [MVP](docs/MVP.md) · [Responsibilities (RACI)](docs/RACI.md) · [YouTrack](https://indexing-system.youtrack.cloud/projects/DIP)
 
 Diploma project, group SE-2421. Researchers can check a journal’s status on Kazakhstan’s Committee list and find articles across Kazakh, Russian and English. The interface is called KZ Scholar Search.
 

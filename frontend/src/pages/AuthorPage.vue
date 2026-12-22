@@ -326,6 +326,7 @@ onBeforeUnmount(abort);
 .au__meta {
   display: flex;
   flex-wrap: wrap;
+  align-items: baseline;
   gap: var(--space-1) var(--space-2);
   margin: 0;
   color: var(--color-fg-muted);

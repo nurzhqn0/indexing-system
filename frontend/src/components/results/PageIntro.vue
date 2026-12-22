@@ -8,8 +8,8 @@ defineProps({
 <template>
   <header class="intro">
     <h1 id="page-title" class="intro__title" tabindex="-1">{{ title }}</h1>
-    <p v-if="lead" class="intro__lead">{{ lead }}</p>
     <slot name="nav" />
+    <p v-if="lead" class="intro__lead">{{ lead }}</p>
   </header>
 </template>
 

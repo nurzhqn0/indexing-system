@@ -34,3 +34,7 @@ export function setLang(lang) {
   if (root) root.setAttribute('lang', value);
   return value;
 }
+
+const NAME_KEYS = { en: 'langEn', ru: 'langRu', kk: 'langKk' };
+// Name of a content language in the UI language; an unknown code is shown in capitals.
+export const langName = (t, code) => t[NAME_KEYS[String(code).toLowerCase()]] || String(code).toUpperCase();

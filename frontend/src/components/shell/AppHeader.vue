@@ -153,7 +153,7 @@ onBeforeUnmount(() => {
     </div>
     <div class="drawer__tools">
       <UiSegmented :model-value="lang" :options="langOptions" :label="t.langLabel" @update:model-value="emit('update:lang', $event)" />
-      <UiThemeToggle :label="t.themeLabel" :light-label="t.themeLight" :dark-label="t.themeDark" :system-label="t.themeSystem" />
+      <UiThemeToggle fill :label="t.themeLabel" :light-label="t.themeLight" :dark-label="t.themeDark" :system-label="t.themeSystem" />
     </div>
     <p class="drawer__api">
       <component :is="apiIcon" :size="16" />
@@ -167,11 +167,11 @@ onBeforeUnmount(() => {
   position: sticky;
   top: 0;
   z-index: var(--z-sticky);
-  background: var(--color-primary);
-  color: var(--color-on-primary);
-  /* controls placed directly on the primary band use the on-primary focus ring */
-  --focus-ring: var(--focus-ring-width) solid var(--color-focus-on-primary);
-  --ui-focus: var(--color-focus-on-primary);
+  background: var(--color-header);
+  color: var(--color-on-header);
+  /* controls placed directly on the header band use its focus ring */
+  --focus-ring: var(--focus-ring-width) solid var(--color-focus-on-header);
+  --ui-focus: var(--color-focus-on-header);
 }
 .app-header__inner {
   display: flex;
@@ -221,11 +221,11 @@ onBeforeUnmount(() => {
   transition: background-color var(--dur-fast) var(--ease-standard);
 }
 .app-header__link:hover {
-  background: var(--color-primary-hover);
+  background: var(--color-header-hover);
 }
 .app-header__link[aria-current='page'] {
-  background: var(--color-primary-active);
-  box-shadow: inset 0 calc(var(--space-1) * -1) 0 var(--color-on-primary);
+  background: var(--color-header-active);
+  box-shadow: inset 0 calc(var(--space-1) * -1) 0 var(--color-on-header);
 }
 .app-header a:focus-visible,
 .app-header__menu:focus-visible {
@@ -233,7 +233,7 @@ onBeforeUnmount(() => {
   outline-offset: var(--focus-ring-offset);
 }
 .app-header__search {
-  --focus-ring: var(--focus-ring-width) solid var(--color-focus-on-primary);
+  --focus-ring: var(--focus-ring-width) solid var(--color-focus-on-header);
 }
 .app-header__search-label {
   flex: none;
@@ -271,12 +271,12 @@ onBeforeUnmount(() => {
   padding: 0;
   background: transparent;
   color: inherit;
-  border: 1px solid var(--color-on-primary);
+  border: 1px solid var(--color-on-header);
   border-radius: var(--radius-md);
   cursor: pointer;
 }
 .app-header__menu:hover {
-  background: var(--color-primary-hover);
+  background: var(--color-header-hover);
 }
 
 /* wide: one row with nav and tools; menu button gone (keep in sync with WIDE above) */

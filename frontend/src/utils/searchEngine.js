@@ -65,6 +65,20 @@ export function trigramSimilarity(s1, s2) {
   return (2.0 * intersection) / (tri1.size + tri2.size || 1);
 }
 
+const REMOVED = /алынып тасталды/i; // the list keeps removed entries, marked in the title
+const isPhrase = (s) => normalize(s).includes(' ');
+
+// The names a journal is listed under: the title as written, the title without its former name, and each
+// language of a multilingual title. A one-word side ("... - Mathematics") is a series, not a title.
+function listedNames(title) {
+  if (REMOVED.test(title)) return [];
+  const current = title.replace(/\s*\(\s*бұрыңғы атауы.*$/i, '');
+  const paren = current.match(/^(.+?)\s*\(([^()]+)\)$/);
+  const sides = current.split(/\/|\s+[-–—]\s*|\s*[-–—]\s+/);
+  const aliases = paren ? paren.slice(1) : sides.every(isPhrase) ? sides : [];
+  return [title, current, ...aliases.filter(isPhrase)].map(normalize);
+}
+
 // Pre-process and index journals
 export const journals = rawJournals.map((j, index) => {
   const jid = j.journal_id || index + 1;
@@ -92,7 +106,8 @@ export const journals = rawJournals.map((j, index) => {
     languages: enrichment.languages || ['kk', 'ru', 'en'],
     normTitle,
     normPub,
-    normSub
+    normSub,
+    names: listedNames(j.title)
   };
 });
 
@@ -142,7 +157,6 @@ export function searchClient(query, options = {}) {
     const start = (page - 1) * pageSize;
     const items = filtered.slice(start, start + pageSize).map(j => ({
       ...j,
-      score: 1.0,
       matched_by: ['registry']
     }));
     return {
@@ -262,30 +276,25 @@ export function searchClient(query, options = {}) {
   };
 }
 
+const ISSN = /(?<!\d)\d{4}[-\u2010-\u2015\u2212]\d{3}[\dX](?!\d)/gi;
+const issnKey = (s) => s.replace(/[^\dX]/gi, '').toUpperCase();
+
 /**
- * Check recommended status for S3
+ * Check recommended status for S3: found means an ISSN or a listed title matches, never a similarity score
  */
 export function checkJournalStatus(query) {
   if (!query || !query.trim()) {
     return { found: false, recommended: false, error: 'Empty query' };
   }
 
-  const res = searchClient(query, { limit: 5, method: 'hybrid' });
-  if (res.total === 0 || res.items.length === 0) {
-    return {
-      found: false,
-      recommended: false,
-      query,
-      as_of: '2026-09-15',
-      suggestions: [],
-      disclaimer: 'Reflects the imported list, not an official certificate.'
-    };
-  }
+  const issns = (query.match(ISSN) || []).map(issnKey);
+  const asked = normalize(query);
+  const top = issns.length
+    ? journals.find(j => j.issns.some(issn => issns.includes(issnKey(issn))))
+    // the same title can be listed under two subjects: the better level wins
+    : journals.filter(j => j.names.includes(asked)).sort((a, b) => String(a.level).localeCompare(String(b.level)))[0];
 
-  const top = res.items[0];
-  const isHighConfidence = top.score >= 0.45 || (top.matched_by && top.matched_by.includes('exact'));
-
-  if (isHighConfidence) {
+  if (top) {
     return {
       found: true,
       recommended: true,
@@ -307,12 +316,14 @@ export function checkJournalStatus(query) {
     };
   }
 
+  const similar = issns.length ? [] : searchClient(query).items.filter(j => j.names.length);
   return {
     found: false,
     recommended: false,
+    issnUnknown: issns.length > 0,
     query,
     as_of: '2026-09-15',
-    suggestions: res.items.slice(0, 3).map(j => ({
+    suggestions: similar.slice(0, 3).map(j => ({
       journal_id: j.journal_id,
       title: j.title,
       level: j.level,

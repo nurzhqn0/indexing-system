@@ -49,6 +49,9 @@ export function articleActiveFilters(query = {}) {
   return method === 'H' ? [] : [{ id: 'method', kind: 'method', value: method }];
 }
 
+// The facet response has every group even when nothing matched.
+export const hasFacetValues = (facets) => Object.values(facets || {}).some((list) => list.some((x) => x.value !== null));
+
 // ---- Journals -------------------------------------------------------------------------------------------
 const J_DEFAULT = { level: 'all', subject: 'all', method: 'hybrid' };
 

@@ -73,9 +73,13 @@ function check(value = text.value) {
             <dt>{{ t.inclusionOrder }}</dt>
             <dd>{{ result.order || '—' }}</dd>
           </dl>
-          <UiButton variant="secondary" size="sm" @click="$emit('open-card', result)">{{ t.openCard }}</UiButton>
+          <UiButton variant="secondary" size="sm" class="sp__open" @click="$emit('open-card', result)">{{ t.openCard }}</UiButton>
         </UiCard>
       </template>
+
+      <UiAlert v-else-if="!loading && result && result.issnUnknown" tone="warning" :title="t.statusIssnTitle">
+        {{ t.statusIssnDesc }}
+      </UiAlert>
 
       <template v-else-if="!loading && result && !result.found">
         <UiAlert tone="warning" :title="t.statusNotFoundTitle">
@@ -102,10 +106,17 @@ function check(value = text.value) {
   flex-direction: column;
   gap: var(--space-4);
   max-width: 48rem;
-  margin: 0 auto;
 }
 .sp :deep(.intro) {
   margin-bottom: 0;
+}
+.sp :deep(.ui-card__body) {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.sp__open {
+  align-self: flex-start;
 }
 .sp__samples {
   display: flex;

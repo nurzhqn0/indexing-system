@@ -10,6 +10,7 @@ const props = defineProps({
   darkLabel: { type: String, required: true },
   systemLabel: { type: String, required: true },
   compact: { type: Boolean, default: false },
+  fill: { type: Boolean, default: false }, // narrow screens: as UiSegmented
 });
 const theme = ref(getTheme());
 const options = computed(() => [
@@ -24,5 +25,5 @@ function onUpdate(v) {
 </script>
 
 <template>
-  <UiSegmented :model-value="theme" :options="options" :label="label" :compact="compact" @update:model-value="onUpdate" />
+  <UiSegmented :model-value="theme" :options="options" :label="label" :compact="compact" :fill="fill" @update:model-value="onUpdate" />
 </template>

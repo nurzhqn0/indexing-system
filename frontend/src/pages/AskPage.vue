@@ -7,7 +7,7 @@ export const recent = ref([]);
 <script setup>
 import { computed, watch, onBeforeUnmount } from 'vue';
 import { UiField, UiSearchField, UiChip, UiButton, UiAlert, UiCard, UiSkeleton, UiLiveRegion } from '../components/ui/index.js';
-import { IconSearch } from '../components/icons/index.js';
+import { IconSearch, IconSparkles } from '../components/icons/index.js';
 import PageIntro from '../components/results/PageIntro.vue';
 import AnswerPanel from '../components/ask/AnswerPanel.vue';
 import { apiPost } from '../utils/api.js';
@@ -158,7 +158,9 @@ onBeforeUnmount(() => {
           :clear-label="t.clearBtn"
           :submit-label="t.askBtn"
           @submit="submit"
-        />
+        >
+          <template #submit-icon><IconSparkles :size="20" /></template>
+        </UiSearchField>
       </UiField>
 
       <div class="ask__examples">

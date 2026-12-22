@@ -3,6 +3,7 @@ import { describe, it, expect, vi, beforeEach } from 'vitest';
 vi.mock('../utils/api.js', () => ({ apiGet: vi.fn() }));
 import { apiGet } from '../utils/api.js';
 import { paramsFromQuery, queryFromParams, useRegistry } from './useRegistry.js';
+import { searchClient } from '../utils/searchEngine.js';
 
 beforeEach(() => {
   apiGet.mockReset();
@@ -179,5 +180,38 @@ describe('useRegistry', () => {
     expect(r.loading.value).toBe(true);
     r.prepare({ name: 'status', params: {}, query: { q: 'x' } });
     expect(r.statusLoading.value).toBe(true);
+  });
+
+  it('journals route with API: the subject filter applies to a text search', async () => {
+    const hits = searchClient('journal', { pageSize: 243 }).items;
+    const bio = hits.find((j) => j.subject.toLowerCase().includes('биолог'));
+    const other = hits.find((j) => !j.subject.toLowerCase().includes('биолог'));
+    apiGet.mockImplementation(async (path) => (path === '/health'
+      ? { status: 'ok' }
+      : { results: [bio, other].map((j) => ({ journal_id: j.journal_id, title: j.title })), method: 'hybrid' }));
+    const r = useRegistry({ navigate: vi.fn() });
+    await r.checkHealth();
+    await r.applyRoute({ name: 'journals', params: {}, query: { q: 'journal', subject: 'биолог' } });
+    expect(r.displayedItems.value.map((j) => j.journal_id)).toEqual([bio.journal_id]);
+    expect(r.totalResults.value).toBe(1);
+  });
+
+  it('an open journal dialog closes when the route changes without a click (Back)', async () => {
+    apiGet.mockImplementation(async () => { throw new Error('offline'); });
+    for (const name of ['journals', 'status', 'home']) {
+      const r = useRegistry({ navigate: vi.fn() });
+      r.openJournalCard({ title: 'J' });
+      await r.applyRoute({ name, params: {}, query: {} });
+      expect(r.selectedJournal.value, name).toBe(null);
+    }
+  });
+
+  it('a status answer from the API shows its inclusion order', async () => {
+    const order = '13.02.2026 ж. № 117 бұйрық';
+    apiGet.mockImplementation(async (path) => (path === '/health' ? { status: 'ok' } : { found: true, source: { order_ref: order } }));
+    const r = useRegistry({ navigate: vi.fn() });
+    await r.checkHealth();
+    await r.applyRoute({ name: 'status', params: {}, query: { q: 'x' } });
+    expect(r.statusResult.value.order).toBe(order);
   });
 });

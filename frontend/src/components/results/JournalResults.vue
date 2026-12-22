@@ -1,8 +1,9 @@
 <script setup>
+import { computed } from 'vue';
 import { UiCard, UiBadge } from '../ui/index.js';
 import { IconBookOpen, IconFileText } from '../icons/index.js';
 
-defineProps({
+const props = defineProps({
   t: { type: Object, required: true },
   items: { type: Array, required: true },
   table: { type: Boolean, default: false }, // real <table> from 64rem, cards below
@@ -11,6 +12,7 @@ defineEmits(['select']);
 
 const key = (j) => j.journal_id || j.no;
 const score = (j) => (j.score !== undefined && j.score !== null ? Number(j.score).toFixed(3) : '');
+const scored = computed(() => props.items.some((j) => score(j))); // browsing the full list ranks nothing
 </script>
 
 <template>
@@ -24,7 +26,7 @@ const score = (j) => (j.score !== undefined && j.score !== null ? Number(j.score
           <th scope="col">{{ t.thLevel }}</th>
           <th scope="col">{{ t.thStatus }}</th>
           <th scope="col">{{ t.thItcs }}</th>
-          <th scope="col" class="jr__num">{{ t.thScore }}</th>
+          <th v-if="scored" scope="col" class="jr__num">{{ t.thScore }}</th>
         </tr>
       </thead>
       <tbody>
@@ -42,7 +44,7 @@ const score = (j) => (j.score !== undefined && j.score !== null ? Number(j.score
             <UiBadge v-if="j.is_itcs"><template #icon><IconFileText :size="16" /></template>{{ t.jItcs }}</UiBadge>
             <template v-else><span class="visually-hidden">{{ t.jNotItcs }}</span><span aria-hidden="true">—</span></template>
           </td>
-          <td class="jr__num">{{ score(j) }}</td>
+          <td v-if="scored" class="jr__num">{{ score(j) }}</td>
         </tr>
       </tbody>
     </table>
@@ -95,6 +97,9 @@ const score = (j) => (j.score !== undefined && j.score !== null ? Number(j.score
 }
 .jr__table tr:last-child td {
   border-bottom: 0;
+}
+.jr__table .ui-badge {
+  min-width: max-content;
 }
 .jr__row {
   cursor: pointer;

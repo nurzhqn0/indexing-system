@@ -132,3 +132,9 @@ describe('routeTitleKey / routeSection', () => {
     expect(routeSection('home')).toBe('');
   });
 });
+
+describe('journal level filter', () => {
+  it('keeps Level 4, which the registry has', () => {
+    expect(parseHash('#/journals?level=4').query).toEqual({ level: '4' });
+  });
+});

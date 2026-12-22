@@ -146,6 +146,13 @@ def test_backend_changed(server, path, changed):
     assert server.backend_changed(server.first, head) is changed
 
 
+def test_reverted_backend_change_still_counts(server):
+    """The reverted commit may be live, so the revert has to be offered for deploy."""
+    server.commit({"backend/app/main.py": "ok v2\n"}, push=False)
+    revert = server.commit({"backend/app/main.py": "ok\n"}, push=False)
+    assert server.backend_changed(server.first, revert)
+
+
 @pytest.mark.parametrize("base", ["", "deploy", "0" * 40])
 def test_unknown_base_counts_as_changed(server, base):
     assert server.backend_changed(base, server.first)

@@ -6,7 +6,7 @@ This page sets up continuous deployment of the backend. After Parts 1 to 4, a me
 merge to main -> gate (green) -> backend changed? -> deploy waits for your approval -> SSH to the VPS -> deploy/cd.sh
 ```
 
-The workflow is `.github/workflows/deploy.yml`. It asks for approval only if the backend changed since the last successful deploy. `deploy/backend_changed.sh` defines which files count. Vercel deploys the frontend on its own, without an approval. [`deploy/cd.sh`](cd.sh) runs on the VPS and does these steps:
+The workflow is `.github/workflows/deploy.yml`. It asks for approval only if the backend changed since the last successful deploy. `deploy/backend_changed.sh` defines which files count. A revert counts as a change too. Vercel deploys the frontend on its own, without an approval. [`deploy/cd.sh`](cd.sh) runs on the VPS and does these steps:
 
 1. It accepts only a full commit SHA that is on `main`. It refuses if the VPS is already at a newer commit, or if `backend/` or `deploy/` has local edits.
 2. If the backend did not change since the last good deploy, it makes sure that version is running, runs the smoke test and stops.
@@ -126,7 +126,7 @@ The secrets live in an environment named `production`. Only a job from `main` th
 - **Deploy.** Merge, wait for the green gate, then approve the run. A run that you never approve does nothing, and the next run includes its changes. If the backend did not change, the run turns green without a deploy.
 - **A change to both parts.** The frontend can go live before you approve the backend. If the frontend needs a new API, merge and deploy the backend PR first.
 - **A change to `cd.sh` or `smoke.sh`.** It reaches the VPS with the next backend deploy. A new `cd.sh` takes effect in the deploy after that one.
-- **Several merges in a row.** Approve only the newest run and reject the older ones. If you approve an old one later, the script refuses it.
+- **Several merges in a row.** Approve only the newest run and reject the older ones. After the newest one is deployed, the script refuses the older ones.
 - **Retry.** Open the failed run and choose **Re-run jobs**. A second run of the same commit is safe.
 - **A new value in `deploy/.env`.** The next backend deploy applies it. To apply it now, run this **[vps]**: `GIT_SHA=<tag that docker ps shows> docker compose -f deploy/docker-compose.prod.yml up -d --no-build`.
 - **Schema changes.** The rollback restores the code, not the database. Write migrations that the previous version can still run with, such as a new nullable column. Drop old columns in a later PR.

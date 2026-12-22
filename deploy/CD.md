@@ -8,12 +8,14 @@ merge to main -> gate (green) -> deploy waits for your approval -> SSH to the VP
 
 The workflow is `.github/workflows/deploy.yml`. [`deploy/cd.sh`](cd.sh) runs on the VPS and does these steps:
 
-1. It accepts only a full commit SHA that is on `main`.
-2. If the backend did not change, it runs the smoke test and stops.
+1. It accepts only a full commit SHA that is on `main`. It refuses if the VPS is already at a newer commit, or if `backend/` or `deploy/` has local edits.
+2. If the backend did not change since the last good deploy, it makes sure that version is running, runs the smoke test and stops.
 3. It builds the new image while the old container keeps serving.
 4. It dumps the database to `~/backups`, then applies new migrations.
 5. It starts the new container and runs `deploy/smoke.sh`.
-6. If the start or the smoke test fails, it starts the previous image again and the run turns red.
+6. If the start or the smoke test fails, it starts the last good version again, with that version's image and Compose file. The run turns red.
+
+The last version that passed the smoke test is recorded in `.git/cd-good`. If the SSH connection drops or you cancel the run, the deploy still finishes on the server. Its output is in `.git/cd.log`.
 
 Commands marked **[laptop]** run on your Mac from the repo root. Commands marked **[vps]** run over SSH on the server. Replace `<vps-ip>` with the address that you use for SSH today. Do the parts in order.
 
@@ -122,9 +124,9 @@ The secrets live in an environment named `production`. Only a job from `main` th
 ## Daily use
 
 - **Deploy.** Merge, wait for the green gate, then approve the run. A run that you never approve does nothing.
-- **Several merges in a row.** Approve only the newest run and reject the older ones. If you approve an old one later, it does not move the server back.
+- **Several merges in a row.** Approve only the newest run and reject the older ones. If you approve an old one later, the script refuses it.
 - **Retry.** Open the failed run and choose **Re-run jobs**. A second run of the same commit is safe.
-- **A new value in `deploy/.env`.** CD does not see this change. **[vps]** Run `GIT_SHA=<tag that docker ps shows> docker compose -f deploy/docker-compose.prod.yml up -d --no-build`.
+- **A new value in `deploy/.env`.** The next approved run applies it. To apply it now, run this **[vps]**: `GIT_SHA=<tag that docker ps shows> docker compose -f deploy/docker-compose.prod.yml up -d --no-build`.
 - **Schema changes.** The rollback restores the code, not the database. Write migrations that the previous version can still run with, such as a new nullable column. Drop old columns in a later PR.
 - **Rate limits.** Each backend deploy restarts the API, so the daily counters start again from zero.
 
@@ -158,5 +160,7 @@ docker compose -f deploy/docker-compose.prod.yml exec -T db \
 | `Connection timed out` | The firewall blocks GitHub. Open the SSH port |
 | `Not possible to fast-forward` or `would be overwritten by merge` | Someone changed files on the VPS. Run `git status` there |
 | `only N GB free, not building` | `docker system df` shows what uses the disk. Check with your other apps before you prune anything |
+| `already at a newer commit` | You approved an older run. Approve the newest one |
+| `has local edits on the VPS` | Run `git status` in `/var/www/indexing-system` and undo the edits |
 | `was rolled back` | The old version is live. Read the logs on the VPS with `docker compose -f deploy/docker-compose.prod.yml logs --tail 100 qazcite-api`. After a rollback this shows the old container, so to see the error run `bash deploy/cd.sh <sha>` on the VPS and read the logs from a second terminal |
 | The run never appears | The `gate` run on `main` was cancelled or failed. A newer push cancels the older gate, and the newer run deploys both |

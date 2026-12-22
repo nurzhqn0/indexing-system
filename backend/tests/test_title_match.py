@@ -3,7 +3,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app.main import DSN, app
-from app.title_match import LISTED_SQL, REMOVED, find_journal, title_names
+from app.title_match import LISTED_SQL, REMOVED, SWAPPED_CELLS, find_journal, has_issn, title_names
 
 client = TestClient(app)
 
@@ -19,9 +19,18 @@ client = TestClient(app)
     ("Bulletin of the Karaganda university - Mathematics",
      {"bulletin of the karaganda university mathematics"}, {"bulletin of the karaganda university"}),
     ("ҚР ҰҒА Хабаршысы (алынып тасталды, 41-жолға ауыстырылды)", set(), set()),
+    ("«Тұран» университеті", {"eurasian scientific journal of law"}, set()),
 ])
 def test_title_names(title, current, other):
     assert title_names(title) == (current, other)
+
+
+@pytest.mark.parametrize("query,expected", [
+    ("2707-9031", True), ("27079031", True), ("2707–9031", True), ("ISSN 2707 9031", True), ("ISSN 27079031", True),
+    ("2021-2026 2707-9031", True), ("1234-5678", False), ("127079031", False), ("Nature 2024", False), ("Nature", False),
+])
+def test_has_issn(query, expected):
+    assert has_issn(query) == expected
 
 
 LISTED = [
@@ -47,7 +56,8 @@ def test_find_journal(query, expected):
 
 
 @pytest.mark.db
-@pytest.mark.parametrize("q", ["Nature", "asdfgh qwerty", "Quantum Gastronomy Letters", "Mathematics", "Вестник"])
+@pytest.mark.parametrize("q", [
+    "Nature", "asdfgh qwerty", "Quantum Gastronomy Letters", "Mathematics", "Вестник", "«Тұран» университеті"])
 def test_status_rejects_a_name_outside_the_list(q):
     r = client.get("/api/status", params={"q": q}).json()
     assert (r["found"], r["recommended"]) == (False, False)
@@ -80,6 +90,7 @@ def test_status_does_not_answer_an_issn_from_titles(q):
     ("Қазақстан-Британ техникалық университетінің хабаршысы журналы", "2"),
     ("Academic Scientific Journal of Computer Science", "2"),
     ("Мемлекеттік басқару және мемлекеттік қызмет", "2"),
+    ("Eurasian scientific journal of law", "2"),
 ])
 def test_status_finds_journals_from_irregular_registry_cells(q, level):
     r = client.get("/api/status", params={"q": q}).json()
@@ -107,6 +118,7 @@ def test_every_listed_title_finds_a_journal_with_that_name():
     titles = {journal_id: title for journal_id, _, title in listed}
     kept = {j: t for j, t in titles.items() if not REMOVED.search(t)}
     assert (len(titles), len(kept)) == (243, 241)
+    assert set(SWAPPED_CELLS) <= set(kept.values())
     for title in kept.values():
         for name in title_names(title)[0]:
             assert name in title_names(titles[find_journal(listed, name)])[0]

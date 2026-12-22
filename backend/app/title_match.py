@@ -7,7 +7,7 @@ FORMER = re.compile(r"\(?\s*(?:бұрыңғы|бұрынғы) атауы\s*[:\-�
 REMOVED = re.compile(r"алынып тасталды", re.I)
 PARENTHESES = re.compile(r"\s*\(([^)]*)\)\s*$")
 SEPARATOR = re.compile(r"\s+[-–—]\s*|\s*/\s*|\s{2,}|(?<=сериясы)\s+(?=Вестник)")
-ISSN = re.compile(r"(?<!\d)(\d{4})\s?[-–—]\s?(\d{3}[\dXx])(?!\w)")
+ISSN = re.compile(r"(?<!\d)(?=(\d{4})\s?[-–—]?\s?(\d{3}[\dXx])(?!\w))")
 
 # Registry cells that no separator rule can split: cell start -> the names written inside it.
 MERGED_CELLS = {
@@ -22,6 +22,8 @@ MERGED_CELLS = {
     "Қазақстанның кен журналы. Горный журнал Казахстана": ("Қазақстанның кен журналы", "Горный журнал Казахстана"),
     "Мемлекеттік аудит-Государственный аудит": ("Мемлекеттік аудит", "Государственный аудит"),
 }
+# Rows whose title and publisher are swapped: cell -> the journal's title.
+SWAPPED_CELLS = {"«Тұран» университеті": "Eurasian scientific journal of law"}
 
 LISTED_SQL = """SELECT t.journal_id, s.list_level, t.title
                 FROM journal_titles t JOIN journal_status s USING (journal_id)
@@ -35,6 +37,8 @@ def title_names(title: str):
     """
     if REMOVED.search(title):
         return set(), set()
+    if title in SWAPPED_CELLS:
+        return {normalize(SWAPPED_CELLS[title])}, set()
     current, other = {normalize(title)}, set()
     for cell, names in MERGED_CELLS.items():
         if title.startswith(cell):
@@ -55,8 +59,7 @@ def title_names(title: str):
 
 
 def has_issn(query: str) -> bool:
-    found = ISSN.search(query)
-    return bool(parse_issn(query) or found and parse_issn("-".join(found.groups())))
+    return any(parse_issn(f"{a}-{b}") for a, b in ISSN.findall(query))
 
 
 def find_journal(listed, query: str):

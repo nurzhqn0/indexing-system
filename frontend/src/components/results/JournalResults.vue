@@ -2,6 +2,7 @@
 import { computed } from 'vue';
 import { UiCard, UiBadge } from '../ui/index.js';
 import { IconBookOpen, IconFileText } from '../icons/index.js';
+import { isRemoved } from '../../utils/searchEngine.js';
 
 const props = defineProps({
   t: { type: Object, required: true },
@@ -39,7 +40,7 @@ const scored = computed(() => props.items.some((j) => score(j))); // browsing th
           <td>
             <UiBadge tone="info"><template #icon><IconBookOpen :size="16" /></template>{{ t.jLevelN.replace('{n}', j.level) }}</UiBadge>
           </td>
-          <td><UiBadge tone="success">{{ t.jStatusActive }}</UiBadge></td>
+          <td><UiBadge :tone="isRemoved(j) ? 'warning' : 'success'">{{ isRemoved(j) ? t.jStatusRemoved : t.jStatusActive }}</UiBadge></td>
           <td>
             <UiBadge v-if="j.is_itcs"><template #icon><IconFileText :size="16" /></template>{{ t.jItcs }}</UiBadge>
             <template v-else><span class="visually-hidden">{{ t.jNotItcs }}</span><span aria-hidden="true">—</span></template>
@@ -60,7 +61,7 @@ const scored = computed(() => props.items.some((j) => score(j))); // browsing th
         <p class="jr__pub">{{ j.publisher }}</p>
         <div class="jr__badges">
           <UiBadge tone="info"><template #icon><IconBookOpen :size="16" /></template>{{ t.jLevelN.replace('{n}', j.level) }}</UiBadge>
-          <UiBadge tone="success">{{ t.jStatusActive }}</UiBadge>
+          <UiBadge :tone="isRemoved(j) ? 'warning' : 'success'">{{ isRemoved(j) ? t.jStatusRemoved : t.jStatusActive }}</UiBadge>
           <UiBadge v-if="j.is_itcs"><template #icon><IconFileText :size="16" /></template>{{ t.jItcs }}</UiBadge>
           <span v-if="score(j)" class="jr__score">{{ t.thScore }}: {{ score(j) }}</span>
         </div>

@@ -3,6 +3,7 @@ import { computed } from 'vue';
 import { UiModal, UiBadge, UiButton } from '../ui/index.js';
 import { IconBookOpen, IconFileText, IconCheck } from '../icons/index.js';
 import { safeUrl } from '../../utils/links.js';
+import { isRemoved } from '../../utils/searchEngine.js';
 
 const props = defineProps({
   t: { type: Object, required: true },
@@ -11,6 +12,7 @@ const props = defineProps({
 defineEmits(['close', 'check-status']);
 
 const dash = '—';
+const removed = computed(() => !!props.journal && isRemoved(props.journal));
 const website = computed(() => safeUrl(props.journal?.website));
 const issns = computed(() => (props.journal?.issns?.length ? props.journal.issns.join(' / ') : dash));
 </script>
@@ -20,7 +22,7 @@ const issns = computed(() => (props.journal?.issns?.length ? props.journal.issns
     <template v-if="journal">
       <p v-if="journal.alt_title" class="jm__alt">{{ journal.alt_title }}</p>
       <div class="jm__badges">
-        <UiBadge tone="success">{{ t.jStatusActive }}</UiBadge>
+        <UiBadge :tone="removed ? 'warning' : 'success'">{{ removed ? t.jStatusRemoved : t.jStatusActive }}</UiBadge>
         <UiBadge tone="info"><template #icon><IconBookOpen :size="16" /></template>{{ t.jLevelN.replace('{n}', journal.level) }}</UiBadge>
         <UiBadge v-if="journal.is_itcs"><template #icon><IconFileText :size="16" /></template>{{ t.jItcs }}</UiBadge>
       </div>
@@ -43,7 +45,7 @@ const issns = computed(() => (props.journal?.issns?.length ? props.journal.issns
 
       <h3 class="jm__h">{{ t.historyTitle }}</h3>
       <ol class="jm__timeline">
-        <li>
+        <li v-if="!removed">
           <IconCheck :size="16" class="jm__dot" />
           <div><strong>15.09.2026</strong><span>{{ t.tlEdition.replace('{level}', journal.level) }}</span></div>
         </li>

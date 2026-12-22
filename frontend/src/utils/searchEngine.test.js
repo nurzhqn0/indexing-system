@@ -48,18 +48,31 @@ describe('checkJournalStatus: found means the title is the listed one', () => {
   });
 });
 
+describe('ISSN and website', () => {
+  it('belong to one journal each: list numbers restart at every level', () => {
+    const withIssn = journals.filter((j) => j.issns.length);
+    expect(withIssn.length).toBe(4);
+    expect(withIssn.filter((j) => j.website === 'https://ejmca.enu.kz').map((j) => j.title))
+      .toEqual(['Eurasian Journal of Mathematical and Computer Applications']);
+  });
+});
+
+it('checkJournalStatus: punctuation alone suggests nothing', () => {
+  expect(checkJournalStatus('---')).toMatchObject({ found: false, suggestions: [] });
+});
+
 describe('checkJournalStatus: ISSN', () => {
   it('a known ISSN finds its journal, also with text around it', () => {
-    for (const q of ['2707-9031', 'ISSN 2707–9031', '1111-2222, eissn 2410-096x']) {
+    for (const q of ['2707-9031', 'ISSN 2707–9031', '1111-2222, eissn 2410-096x', '27079031', 'ISSN 2707 9031', '2019 2707-9031']) {
       expect(checkJournalStatus(q).found, q).toBe(true);
     }
   });
   it('an unknown ISSN is reported as one that cannot be checked', () => {
-    for (const q of ['1234-5678', 'ISSN 2616-7700', 'Gumilyov Journal of History 2616-770X']) {
+    for (const q of ['1234-5678', '26167182', 'ISSN 2616 7182', 'ISSN 2616-7700', 'Gumilyov Journal of History 2616-770X']) {
       expect(checkJournalStatus(q), q).toMatchObject({ found: false, issnUnknown: true, query: q });
     }
   });
   it('a title without an ISSN is not treated as one', () => {
-    expect(checkJournalStatus('Nature').issnUnknown).toBeFalsy();
+    for (const q of ['Nature', 'Nature 12345678', 'Nature 2023 2024']) expect(checkJournalStatus(q).issnUnknown, q).toBe(false);
   });
 });

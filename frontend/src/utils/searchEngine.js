@@ -1,23 +1,23 @@
 import rawJournals from '../data/fallback_registry.json';
 
-// Known enrichment data (ISSN, websites) from integration/enrichment
+// Known enrichment data (ISSN, websites) from integration/enrichment, by level/no: numbers restart at every level
 const ENRICHMENT = {
-  85: {
+  '2/85': {
     issns: ['2707-9031', '2707-904X'],
     website: 'https://journal.astanait.edu.kz/index.php/ojs/',
     languages: ['en', 'ru']
   },
-  13: {
+  '1/13': {
     issns: ['2307-308X', '2410-096X'],
     website: 'https://ejmca.enu.kz',
     languages: ['en']
   },
-  135: {
+  '2/135': {
     issns: ['2617-7404'],
     website: 'https://jpcsit.kaznu.kz',
     languages: ['en', 'kk', 'ru']
   },
-  139: {
+  '2/139': {
     issns: ['2411-6459'],
     website: 'https://ijict.iitu.edu.kz',
     languages: ['en']
@@ -66,6 +66,7 @@ export function trigramSimilarity(s1, s2) {
 }
 
 const REMOVED = /алынып тасталды/i; // the list keeps removed entries, marked in the title
+export const isRemoved = (journal) => REMOVED.test(journal.title);
 const isPhrase = (s) => normalize(s).includes(' ');
 
 // The names a journal is listed under: the title as written, the title without its former name, and each
@@ -82,7 +83,7 @@ function listedNames(title) {
 // Pre-process and index journals
 export const journals = rawJournals.map((j, index) => {
   const jid = j.journal_id || index + 1;
-  const enrichment = ENRICHMENT[j.no] || {};
+  const enrichment = ENRICHMENT[`${j.level}/${j.no}`] || {};
   const normTitle = normalize(j.title);
   const normPub = normalize(j.publisher);
   const normSub = normalize(j.subject);
@@ -276,8 +277,13 @@ export function searchClient(query, options = {}) {
   };
 }
 
-const ISSN = /(?<!\d)\d{4}[-\u2010-\u2015\u2212]\d{3}[\dX](?!\d)/gi;
+const ISSN = /(?<!\d)(?=(\d{4}\s?([-\u2010-\u2015\u2212]?)\s?\d{3}[\dX])(?!\w))/gi;
 const issnKey = (s) => s.replace(/[^\dX]/gi, '').toUpperCase();
+const checkDigitOk = (key) => [...key].reduce((sum, c, i) => sum + (c === 'X' ? 10 : Number(c)) * (8 - i), 0) % 11 === 0;
+// Without a dash, eight digits count as an ISSN only if the check digit is right.
+const issnsIn = (query) => [...query.matchAll(ISSN)]
+  .filter(([, text, dash]) => dash || checkDigitOk(issnKey(text)))
+  .map(([, text]) => issnKey(text));
 
 /**
  * Check recommended status for S3: found means an ISSN or a listed title matches, never a similarity score
@@ -287,7 +293,7 @@ export function checkJournalStatus(query) {
     return { found: false, recommended: false, error: 'Empty query' };
   }
 
-  const issns = (query.match(ISSN) || []).map(issnKey);
+  const issns = issnsIn(query);
   const asked = normalize(query);
   const top = issns.length
     ? journals.find(j => j.issns.some(issn => issns.includes(issnKey(issn))))
@@ -316,7 +322,7 @@ export function checkJournalStatus(query) {
     };
   }
 
-  const similar = issns.length ? [] : searchClient(query).items.filter(j => j.names.length);
+  const similar = issns.length || !asked ? [] : searchClient(query).items.filter(j => j.names.length);
   return {
     found: false,
     recommended: false,

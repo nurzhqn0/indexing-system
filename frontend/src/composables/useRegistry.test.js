@@ -206,12 +206,35 @@ describe('useRegistry', () => {
     }
   });
 
-  it('a status answer from the API shows its inclusion order', async () => {
+  it('a status answer from the API has the details its card shows', async () => {
+    const listed = searchClient('Gumilyov Journal of History').items[0];
     const order = '13.02.2026 ж. № 117 бұйрық';
-    apiGet.mockImplementation(async (path) => (path === '/health' ? { status: 'ok' } : { found: true, source: { order_ref: order } }));
+    apiGet.mockImplementation(async (path) => (path === '/health'
+      ? { status: 'ok' }
+      : { found: true, journal_id: listed.journal_id, title: listed.title, source: { order_ref: order } }));
     const r = useRegistry({ navigate: vi.fn() });
     await r.checkHealth();
     await r.applyRoute({ name: 'status', params: {}, query: { q: 'x' } });
-    expect(r.statusResult.value.order).toBe(order);
+    expect(r.statusResult.value).toMatchObject({ found: true, order, subject: listed.subject, inclusion: listed.inclusion, query: 'x' });
+  });
+
+  it('every page of the full journal list has journals', async () => {
+    apiGet.mockImplementation(async () => { throw new Error('offline'); });
+    const r = useRegistry({ navigate: vi.fn() });
+    await r.applyRoute({ name: 'journals', params: {}, query: {} });
+    const seen = new Set();
+    for (let page = 1; page <= r.totalPages.value; page++) {
+      r.handlePageChange(page);
+      r.displayedItems.value.forEach((j) => seen.add(j.journal_id));
+    }
+    expect(seen.size).toBe(r.totalResults.value);
+  });
+
+  it('a status answer goes away with its query (Back to the empty form)', async () => {
+    apiGet.mockImplementation(async () => { throw new Error('offline'); });
+    const r = useRegistry({ navigate: vi.fn() });
+    await r.applyRoute({ name: 'status', params: {}, query: { q: 'Nature' } });
+    await r.applyRoute({ name: 'status', params: {}, query: {} });
+    expect(r.statusResult.value).toBe(null);
   });
 });

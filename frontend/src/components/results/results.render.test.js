@@ -24,6 +24,19 @@ describe('journal results: score', () => {
   });
 });
 
+describe('a journal the list marks as removed', () => {
+  const removed = journals.filter((j) => /алынып тасталды/i.test(j.title));
+  it.each([true, false])('is shown as removed, not as in the list (table: %s)', async (table) => {
+    for (const lang of ['en', 'ru', 'kk']) {
+      const tr = translations[lang];
+      const out = await html(JournalResults, { t: tr, table, items: removed });
+      expect(tr.jStatusRemoved).toBeTruthy();
+      expect(out.split(tr.jStatusRemoved).length - 1).toBe(2);
+      expect(out).not.toContain(tr.jStatusActive);
+    }
+  });
+});
+
 describe('journal statistics', () => {
   it('a level bar is as wide as its share of all journals', async () => {
     const n = journals.filter((j) => String(j.level) === '2').length;

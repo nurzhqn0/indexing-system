@@ -58,7 +58,7 @@ Run each command in a separate terminal from the root.
 (cd frontend && npm run dev)
 ```
 
-Open [localhost:5173](http://localhost:5173). See the [frontend guide](frontend/README.md) for routes and tests. Deployment is manual and follows the [deployment guide](deploy/README.md).
+Open [localhost:5173](http://localhost:5173). See the [frontend guide](frontend/README.md) for routes and tests. The first deployment follows the [deployment guide](deploy/README.md). After that, [backend CD](deploy/CD.md) deploys each approved merge.
 
 ## Contributing
 

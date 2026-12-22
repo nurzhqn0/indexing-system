@@ -1,4 +1,5 @@
 name: deploy
+run-name: deploy ${{ github.event.workflow_run.head_sha }}
 
 on:
   workflow_run:
@@ -9,9 +10,34 @@ on:
 permissions: {}
 
 jobs:
-  deploy:
+  changes:
     # "push" keeps out pull requests from a fork whose branch is also named main.
     if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      backend: ${{ steps.diff.outputs.backend }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          fetch-depth: 0
+      - name: Compare with the last successful deploy run
+        id: diff
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          title=$(gh run list --workflow deploy.yml --status success --limit 1 --json displayTitle --jq '.[].displayTitle')
+          if bash deploy/backend_changed.sh "${title#deploy }" "$SHA"; then backend=true; else backend=false; fi
+          echo "$title -> $SHA: backend=$backend"
+          echo "backend=$backend" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: changes
+    if: needs.changes.outputs.backend == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     environment: production

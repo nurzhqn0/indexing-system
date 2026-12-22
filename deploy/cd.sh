@@ -31,7 +31,7 @@ deploy() {
   git rev-parse -q --verify "$good^{commit}" >/dev/null || die "the running image tag '$good' is not a commit"
   new=$(git rev-parse --short HEAD)
 
-  if git diff --quiet "$good" HEAD -- backend ':!backend/tests' deploy/docker-compose.prod.yml; then
+  if ! bash deploy/backend_changed.sh "$good" HEAD; then
     echo "deploy: backend unchanged since $good"
     GIT_SHA=$good "${COMPOSE[@]}" up -d --no-build --remove-orphans
     bash deploy/smoke.sh "$URL"
@@ -48,7 +48,8 @@ deploy() {
 
   mkdir -p ~/backups
   (umask 077; "${COMPOSE[@]}" exec -T db pg_dump -U registry -Fc registry \
-    > ~/backups/pre-deploy-"$(date +%Y%m%d-%H%M%S)-$good".dump)
+    > ~/backups/pre-deploy.partial)
+  mv ~/backups/pre-deploy.partial ~/backups/pre-deploy-"$(date +%Y%m%d-%H%M%S)-$good".dump
   "${COMPOSE[@]}" run --rm -T --no-deps qazcite-api python -m app.migrate
 
   echo "$good" > "$GOOD_FILE"
@@ -60,7 +61,7 @@ deploy() {
     echo "deploy: $new failed, going back to $good" >&2
     git show "$good:deploy/docker-compose.prod.yml" \
       | GIT_SHA=$good docker compose --project-directory deploy -f - up -d --no-build --remove-orphans
-    bash deploy/smoke.sh "$URL" || die "the rollback to $good also fails the smoke test"
+    bash <(git show "$good:deploy/smoke.sh") "$URL" || die "the rollback to $good also fails the smoke test"
     die "$new was rolled back, $good is live"
   fi
 

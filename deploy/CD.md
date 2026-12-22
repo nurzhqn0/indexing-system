@@ -1,12 +1,12 @@
 # Backend CD
 
-This page sets up continuous deployment of the backend. After Parts 1 to 4, a merge to `main` deploys to the VPS when the `gate` workflow is green and you approve the run. The frontend is not covered here. See Part 4 of `deploy/README.md`.
+This page sets up continuous deployment of the backend. After Parts 1 to 4, a merge to `main` deploys to the VPS when the `gate` workflow is green. No approval is needed. The frontend is not covered here. See Part 4 of `deploy/README.md`.
 
 ```
-merge to main -> gate (green) -> backend changed? -> deploy waits for your approval -> SSH to the VPS -> deploy/cd.sh
+merge to main -> gate (green) -> backend changed? -> SSH to the VPS -> deploy/cd.sh
 ```
 
-The workflow is `.github/workflows/deploy.yml`. It asks for approval only if the backend changed since the last successful deploy. `deploy/backend_changed.sh` defines which files count. A revert counts as a change too. Vercel deploys the frontend on its own, without an approval. [`deploy/cd.sh`](cd.sh) runs on the VPS and does these steps:
+The workflow is `.github/workflows/deploy.yml`. It deploys only if the backend changed since the last successful deploy. `deploy/backend_changed.sh` defines which files count. A revert counts as a change too. Vercel deploys the frontend on its own. [`deploy/cd.sh`](cd.sh) runs on the VPS and does these steps:
 
 1. It accepts only a full commit SHA that is on `main`. It refuses if the VPS is already at a newer commit, or if `backend/` or `deploy/` has local edits.
 2. If the backend did not change since the last good deploy, it makes sure that version is running, runs the smoke test and stops.
@@ -68,17 +68,16 @@ GitHub runners have no fixed IP address, so the SSH port must accept connections
 
 ## Part 3. Create the GitHub environment and secrets
 
-The secrets live in an environment named `production`. Only a job from `main` that you approved can read them. KinKazuo has write access to the repo, so without the approval their merges would deploy too.
+The secrets live in an environment named `production`. Only a job from `main` can read them. Every backend merge to `main` deploys, whoever merges it.
 
-1. **[laptop]** Create the environment with you as the reviewer, and allow only `main`.
+1. **[laptop]** Create the environment and allow only `main`.
    ```bash
    gh api -X PUT repos/nurzhqn0/indexing-system/environments/production --input - <<JSON
-   {"reviewers":[{"type":"User","id":$(gh api user --jq .id)}],
-    "deployment_branch_policy":{"protected_branches":false,"custom_branch_policies":true}}
+   {"deployment_branch_policy":{"protected_branches":false,"custom_branch_policies":true}}
    JSON
    gh api -X POST repos/nurzhqn0/indexing-system/environments/production/deployment-branch-policies -f name=main
    ```
-   Check it in **Settings > Environments > production**. You must see your name under **Required reviewers** and `main` under **Deployment branches and tags**. Leave **Prevent self-review** off, or you can't approve your own merges.
+   Check it in **Settings > Environments > production**. You must see `main` under **Deployment branches and tags**. To approve each deploy yourself, for example before a demo, turn on **Required reviewers** there and add your name. If you turn it off later, GitHub cancels the runs that are waiting. Re-run them.
 
 2. **[laptop]** Print the host key that your Mac already trusts for the VPS.
    ```bash
@@ -97,7 +96,7 @@ The secrets live in an environment named `production`. Only a job from `main` th
 
 ## Part 4. First deploy
 
-1. Finish Parts 1 to 3, then merge the PR that adds `deploy.yml`. If the `production` environment does not exist at that point, GitHub creates one without the approval rule. When `gate` is green on `main`, a `deploy` run appears in the **Actions** tab with the status **Waiting**. Don't approve it yet.
+1. Finish Parts 1 to 3, then merge the PR that adds `deploy.yml`. The first `deploy` run fails with `No such file or directory`, because the script is not on the VPS yet.
 
 2. **[vps]** Get the script and run it once by hand, so that you watch the first deploy yourself.
    ```bash
@@ -112,7 +111,7 @@ The secrets live in an environment named `production`. Only a job from `main` th
    ssh -i ~/.ssh/qazcite_cd -o IdentitiesOnly=yes myrzanizimbetov@<vps-ip> whoami
    ```
 
-4. In the **Actions** tab, open the waiting run, choose **Review deployments**, select `production`, and approve. The run must turn green with `backend unchanged` and three PASS lines in its log.
+4. In the **Actions** tab, open the failed run and choose **Re-run jobs**. The run must turn green with `backend unchanged` and three PASS lines in its log.
 
 5. Open `https://habitflow.devhouse.kz` and `https://muallim.nurzhqn.com` once to confirm that they still load.
 
@@ -123,10 +122,10 @@ The secrets live in an environment named `production`. Only a job from `main` th
 
 ## Daily use
 
-- **Deploy.** Merge, wait for the green gate, then approve the run. A run that you never approve does nothing, and the next run includes its changes. If the backend did not change, the run turns green without a deploy.
-- **A change to both parts.** The frontend can go live before you approve the backend. If the frontend needs a new API, merge and deploy the backend PR first.
+- **Deploy.** Merge. When the gate is green, the deploy starts. If it fails, the last good version stays live, and the next run includes the changes. If the backend did not change, the run turns green without a deploy.
+- **A change to both parts.** The frontend can go live before the backend. If the frontend needs a new API, merge and deploy the backend PR first.
 - **A change to `cd.sh` or `smoke.sh`.** It reaches the VPS with the next backend deploy. A new `cd.sh` takes effect in the deploy after that one.
-- **Several merges in a row.** Approve only the newest run and reject the older ones. After the newest one is deployed, the script refuses the older ones.
+- **Several merges in a row.** The newest run deploys all of them. If an older run reaches the server later, the script refuses it and that run turns red. You can ignore it.
 - **Retry.** Open the failed run and choose **Re-run jobs**. A second run of the same commit is safe.
 - **A new value in `deploy/.env`.** The next backend deploy applies it. To apply it now, run this **[vps]**: `GIT_SHA=<tag that docker ps shows> docker compose -f deploy/docker-compose.prod.yml up -d --no-build`.
 - **Schema changes.** The rollback restores the code, not the database. Write migrations that the previous version can still run with, such as a new nullable column. Drop old columns in a later PR.
@@ -138,9 +137,10 @@ Use this when the smoke test passed but the new version is wrong. **[vps]**
 ```bash
 cd /var/www/indexing-system
 GIT_SHA=$(cat .prev_sha) docker compose -f deploy/docker-compose.prod.yml up -d --no-build qazcite-api
+cp .prev_sha .git/cd-good
 bash deploy/smoke.sh https://qazcite.nurzhqn.com
 ```
-Then revert the bad commit on `main` before you approve another deploy. The next approved run deploys the newest `main`, so it brings the bad version back if the commit is still there.
+The `cp` line makes this version the one that a failed deploy returns to. Then revert the bad commit on `main` before you merge anything else. The next backend deploy uses the newest `main`, so it brings the bad version back if the commit is still there.
 
 To restore data after a bad migration, pick the dump from before that deploy. This command replaces the live data.
 ```bash
@@ -162,7 +162,7 @@ docker compose -f deploy/docker-compose.prod.yml exec -T db \
 | `Connection timed out` | The firewall blocks GitHub. Open the SSH port |
 | `Not possible to fast-forward` or `would be overwritten by merge` | Someone changed files on the VPS. Run `git status` there |
 | `only N GB free, not building` | `docker system df` shows what uses the disk. Check with your other apps before you prune anything |
-| `already at a newer commit` | You approved an older run. Approve the newest one |
+| `already at a newer commit` | An older run came after a newer deploy. Ignore it |
 | `has local edits on the VPS` | Run `git status` in `/var/www/indexing-system` and undo the edits |
 | `was rolled back` | The old version is live. Read the logs on the VPS with `docker compose -f deploy/docker-compose.prod.yml logs --tail 100 qazcite-api`. After a rollback this shows the old container, so to see the error run `bash deploy/cd.sh <sha>` on the VPS and read the logs from a second terminal |
 | The run never appears | The `gate` run on `main` was cancelled or failed. A newer push cancels the older gate, and the newer run deploys both |

@@ -24,7 +24,7 @@ deploy() {
   git merge-base --is-ancestor "$sha" origin/main || die "$sha is not on main"
   [ "$(git branch --show-current)" = main ] || die "the VPS checkout is not on main"
   git merge -q --ff-only "$sha"
-  [ "$(git rev-parse HEAD)" = "$sha" ] || die "the VPS is already at a newer commit, approve the newest run"
+  [ "$(git rev-parse HEAD)" = "$sha" ] || die "the VPS is already at a newer commit"
   [ -z "$(git status --porcelain -- backend deploy)" ] || die "backend/ or deploy/ has local edits on the VPS"
 
   good=$(last_good)

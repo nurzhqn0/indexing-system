@@ -54,7 +54,7 @@ Never: push to `main` directly, force-push, skip hooks, merge on a failing check
 
 ## Deploy
 Backend: the user's own VPS behind the shared nginx container `habit-tracker-nginx-1`, `qazcite.nurzhqn.com`. Frontend: Vercel, rewrites in `frontend/vercel.json`. Runbook: `deploy/README.md`; stage `docs/stages/D1.md`.
-- A merge to `main` starts the `deploy` workflow after the gate is green. It waits until the user approves the `production` environment, then runs `deploy/cd.sh` on the VPS (`deploy/CD.md`). Never approve it for the user. The user runs every other VPS step by hand. Give the commands, don't run them on the server.
+- A merge to `main` deploys: after the gate is green, the `deploy` workflow runs `deploy/cd.sh` on the VPS if the backend changed (`deploy/CD.md`). There is no approval step, so a backend merge goes live. The user runs every other VPS step by hand. Give the commands, don't run them on the server.
 - Never restart or edit the other apps' containers on that VPS.
 - API daily caps: `backend/app/ratelimit.py` (env `LIMIT_READ_PER_DAY`, `LIMIT_ASK_PER_DAY`, `LIMIT_ASK_GLOBAL_PER_DAY`). In-process counters: one uvicorn worker, reset on restart. `/health` is exempt.
 

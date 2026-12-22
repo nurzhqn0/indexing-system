@@ -5,6 +5,7 @@ import { IconExternalLink, IconChevronDown } from '../icons/index.js';
 import { doiUrl } from '../../utils/links.js';
 import { buildHash } from '../../utils/hashRoute.js';
 import { whyEntries } from '../../utils/rankWhy.js';
+import { langName } from '../../utils/lang.js';
 
 const props = defineProps({
   t: { type: Object, required: true },
@@ -17,12 +18,7 @@ const props = defineProps({
 const doi = computed(() => doiUrl(props.article.doi));
 // The API can return the same keyword once per language; show each once, at most 5.
 const keywords = computed(() => [...new Set(props.article.keywords || [])].slice(0, 5));
-const LANG_KEYS = { en: 'langEn', ru: 'langRu', kk: 'langKk' };
-const lang = computed(() => {
-  const code = props.article.title_lang;
-  if (!code) return '';
-  return props.t[LANG_KEYS[code]] || String(code).toUpperCase();
-});
+const lang = computed(() => (props.article.title_lang ? langName(props.t, props.article.title_lang) : ''));
 const why = computed(() => (props.mode === 'simple' ? whyEntries(props.article.ranks) : []));
 const hasWhy = computed(() => props.mode === 'simple' && (why.value.length > 0 || props.article.score != null));
 

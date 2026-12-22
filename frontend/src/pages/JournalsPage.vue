@@ -37,7 +37,7 @@ const SUBJECTS = [
 ];
 const METHOD_KEYS = { hybrid: 'methodHybrid', fts: 'methodFts', trgm: 'methodTrgm', vector: 'methodVector', ilike: 'methodIlike' };
 
-const table = useMediaQuery('(min-width: 64rem)');
+const table = useMediaQuery('(min-width: 75rem)');
 const slow = useDelayedFlag(computed(() => props.loading), 300);
 const skeleton = computed(() => props.loading && slow.value);
 const resultKey = ref(0);

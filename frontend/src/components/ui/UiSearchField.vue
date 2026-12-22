@@ -79,7 +79,7 @@ function clear() {
       </button>
     </div>
     <UiButton class="ui-search__submit" variant="primary" :loading="loading" :disabled="disabled" @click="submit">
-      <template #iconLeft><IconSearch :size="20" /></template>
+      <template #iconLeft><slot name="submit-icon"><IconSearch :size="20" /></slot></template>
       <span class="ui-search__submit-text">{{ submitLabel }}</span>
     </UiButton>
   </div>

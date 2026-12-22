@@ -14,9 +14,10 @@ import { apiGet } from '../utils/api.js';
 import { errorText } from '../utils/errors.js';
 import { caretLine, addFacet, FIELD_CODES, EXAMPLE_QUERIES } from '../utils/queryHelp.js';
 import { QUERY_TEMPLATES, insertAtCaret } from '../utils/queryBuilder.js';
-import { articleActiveFilters, facetFilters, removeClause } from '../utils/resultFilters.js';
+import { articleActiveFilters, facetFilters, hasFacetValues, removeClause } from '../utils/resultFilters.js';
 import { highlightTerms } from '../utils/queryTerms.js';
 import { HOME_EXAMPLES } from '../utils/demoInputs.js';
+import { langName } from '../utils/lang.js';
 import { useDelayedFlag } from '../composables/useDelayedFlag.js';
 
 const props = defineProps({
@@ -171,7 +172,10 @@ onBeforeUnmount(() => ctl && ctl.abort());
 // ---- active filter chips ------------------------------------------------------------------------------
 const filters = computed(() =>
   articleActiveFilters(props.query).map((f) => {
-    const value = f.kind === 'source' ? f.value.toUpperCase() : f.kind === 'method' ? props.t[`mp_${f.value}`] || f.value : f.value;
+    const value = f.kind === 'source' ? f.value.toUpperCase()
+      : f.kind === 'lang' ? langName(props.t, f.value)
+      : f.kind === 'method' ? props.t[`mp_${f.value}`] || f.value
+      : f.value;
     const title = { year: props.t.artFacetYear, source: props.t.artFacetSource, lang: props.t.artFacetLang, method: props.t.artMethodLabel }[f.kind];
     return { ...f, label: `${title}: ${value}` };
   }),
@@ -191,7 +195,7 @@ function clearFilters() {
   qInput.value = next;
   return go({ q: next, page: 1 });
 }
-const hasFacets = computed(() => mode.value === 'advanced' && !!data.value?.facets);
+const hasFacets = computed(() => mode.value === 'advanced' && hasFacetValues(data.value?.facets));
 
 // ---- query builder: insert a template at the caret and keep the focus in the field ----------------------------
 async function insertTemplate(template) {

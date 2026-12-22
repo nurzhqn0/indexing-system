@@ -2,6 +2,7 @@
 import { computed } from 'vue';
 import { UiChip } from '../ui/index.js';
 import { IconCheck, IconChevronDown } from '../icons/index.js';
+import { langName } from '../../utils/lang.js';
 
 // Facet groups (year, source, language) as toggle chips with counts. `selected` is a Set of "kind:value" ids;
 // the page decides when a toggle takes effect (live on desktop, on Apply in the sheet).
@@ -17,7 +18,7 @@ const groups = computed(() => {
   return [
     { kind: 'year', title: props.t.artFacetYear, items: (f.year || []).filter((x) => x.value !== null).map((x) => ({ value: String(x.value), label: String(x.value), count: x.count })) },
     { kind: 'source', title: props.t.artFacetSource, items: (f.source || []).map((x) => ({ value: x.source_key, label: x.source_key.toUpperCase(), count: x.count, sub: x.journal })) },
-    { kind: 'lang', title: props.t.artFacetLang, items: (f.lang || []).filter((x) => x.value !== null).map((x) => ({ value: String(x.value), label: String(x.value), count: x.count })) },
+    { kind: 'lang', title: props.t.artFacetLang, items: (f.lang || []).filter((x) => x.value !== null).map((x) => ({ value: String(x.value), label: langName(props.t, x.value), count: x.count })) },
   ].filter((g) => g.items.length);
 });
 const id = (g, it) => `${g.kind}:${it.value}`;

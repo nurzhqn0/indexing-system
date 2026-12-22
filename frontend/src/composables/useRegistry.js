@@ -112,6 +112,9 @@ export function useRegistry({ navigate }) {
         if (params.itCsOnly) {
           filtered = filtered.filter(j => j.is_itcs);
         }
+        if (params.subject !== 'all') {
+          filtered = filtered.filter(j => j.subject?.toLowerCase().includes(params.subject.toLowerCase()));
+        }
 
         searchResults.value = filtered;
         totalResults.value = filtered.length;
@@ -127,7 +130,7 @@ export function useRegistry({ navigate }) {
         itCsOnly: params.itCsOnly,
         subject: params.subject,
         page: 1,
-        pageSize: 50
+        pageSize: allJournals.length
       });
 
       searchResults.value = clientRes.items;
@@ -141,7 +144,7 @@ export function useRegistry({ navigate }) {
         itCsOnly: params.itCsOnly,
         subject: params.subject,
         page: 1,
-        pageSize: 50
+        pageSize: allJournals.length
       });
       searchResults.value = clientRes.items;
       totalResults.value = clientRes.total;
@@ -158,7 +161,8 @@ export function useRegistry({ navigate }) {
     try {
       if (apiConnected.value) {
         const data = await apiGet('/api/status', { q: query }, { timeoutMs: 30000 });
-        statusResult.value = { ...data, query };
+        const listed = allJournals.find(j => j.journal_id === data.journal_id);
+        statusResult.value = { ...listed, ...data, order: data.source?.order_ref, query };
         statusLoading.value = false;
         return;
       }
@@ -212,8 +216,10 @@ export function useRegistry({ navigate }) {
 
   // Called for every published route: journals and status (with q) run their request.
   function applyRoute(route) {
+    selectedJournal.value = null;
     if (route.name === 'journals') return performSearch(paramsFromQuery(route.query));
     if (route.name === 'status' && route.query.q) return performStatusCheck(route.query.q);
+    statusResult.value = null;
     return undefined;
   }
 

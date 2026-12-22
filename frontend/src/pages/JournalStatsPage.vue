@@ -41,7 +41,7 @@ const cards = computed(() => [
       <ul class="st__bars">
         <li v-for="l in stats.levels" :key="l.level" class="st__bar">
           <span class="st__bar-label">{{ t.jLevelN.replace('{n}', l.level) }}</span>
-          <span class="st__track" aria-hidden="true"><span class="st__fill" :style="{ width: `${(l.count / stats.max) * 100}%` }" /></span>
+          <span class="st__track" aria-hidden="true"><span class="st__fill" :style="{ width: `${l.share * 100}%` }" /></span>
           <span class="st__bar-value">{{ t.statsBarValue.replace('{count}', l.count).replace('{total}', stats.total) }}</span>
         </li>
       </ul>
@@ -58,7 +58,6 @@ const cards = computed(() => [
   flex-direction: column;
   gap: var(--space-5);
   max-width: var(--content-max);
-  margin: 0 auto;
 }
 .st :deep(.intro) {
   margin-bottom: 0;

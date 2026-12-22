@@ -149,7 +149,7 @@ onBeforeUnmount(unlockScroll);
   align-items: flex-start;
   justify-content: space-between;
   gap: var(--space-3);
-  padding: var(--space-5) var(--space-6) var(--space-3);
+  padding: var(--space-5) var(--space-6) var(--space-2);
 }
 .ui-modal__title {
   margin: 0;
@@ -189,7 +189,7 @@ onBeforeUnmount(unlockScroll);
 }
 .ui-modal__body {
   flex: 1;
-  padding: 0 var(--space-6) var(--space-5);
+  padding: var(--space-1) var(--space-6) var(--space-5); /* room for the first control's focus ring */
   overflow-y: auto;
 }
 .ui-modal__footer {

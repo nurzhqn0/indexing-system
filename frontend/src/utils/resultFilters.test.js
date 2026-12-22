@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { removeClause, facetFilters, articleActiveFilters, journalActiveFilters, clearJournalFilter } from './resultFilters.js';
+import { removeClause, facetFilters, articleActiveFilters, journalActiveFilters, clearJournalFilter, hasFacetValues } from './resultFilters.js';
 import { addFacet } from './queryHelp.js';
 
 describe('removeClause', () => {
@@ -66,3 +66,15 @@ describe('journal filters', () => {
     expect(clearJournalFilter(p)).toEqual({ q: 'x', level: 'all', subject: 'all', method: 'hybrid', itCsOnly: false });
   });
 });
+
+describe('hasFacetValues', () => {
+  it('is false when the response has only empty groups', () => {
+    expect(hasFacetValues({ year: [], source: [], lang: [] })).toBe(false);
+    expect(hasFacetValues({ year: [{ value: null, count: 1 }] })).toBe(false);
+    expect(hasFacetValues(undefined)).toBe(false);
+  });
+  it('is true when any group has something to pick', () => {
+    expect(hasFacetValues({ year: [], source: [{ source_key: 'enu', count: 2 }], lang: [] })).toBe(true);
+  });
+});
+

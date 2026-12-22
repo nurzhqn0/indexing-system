@@ -68,6 +68,6 @@ export const ADVANCED_EXAMPLES = [
   'LANGUAGE(kk) AND PUBYEAR > 2022',
 ];
 
-// Sample inputs of the status check: an ISSN, a registry title and a journal that is not in the list.
+// Sample inputs of the status check: a registry title and a journal that is not in the list.
 // The whole text must be absent from the eval inputs (queries, pools, labels); registry_dump.json lists every registry title by design.
-export const STATUS_SAMPLES = ['2707-9031', 'Gumilyov Journal of History', 'Quantum Gastronomy Letters'];
+export const STATUS_SAMPLES = ['Gumilyov Journal of History', 'Quantum Gastronomy Letters'];

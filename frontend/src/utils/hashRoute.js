@@ -6,7 +6,7 @@ import { HOME_SCOPES, DEFAULT_SCOPE } from './homeScopes.js';
 // #/journals/stats. Old links #/search #/status #/registry parse to journals/status/stats.
 const ALIASES = { search: ['journals'], status: ['journals', 'status'], registry: ['journals', 'stats'] };
 export const JOURNAL_METHODS = ['hybrid', 'fts', 'trgm', 'vector', 'ilike'];
-export const JOURNAL_LEVELS = ['1', '2', '3'];
+export const JOURNAL_LEVELS = ['1', '2', '3', '4'];
 export const JOURNAL_SUBJECTS = ['компьютер', 'математик', 'биолог', 'химия', 'экономик', 'тарих', 'заң', 'техник'];
 const MODES = ['simple', 'advanced'];
 const METHODS = ['B0', 'M1', 'M2', 'M3e', 'M3g', 'H', 'He', 'Hg', 'H4'];

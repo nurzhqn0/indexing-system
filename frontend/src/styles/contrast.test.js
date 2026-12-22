@@ -57,13 +57,14 @@ const TEXT = [
   ['link', 'bg'], ['link', 'surface'],
   ['placeholder', 'bg'], ['placeholder', 'surface'],
   ['on-primary', 'primary-hover'], ['on-primary', 'primary-active'],
+  ['on-header', 'header'], ['on-header', 'header-hover'], ['on-header', 'header-active'],
   ['on-accent', 'accent-hover'], ['on-accent', 'accent-active'],
   ['success-fg', 'success-bg'], ['warning-fg', 'warning-bg'], ['danger-fg', 'danger-bg'],
   // U1 components: danger hover fill, secondary button on hover fill, error text on surface
   ['on-danger', 'danger-fg'], ['primary', 'surface-2'], ['danger-fg', 'surface'], ['bg', 'fg'],
 ];
 const UI = [
-  ['focus', 'bg'], ['focus', 'surface'], ['focus-on-primary', 'primary'],
+  ['focus', 'bg'], ['focus', 'surface'], ['focus-on-primary', 'primary'], ['focus-on-header', 'header'],
   ['border-strong', 'bg'], ['border-strong', 'surface'], ['border-strong', 'surface-2'],
   ['disabled-fg', 'disabled-bg'], ['primary', 'bg'], ['primary', 'surface'],
   ['success', 'surface'], ['warning', 'surface'], ['danger', 'surface'],

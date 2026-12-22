@@ -10,6 +10,5 @@ export function computeRegistryStats(journals) {
     total: list.length,
     itcs: list.filter((j) => j.is_itcs).length,
     levels,
-    max: levels.reduce((m, l) => Math.max(m, l.count), 0),
   };
 }

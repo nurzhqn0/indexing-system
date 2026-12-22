@@ -30,7 +30,7 @@ Source of truth: `frontend/src/styles/tokens.css` (primitives -> semantic -> com
 | `--color-border-strong` | `#64748B` | `#6A92BD` | boundaries of form controls and other UI that must be seen (>= 3:1, WCAG 1.4.11) |
 | `--color-placeholder` | `#64748B` | `#94A3B8` | placeholder text (>= 4.5:1 on bg and surface; never the only label) |
 | `--color-disabled-fg` / `--color-disabled-bg` | `#64748B` / `#E2E8F0` | `#94A3B8` / `#152B47` | disabled controls; WCAG exempts disabled text, but kept >= 3:1 so it stays readable |
-| `--color-primary` / `--color-on-primary` | `#1E3A5F` / `#FFFFFF` | `#8FAED0` / `#0A1626` | primary fills, header |
+| `--color-primary` / `--color-on-primary` | `#1E3A5F` / `#FFFFFF` | `#8FAED0` / `#0A1626` | primary fills |
 | `--color-primary-hover` / `-active` | `#152B47` / `#0E1E33` | `#B7CBE3` / `#DCE6F2` | hover and pressed fills; `on-primary` text stays >= 4.5:1 |
 | `--color-link` | `#2563EB` | `#93C5FD` | links, secondary actions |
 | `--color-accent` / `--color-on-accent` | `#A16207` / `#FFFFFF` | `#FACC15` / `#0A1626` | the single main action per screen |
@@ -39,7 +39,10 @@ Source of truth: `frontend/src/styles/tokens.css` (primitives -> semantic -> com
 | `--color-warning`, `-fg`, `-bg` | `#C2410C`, `#9A3412`, `#FFEDD5` | `#FB923C`, `#FDBA74`, `#431407` | status (orange, deliberately not the accent hue) |
 | `--color-danger`, `-on-danger`, `-fg`, `-bg` | `#DC2626`, `#FFFFFF`, `#B91C1C`, `#FEF2F2` | `#F87171`, `#0A1626`, `#FCA5A5`, `#450A0A` | errors, destructive |
 | `--color-focus` | `#2563EB` | `#93C5FD` | focus ring (>= 3:1 on bg and surface) |
-| `--color-focus-on-primary` | `#FFFFFF` | `#0A1626` | focus ring for controls inside primary-filled areas such as the header (>= 3:1 on `--color-primary`) |
+| `--color-focus-on-primary` | `#FFFFFF` | `#0A1626` | focus ring for controls inside primary-filled areas (>= 3:1 on `--color-primary`) |
+| `--color-header` / `--color-on-header` | `#1E3A5F` / `#FFFFFF` | `#152B47` / `#F8FAFC` | header band: primary in light, a surface in dark so it is not the brightest area |
+| `--color-header-hover` / `-active` | `#152B47` / `#0E1E33` | `#1E3A5F` / `#2C527F` | hover and current item in the header; `on-header` text stays >= 4.5:1 |
+| `--color-focus-on-header` | `#FFFFFF` | `#93C5FD` | focus ring in the header (>= 3:1 on `--color-header`) |
 | `--color-overlay` | `rgb(15 23 42 / .5)` | `rgb(2 6 23 / .7)` | modal / drawer backdrop |
 
 Rules: use `--color-border-strong` (not `--color-border`) for any control boundary. `-fg` is for text on the matching `-bg`; the plain status colour is for icons and fills. Text pairs >= 4.5:1, UI pairs >= 3:1.
@@ -235,7 +238,7 @@ All components live in `src/components/ui/` (import from `index.js`), use scoped
 ## U2 shell
 
 - `index.html` has `class="ds"`, an inline script that applies `kzss.theme` (light|dark) and `kzss.lang` before first paint, preloads for `Inter-latin` and `Inter-cyrillic`, and light/dark `theme-color` metas.
-- Shell in `src/components/shell/`: `AppShell` (skip link, sticky `AppHeader`, `<main id="main" tabindex="-1">`, `AppFooter`). Controls placed directly on the primary band get `--focus-ring` / `--ui-focus` set to `--color-focus-on-primary`; controls on a surface fill (segmented groups, the search box) keep the normal ring.
+- Shell in `src/components/shell/`: `AppShell` (skip link, sticky `AppHeader`, `<main id="main" tabindex="-1">`, `AppFooter`). Controls placed directly on the header band get `--focus-ring` / `--ui-focus` set to `--color-focus-on-header`; controls on a surface fill (segmented groups, the search box) keep the normal ring.
 - Language switch is `UiSegmented` without `fill`.
 - **Header search** appears only on the article, author and stats pages (every other page has its own search box; the home page has the hero). Its visible text is a real `<label for="hdr-q">` (the drawer copy uses `for="drawer-q"`); the field placeholder repeats it. The label is visible from `85rem`, screen-reader-only between `72rem` and `85rem`.
 - **Breakpoints:** below `72rem` the header is brand + menu button and the nav, language, theme, status and search live in a bottom-sheet drawer (`UiModal`). From `72rem` it is one row: brand, nav (text only), optional search, tools. Nav icons return at `100rem` only on pages without the header search; with the search shown the wordmark is the logo alone between `72rem` and `80rem` (its name stays for screen readers). Measured (U3): the search input is at least 200px wide at 1152, 1280, 1440 and 1920 in en/ru/kk, always one row.
@@ -260,7 +263,7 @@ Pages in `src/pages/` (`ArticlesPage`, `JournalsPage`, `JournalStatusPage`, `Jou
 
 - **Layout:** h1, search block, active-filter chips, toolbar (count, sort/export), body. From `64rem` the filters are a 280px sticky sidebar and apply live; below it a "Filters" button (with a count badge) opens a `UiModal placement="bottom"` sheet whose filters apply on "Apply" (the page keeps a draft and resets it each time the sheet opens). Simple article search has no facets, so no filter panel.
 - **Articles:** `UiSegmented` Simple | Advanced; simple has "Search options" (method with plain-word labels `mp_*`, result count); advanced has a monospace field, a query-builder chip row (inserts at the caret, focus stays in the field, `mousedown` is not allowed to steal it), a help disclosure and sort. Syntax errors are inline (`UiField` error with `role="alert"`, the caret block is part of `aria-describedby`). Facets are toggle chips (`UiChip` gained an optional `pressed` prop = `aria-pressed`); a selected facet is an `AND` clause in the query and shows as a removable chip. Cards: serif title with `UiHighlight`, authors, journal, year, language badge, DOI, up to 5 keyword chips (links to a quoted search), "Why this result" disclosure (simple mode).
-- **Journals:** a real `<table>` with caption from `64rem`, cards below; row click or Enter on the title button opens the modal. Status page: callout (`UiAlert`) plus journal card or suggestions. Stats: counts and level bars computed from the registry list (`computeRegistryStats`), each bar has a text label and value.
+- **Journals:** a real `<table>` with caption from `75rem`, cards below; row click or Enter on the title button opens the modal. Status page: callout (`UiAlert`) plus journal card or suggestions. Stats: counts and level bars computed from the registry list (`computeRegistryStats`), each bar has a text label and value.
 - **Examples** used by these pages live in `utils/demoInputs.js` (`ADVANCED_EXAMPLES`, `STATUS_SAMPLES`; home examples are reused) and are checked by `noEvalNames.test.js`.
 - The legacy section components and their CSS are gone.
 

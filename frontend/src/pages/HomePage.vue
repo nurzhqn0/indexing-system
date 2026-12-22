@@ -76,7 +76,9 @@ const cards = [
             :clear-label="t.clearBtn"
             :submit-label="t[def.submit]"
             @submit="submit"
-          />
+          >
+            <template v-if="scope === 'ask'" #submit-icon><IconSparkles :size="20" /></template>
+          </UiSearchField>
         </UiField>
         <p class="home__langhint">{{ t.homeLangHint }}</p>
         <div class="home__examples">

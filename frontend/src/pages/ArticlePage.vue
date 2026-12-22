@@ -14,6 +14,7 @@ import { decodeEntities, paragraphs } from '../utils/articleText.js';
 import { formatCitation } from '../utils/citation.js';
 import { copyText } from '../utils/clipboard.js';
 import { canGoBack } from '../utils/backNav.js';
+import { langName } from '../utils/lang.js';
 
 const props = defineProps({
   t: { type: Object, required: true },
@@ -22,7 +23,6 @@ const props = defineProps({
 });
 
 const emit = defineEmits(['title']);
-const LANG_KEYS = { en: 'langEn', ru: 'langRu', kk: 'langKk' };
 const COPIED_MS = 2000;
 
 const picked = ref(null);
@@ -52,9 +52,8 @@ const lang = computed(() => {
   if (langs.value.includes(article.value?.primary_lang)) return article.value.primary_lang;
   return langs.value[0];
 });
-const langName = (code) => props.t[LANG_KEYS[code]] || String(code).toUpperCase();
 const langModel = computed({ get: () => lang.value, set: (v) => (picked.value = v) });
-const langOptions = computed(() => langs.value.map((code) => ({ value: code, label: langName(code) })));
+const langOptions = computed(() => langs.value.map((code) => ({ value: code, label: langName(props.t, code) })));
 
 // A title in the chosen language, else the primary language's, else any: never an empty heading when some title exists.
 const titleLang = computed(() => {
@@ -184,7 +183,7 @@ onBeforeUnmount(() => {
           <div v-if="article.year" class="ar__row"><dt>{{ t.artYear }}</dt><dd>{{ article.year }}</dd></div>
           <div v-if="article.volume" class="ar__row"><dt>{{ t.artVolume }}</dt><dd>{{ article.volume }}</dd></div>
           <div v-if="article.issue" class="ar__row"><dt>{{ t.artIssue }}</dt><dd>{{ article.issue }}</dd></div>
-          <div v-if="langs.length" class="ar__row"><dt>{{ t.artLanguages }}</dt><dd>{{ langs.map(langName).join(', ') }}</dd></div>
+          <div v-if="langs.length" class="ar__row"><dt>{{ t.artLanguages }}</dt><dd>{{ langs.map((c) => langName(props.t, c)).join(', ') }}</dd></div>
           <div v-if="source || ojs" class="ar__row">
             <dt>{{ t.artSource }}</dt>
             <dd>

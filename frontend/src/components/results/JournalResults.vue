@@ -7,7 +7,7 @@ import { isRemoved } from '../../utils/searchEngine.js';
 const props = defineProps({
   t: { type: Object, required: true },
   items: { type: Array, required: true },
-  table: { type: Boolean, default: false }, // real <table> from 64rem, cards below
+  table: { type: Boolean, default: false }, // real <table> from 75rem, cards below
 });
 defineEmits(['select']);
 

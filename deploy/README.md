@@ -118,7 +118,7 @@ The first build takes several minutes. `db` must show `healthy` and `qazcite-api
 
 ## Update a running deploy
 
-CD does this after a merge that you approve. See [CD.md](CD.md). Use the steps below only when CD is off.
+CD does this after each backend merge. See [CD.md](CD.md). Use the steps below only when CD is off.
 
 **[vps]** Save the current tag for rollback, then pull and rebuild.
 ```bash
